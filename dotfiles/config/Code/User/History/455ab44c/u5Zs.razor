@@ -1,0 +1,19 @@
+<div class="">
+  @ChildContent
+</div>
+
+@code {
+  [Parameter]
+  public RenderFragment? ChildContent { get; set; }
+
+  [Parameter]
+  public BadgeColor Color = BadgeColor.Primary;
+
+  public enum BadgeColor
+  {
+    Primary,
+    Error,
+    Success,
+    Warning
+  }
+}

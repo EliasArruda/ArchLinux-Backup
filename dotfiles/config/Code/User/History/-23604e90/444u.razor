@@ -1,0 +1,13 @@
+@page "/initial"
+
+@code
+{
+    private bool IsLoading = true;
+    private string Message { get; set; } = string.Empty;
+
+    protected override async Task OnInitializedAsync()
+    {
+        // simulando uma consulta
+        await Task.Delay(1000);
+    }
+}

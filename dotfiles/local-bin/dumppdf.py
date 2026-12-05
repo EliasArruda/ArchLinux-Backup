@@ -1,0 +1,1 @@
+/home/sukespinho/.local/share/pipx/venvs/pdfminer-six/bin/dumppdf.py

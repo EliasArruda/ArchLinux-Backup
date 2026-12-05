@@ -1,0 +1,29 @@
+@using Microsoft.AspNetCore.Components.Forms
+@inherits InputBase<string?>
+<div class="@FieldCss">
+    @if (!string.IsNullOrWhiteSpace(Label))
+    {
+        <label class="@LabelCss">
+        @Label
+        </label>
+    }
+    <div class="@WrapperCss">
+        @if (StartIcon is not null)
+        {
+            <span class="@StartIconCss">
+            @StartIcon
+            </span>
+        }
+        <input
+            value="@CurrentValueAsString"
+            @oninput="HandleInput"
+            class="@Css"
+            @attributes="AdditionalAttributes" />
+        @if (EndIcon is not null)
+        {
+            <span class="@EndIconCss">
+            @EndIcon
+            </span>
+        }
+    </div>
+</div>

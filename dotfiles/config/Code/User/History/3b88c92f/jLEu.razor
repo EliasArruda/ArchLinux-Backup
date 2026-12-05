@@ -1,0 +1,13 @@
+<button>Enviar dados</button>
+
+@code
+{
+    [Parameter, EditorRequired]
+    private EventCallback<string> OnClick { get; set; }
+
+    private Task EnviarDados()
+    {
+        return OnClick.InvokeAsync();
+    }
+
+}

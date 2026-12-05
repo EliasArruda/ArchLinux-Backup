@@ -1,0 +1,25 @@
+2025/10/21-19:06:26.696 14e5d Reusing MANIFEST /home/sukespinho/.config/CurseForge/WebStorage/2/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2025/10/21-19:06:26.697 14e5d Recovering log #124
+2025/10/21-19:06:26.697 14e5d Reusing old log /home/sukespinho/.config/CurseForge/WebStorage/2/IndexedDB/indexeddb.leveldb/000124.log 
+2025/10/21-19:06:26.697 14e5d Delete type=2 #123
+2025/10/21-19:06:26.868 14f63 Level-0 table #129: started
+2025/10/21-19:06:26.869 14f63 Level-0 table #129: 1956 bytes OK
+2025/10/21-19:06:26.871 14f63 Delete type=0 #124
+2025/10/21-19:06:26.871 14e3b Manual compaction at level-0 from '\x00\x14\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x15\x00\x00\x00' @ 0 : 0; will stop at '\x00\x14\x00\x00\xc8\x05\x00s\x00t\x00o\x00r\x00e' @ 2063 : 1
+2025/10/21-19:06:26.871 14e3b Compacting 1@0 + 1@1 files
+2025/10/21-19:06:26.872 14e3b Generated table #130@0: 98 keys, 2676 bytes
+2025/10/21-19:06:26.872 14e3b Compacted 1@0 + 1@1 files => 2676 bytes
+2025/10/21-19:06:26.873 14e3b compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/21-19:06:26.874 14e3b Delete type=2 #129
+2025/10/21-19:06:26.874 14e3b Manual compaction at level-0 from '\x00\x14\x00\x00\xc8\x05\x00s\x00t\x00o\x00r\x00e' @ 2063 : 1 .. '\x00\x15\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/10/21-19:06:57.441 14e5e Level-0 table #132: started
+2025/10/21-19:06:57.443 14e5e Level-0 table #132: 1113 bytes OK
+2025/10/21-19:06:57.445 14e5e Delete type=0 #128
+2025/10/21-19:06:57.445 14e5e Delete type=2 #126
+2025/10/21-19:06:57.445 14e5d Manual compaction at level-0 from '\x00\x14\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x15\x00\x00\x00' @ 0 : 0; will stop at '\x00\x14\x00\x00\x04' @ 2138 : 1
+2025/10/21-19:06:57.445 14e5d Compacting 1@0 + 1@1 files
+2025/10/21-19:06:57.447 14e5d Generated table #133@0: 101 keys, 2818 bytes
+2025/10/21-19:06:57.447 14e5d Compacted 1@0 + 1@1 files => 2818 bytes
+2025/10/21-19:06:57.448 14e5d compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/21-19:06:57.449 14e5d Delete type=2 #132
+2025/10/21-19:06:57.449 14e5d Manual compaction at level-0 from '\x00\x14\x00\x00\x04' @ 2138 : 1 .. '\x00\x15\x00\x00\x00' @ 0 : 0; will stop at (end)

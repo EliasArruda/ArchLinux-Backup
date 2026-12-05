@@ -1,0 +1,4 @@
+POSTGRES_DB=flowly_db
+POSTGRES_USER=flowly_postgres
+POSTGRES_PASSWORD=flowly_postgres
+POSTGRES_PORT=5432

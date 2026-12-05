@@ -1,0 +1,16 @@
+@page "/pai"
+@rendermode InteractiveServer
+
+<Filho OnClick="Receber" />
+<br>
+<span>@Message</span>
+
+@code
+{
+    private string Message { get; set; } = string.Empty;
+
+    private void Receber(string text)
+    {
+        Message = text;
+    }
+}

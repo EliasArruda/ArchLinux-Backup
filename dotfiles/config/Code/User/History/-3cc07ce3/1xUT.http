@@ -1,0 +1,32 @@
+@base = http://localhost:8080/api
+
+@token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJWZWx5biIsInN1YiI6IjcxNWQxYTQ3LTk3YTQtNDZiNy1hYWFjLTc1NTQ4MmVjOTZkZCIsImF1ZCI6WyJWZWx5biJdLCJleHAiOjE3ODUyNzAxMjcsImlhdCI6MTc4NTI2NjUyNywianRpIjoiNDVlN2I4NWMtYjNkYi00ZGQxLWI5OGItZjIzYzk0ZTUyZGU2IiwiZW1haWwiOiJ0ZXN0ZUBnbWFpbC5jb20iLCJuYW1lIjoiam9zZW1pZ3VlbCJ9.DnNJh1tK5xVIBJhA5xRKMlt1gfzk0navhTd3tZeY3e4
+###
+
+POST {{base}}/users/register
+Accept: application/json
+Content-Type: application/json
+
+{
+  "username": "teste",
+  "email": "teste@gmail.com",
+  "name": "josemiguel",
+  "password": "abc123"
+}
+
+###
+
+POST {{base}}/users/login
+Accept: application/json
+Content-Type: application/json
+
+{
+  "email": "teste@gmail.com",
+  "password": "abc123"
+}
+
+###
+
+DELETE {{base}}/users/delete
+Authorization: Bearer {{token}}
+Accept: text/plain

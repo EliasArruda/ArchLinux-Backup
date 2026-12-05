@@ -1,0 +1,20 @@
+2026/06/05-19:25:01.945 35d5f Reusing MANIFEST /home/sukespinho/.config/CurseForge/Local Storage/leveldb/MANIFEST-000001
+2026/06/05-19:25:02.000 35d5f Recovering log #633
+2026/06/05-19:25:02.001 35d5f Reusing old log /home/sukespinho/.config/CurseForge/Local Storage/leveldb/000633.log 
+2026/06/05-19:26:02.003 35da9 Level-0 table #637: started
+2026/06/05-19:26:02.027 35da9 Level-0 table #637: 50010 bytes OK
+2026/06/05-19:26:02.064 35da9 Delete type=0 #633
+2026/06/05-19:42:03.869 35d5f Level-0 table #639: started
+2026/06/05-19:42:03.873 35d5f Level-0 table #639: 16718 bytes OK
+2026/06/05-19:42:03.876 35d5f Delete type=0 #636
+2026/06/05-19:42:03.876 35d5f Compacting 4@0 + 1@1 files
+2026/06/05-19:42:03.880 35d5f Generated table #640@0: 191 keys, 68206 bytes
+2026/06/05-19:42:03.880 35d5f Compacted 4@0 + 1@1 files => 68206 bytes
+2026/06/05-19:42:03.881 35d5f compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/06/05-19:42:03.882 35d5f Delete type=2 #637
+2026/06/05-19:42:03.882 35d5f Delete type=2 #634
+2026/06/05-19:42:03.882 35d5f Delete type=2 #630
+2026/06/05-19:42:03.882 35d5f Delete type=2 #632
+2026/06/05-19:42:03.882 35d5f Delete type=2 #639
+2026/06/05-23:19:32.524 35da9 Level-0 table #642: started
+2026/06/05-23:19:32.532 35da9 Level-0 table #642: 47791 bytes OK

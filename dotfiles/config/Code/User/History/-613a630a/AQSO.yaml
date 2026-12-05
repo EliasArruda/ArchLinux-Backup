@@ -1,0 +1,6 @@
+services:
+  db:
+    image: postgres:18
+    container_name: FocusFlow
+    environment:
+      - name=value

@@ -1,0 +1,17 @@
+<div class="w-full">
+    <div></div>
+
+    <span>
+    @Text
+    </span>
+
+    <div></div>
+</div>
+
+@code
+{
+    [Parameter]
+    public string Text { get; set; } = string.Empty;
+
+    private const string LineCss = "h-px flex-1 bg-border";
+}

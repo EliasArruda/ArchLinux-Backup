@@ -1,0 +1,10 @@
+namespace Subscrify.Application.Common.Auth.Constants;
+
+public class AuthMessage
+{
+    public const string ConflictEmail = "Email already exists";
+    public const string EmailNotFound = "Email not found";
+    public const string InvalidCredentials = "Invalid Credentials";
+    public const string UserLockout = "";
+    public const string AccountCreatedSuccessfully = "Account Created Successfully";
+}

@@ -1,0 +1,106 @@
+import { EventEmitter } from 'events';
+import { WebSocket } from 'ws';
+
+const emitter = new EventEmitter();
+const WS_URL = 'wss://api-gaming.blaze.bet.br/replication/?EIO=3&transport=websocket';
+
+const rounds = [];
+
+function safeSend(ws, msg) {
+  if (ws.readyState === WebSocket.OPEN) ws.send(msg);
+}
+
+function parseSocketIoMessage(raw) {
+  // Socket.IO packets often start with a numeric prefix like: 42["event", {...}]
+  // Engine.IO ping packet is "2".
+  if (!raw) return null;
+  if (raw === '2') return { type: 'ping' };
+  if (raw === '3') return { type: 'pong' };
+  if (raw.startsWith('40')) return { type: 'namespace_connected' };
+  if (raw.startsWith('42')) {
+    const json = raw.slice(2);
+    const arr = JSON.parse(json);
+    return { type: 'event', event: arr?.[0], data: arr?.[1] };
+  }
+  return { type: 'other', raw };
+}
+
+function connect({ attempt = 0 } = {}) {
+  const ws = new WebSocket(WS_URL);
+  let subscribed = false;
+
+  ws.on('open', () => {
+    console.log('Connected to Blaze API');
+  });
+
+  ws.on('error', (err) => {
+    console.log('WebSocket error:', err?.message || err);
+  });
+
+  ws.on('close', (code, reason) => {
+    const r = reason ? reason.toString() : '';
+    console.log(`WebSocket closed (code=${code}) ${r}`.trim());
+    const delay = Math.min(15000, 500 * Math.pow(2, attempt));
+    setTimeout(() => connect({ attempt: attempt + 1 }), delay);
+  });
+
+  ws.on('message', (buf) => {
+    const raw = buf.toString();
+
+    try {
+      const msg = parseSocketIoMessage(raw);
+      if (!msg) return;
+
+      if (msg.type === 'ping') {
+        // Engine.IO ping → respond with pong
+        safeSend(ws, '3');
+        return;
+      }
+
+      if (msg.type === 'namespace_connected') {
+        // Only subscribe after namespace is ready
+        if (!subscribed) {
+          safeSend(ws, '420["cmd",{"id":"subscribe","payload":{"room":"double_room_1"}}]');
+          subscribed = true;
+        }
+        return;
+      }
+
+      if (msg.type !== 'event') return;
+      if (msg.event !== 'cmd') return;
+
+      const data = msg.data;
+      const { id, payload } = data || {};
+      if (id !== 'double.tick') return;
+
+      const { id: idRound, status, color, roll } = payload || {};
+      const colors = ['white', 'red', 'black'];
+
+      const dataParsed = {
+        id: idRound,
+        status,
+        color: colors[color] || color,
+        roll,
+      };
+
+      if (status === 'waiting' && !rounds.includes(idRound)) {
+        emitter.emit('newRoll', dataParsed);
+        rounds.push(idRound);
+      }
+
+      if (status === 'complete' && rounds.includes(idRound)) {
+        rounds.splice(rounds.indexOf(idRound), 1);
+        emitter.emit('rollComplete', dataParsed);
+      }
+    } catch (error) {
+      console.log({
+        error,
+        raw,
+      });
+    }
+  });
+}
+
+connect();
+
+export default emitter;

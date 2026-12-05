@@ -1,0 +1,50 @@
+export async function getHistoryBlaze(page = 1) {
+  const date = new Date();
+
+  const endDate = date.toISOString();
+
+  date.setDate(date.getDate() - 1);
+  const startDate = date.toISOString();
+
+  const url = `https://blaze.bet.br/api/singleplayer-originals/originals/roulette_games/recent/history/1?startDate=${startDate}&endDate=${endDate}&page=${page}`;
+
+  const response = await fetch(url);
+  if (!response.ok) {
+    const text = await response.text().catch(() => '');
+    throw new Error(
+      `Blaze API HTTP ${response.status} on page=${page} (${text.slice(0, 120)})`
+    );
+  }
+
+  const contentType = response.headers.get('content-type') || '';
+  if (!contentType.includes('application/json')) {
+    const text = await response.text().catch(() => '');
+    throw new Error(
+      `Blaze API returned non-JSON on page=${page} (content-type="${contentType}"): ${text.slice(0, 120)}`
+    );
+  }
+
+  const json = await response.json();
+  const records = json?.records ?? [];
+
+  return parsedHistory(records);
+}
+
+export async function getHistoryBlazePages(pages = 5) {
+  const all = [];
+  for (let p = 1; p <= pages; p++) {
+    try {
+      const page = await getHistoryBlaze(p);
+      if (!page.length) break;
+      all.push(...page);
+    } catch (err) {
+      // Stop expanding pages when API blocks/returns HTML.
+      break;
+    }
+  }
+  return all;
+}
+
+function parsedHistory(records) {
+  return records.reverse().map(({ color }) => color);
+}

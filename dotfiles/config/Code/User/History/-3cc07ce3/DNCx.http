@@ -1,0 +1,13 @@
+@base = http://localhost:8080/api
+###
+
+POST {{base}}/users/register
+Accept: application/json
+Content-Type: application/json
+
+{
+  "username": "teste",
+  "email": "teste@gmail.com",
+  "name": "jose miguel",
+  "password": "abc123"
+}

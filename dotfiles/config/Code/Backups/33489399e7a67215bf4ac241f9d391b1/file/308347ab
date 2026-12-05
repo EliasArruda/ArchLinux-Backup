@@ -1,0 +1,25 @@
+file:///home/sukespinho/obsidian/FaculdadeDecorar/Sequencia.md {"mtime":1790247337833,"ctime":1790247000174,"size":537,"etag":"3gmkjcd0oha","orphaned":false,"typeId":""}
+## Fragmentos
+
+- **[alt]**: Condição `IF/ELSE`
+- **[opt]**: Opcional
+- **[loop]**: Repetiçao
+- **[par]**: Execuçao simultanea
+- **[strict]**: Ordem obrigatoria
+- **[neg]**: Sequencia invalida
+
+---
+
+## MVC
+
+- **Model -> Entity**: regras/objetos de negocios
+- **View -> Boundary**: interface/apresentacao
+- **Controller -> Control**: controla os casos de uso
+
+### Outros
+
+- **Linha de vida**: participante durante a interação
+- **Foco de Controle**: periodo em que o objeto esta ativo
+- **Mensagem Perdida**: Destinario desconhecido
+
+---

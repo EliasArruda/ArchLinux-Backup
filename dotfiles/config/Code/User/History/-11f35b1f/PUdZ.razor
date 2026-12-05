@@ -1,0 +1,32 @@
+@page "/should"
+@rendermode InteractiveServer
+
+<span>@Number</span>
+
+<br>
+<button @onclick="IncrementWithoutRendering">Update Sem Renderizar</button>
+<br><br>
+<button @onclick="Render">Update Renderizando</button>
+
+@code
+{
+    private int Number { get; set; } = default;
+    private bool allowedRender = true;
+
+    private void IncrementWithoutRendering()
+    {
+        Number++;
+        allowedRender = false;
+    }
+
+    private void Render()
+    {
+        Number++;
+        allowedRender = true;
+    }
+
+    protected override bool ShouldRender()
+    {
+        return allowedRender;
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "editor.fontSize": 20,
+    "editor.fontWeight": "400",
+    "editor.fontLigatures": true,
+    "editor.lineHeight": 24,
+    "extensions.experimental.affinity": {
+        "asvetliakov.vscode-neovim": 1
+    },
+    "multiCommand.commands": [
+        {
+            "command": "multiCommand.openHoverAndCopy",
+            "sequence": [
+                "editor.action.showHover",
+                "copy-errors.copyAll"
+            ]
+        }
+    ],
+    "vscode_custom_css.imports": [
+        "file:///home/sukespinho/.vscode/extensions/30d98f9b2.neovide-cursor-1.0.1/neovide-cursor.js",
+        "file:///home/sukespinho/.vscode/extensions/brandonkirbyson.vscode-animations-2.0.7/dist/updateHandler.js"
+    ],
+    "window.titleBarStyle": "native",
+    "window.commandCenter": false,
+    "workbench.browser.showInTitleBar": false,
+    "workbench.activityBar.location": "bottom",
+    "workbench.sideBar.location": "left",
+    "workbench.statusBar.visible": false,
+    "workbench.editor.showTabs": "multiple",
+    "workbench.editor.editorActionsLocation": "hidden",
+    "window.menuBarVisibility": "toggle",
+    "editor.minimap.enabled": false,
+    "editor.scrollbar.vertical": "hidden",
+    "editor.scrollbar.horizontal": "hidden",
+    "editor.overviewRulerBorder": false,
+    "editor.hideCursorInOverviewRuler": true,
+    "editor.guides.indentation": false,
+    "editor.renderLineHighlight": "none",
+    "editor.occurrencesHighlight": "off",
+    "editor.selectionHighlight": false,
+    "editor.stickyScroll.enabled": false,
+    "workbench.colorCustomizations": {
+        "editor.lineHighlightBackground": "#00000000",
+        "editor.lineHighlightBorder": "#00000000",
+        "editorCursor.foreground": "#FFC0CB"
+    },
+    "editor.lineNumbers": "relative",
+    "workbench.colorTheme": "Ayu Dark Purple",
+    "workbench.iconTheme": "helium-icon-theme",
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "workbench.view.showQuietly": {
+        "workbench.panel.output": true
+    },
+    "editor.formatOnSave": true,
+    "editor.cursorBlinking": "smooth",
+    "terminal.integrated.cursorBlinking": true,
+    "editor.cursorSmoothCaretAnimation": "explicit",
+    "window.customTitleBarVisibility": "never"
+}

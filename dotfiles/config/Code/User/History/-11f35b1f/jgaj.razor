@@ -1,0 +1,16 @@
+@page "/should"
+
+<span>@Number</span>
+
+<button>Update Sem Renderizar</button>
+
+@code
+{
+    private int Number { get; set; } = default;
+    private bool allowedRender = true;
+
+    protected override bool ShouldRender()
+    {
+        return allowedRender;
+    }
+}

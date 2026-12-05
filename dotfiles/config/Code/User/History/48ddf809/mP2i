@@ -1,0 +1,22 @@
+PROJECT = Flowly.Infrastructure
+STARTUP = Flowly
+
+migration:
+	dotnet ef migrations add $(name) \
+		--project $(PROJECT) \
+		--startup-project $(STARTUP)
+
+update:
+	dotnet ef database update \
+		--project $(PROJECT) \
+		--startup-project $(STARTUP)
+
+remove-migration:
+	dotnet ef migrations remove \
+		--project $(PROJECT) \
+		--startup-project $(STARTUP)
+
+migrations:
+	dotnet ef migrations list \
+		--project $(PROJECT) \
+		--startup-project $(STARTUP)

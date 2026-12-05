@@ -1,0 +1,46 @@
+.shared-input {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+}
+.shared-input label {
+    font-size: 0.875rem;
+}
+.shared-input__control {
+    position: relative;
+}
+.shared-input__field {
+    width: 100%;
+}
+.shared-input__field:has(+ .shared-input__toggle) {
+    padding-right: 3rem;
+}
+.shared-input__toggle {
+    position: absolute;
+    top: 50%;
+    right: 0.75rem;
+    display: grid;
+    width: 2rem;
+    height: 2rem;
+    padding: 0.25rem;
+    color: var(--muted-foreground);
+    border-radius: 0.35rem;
+    place-items: center;
+    transform: translateY(-50%);
+    transition:
+        color 150ms ease,
+        background-color 150ms ease;
+}
+.shared-input__toggle:hover {
+    color: var(--foreground);
+    background: var(--input);
+}
+.shared-input__toggle:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+.shared-input__toggle svg {
+    width: 1.25rem;
+    height: 1.25rem;
+}

@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --color-card: var(--card);
+    --color-card-foreground: var(--card-foreground);
+    --color-popover: var(--popover);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-primary: var(--primary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-secondary: var(--secondary);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-muted: var(--muted);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-accent: var(--accent);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-destructive: var(--destructive);
+    --color-destructive-foreground: var(--destructive-foreground);
+    --color-border: var(--border);
+    --color-input: var(--input);
+    --color-ring: var(--ring);
+
+    /* brand + surfaces */
+    --color-surface: var(--surface);
+    --color-brand: var(--brand);
+    --color-brand-foreground: var(--brand-foreground);
+    --color-brand-soft: var(--brand-soft);
+    --color-amber: var(--amber);
+    --color-amber-foreground: var(--amber-foreground);
+    --color-amber-soft: var(--amber-soft);
+    --color-positive: var(--positive);
+
+    /* category colors */
+    --color-cat-moradia: var(--cat-moradia);
+    --color-cat-alimentacao: var(--cat-alimentacao);
+    --color-cat-transporte: var(--cat-transporte);
+    --color-cat-assinaturas: var(--cat-assinaturas);
+    --color-cat-lazer: var(--cat-lazer);
+    --color-cat-outros: var(--cat-outros);
+
+    --radius-sm: calc(var(--radius) - 4px);
+    --radius-md: calc(var(--radius) - 2px);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+    color-scheme: light;
+
+    /* warm off-white base */
+    --background: oklch(0.984 0.004 95);
+    --foreground: oklch(0.24 0.012 260);
+    --surface: oklch(0.995 0.003 95);
+
+    --card: oklch(1 0 0);
+    --card-foreground: oklch(0.24 0.012 260);
+    --popover: oklch(1 0 0);
+    --popover-foreground: oklch(0.24 0.012 260);
+
+    /* deep petrol green */
+    --primary: oklch(0.44 0.062 192);
+    --primary-foreground: oklch(0.985 0.006 160);
+    --brand: oklch(0.44 0.062 192);
+    --brand-foreground: oklch(0.985 0.006 160);
+    --brand-soft: oklch(0.94 0.024 190);
+
+    --secondary: oklch(0.96 0.006 240);
+    --secondary-foreground: oklch(0.3 0.012 260);
+
+    --muted: oklch(0.965 0.004 240);
+    --muted-foreground: oklch(0.52 0.014 258);
+
+    --accent: oklch(0.95 0.01 240);
+    --accent-foreground: oklch(0.3 0.012 260);
+
+    /* controlled warm amber */
+    --amber: oklch(0.79 0.128 76);
+    --amber-foreground: oklch(0.34 0.06 62);
+    --amber-soft: oklch(0.95 0.045 84);
+
+    --positive: oklch(0.52 0.09 168);
+
+    --destructive: oklch(0.55 0.2 25);
+    --destructive-foreground: oklch(0.985 0.01 25);
+
+    --border: oklch(0.9 0.006 250);
+    --input: oklch(0.9 0.006 250);
+    --ring: oklch(0.44 0.062 192);
+
+    /* muted supporting category colors */
+    --cat-moradia: oklch(0.55 0.07 200);
+    --cat-alimentacao: oklch(0.63 0.1 55);
+    --cat-transporte: oklch(0.6 0.07 250);
+    --cat-assinaturas: oklch(0.58 0.08 300);
+    --cat-lazer: oklch(0.66 0.1 150);
+    --cat-outros: oklch(0.62 0.01 260);
+
+    --radius: 0.875rem;
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    }
+}

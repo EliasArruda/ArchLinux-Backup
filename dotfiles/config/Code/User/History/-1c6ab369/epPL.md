@@ -1,0 +1,5 @@
+#flashcards
+
+@Bind;;;Permite eu pegar valores dos inputs
+`<EditForm>`;;;Diferente do `<form>` tradicional, ele valida em tempo de runtime o formulario e monitora o estado do modelo, para que seja decidido se pode enviar ou nao o formulario
+Estado do Modelo;;;Significa acompanhar tudo oque acontece com os dados do `formulario` em tempo real

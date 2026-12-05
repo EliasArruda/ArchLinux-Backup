@@ -1,0 +1,22 @@
+using Microsoft.Playwright;
+using Microsoft.VisualBasic;
+
+namespace CareerOS.Infrastructure.Jobs;
+
+public class JobCollector
+{
+    public async Task<string> CollectAsync(
+        string url,
+        CancellationToken cancellationToken = default
+    )
+    {
+        using var playwright = await Playwright.CreateAsync();
+        await using var browser =
+            await playwright.Chromium.LaunchAsync(
+                new BrowserTypeLaunchOptions
+                {
+                    Headless = true
+                }
+            );
+    }
+}

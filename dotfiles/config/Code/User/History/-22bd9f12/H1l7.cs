@@ -1,0 +1,67 @@
+using Microsoft.AspNetCore.Components;
+
+namespace Flowly.Shared.Components.Container;
+
+public partial class Container
+{
+    [Parameter]
+    public RenderFragment? ChildContent { get; set; }
+
+    [Parameter]
+    public ContainerAlign Align { get; set; } = default;
+
+    [Parameter]
+    public ContainerDirection Direction { get; set; } = default;
+
+    [Parameter]
+    public ContainerGap Gap { get; set; } = default;
+
+    private string GapClass => Gap switch
+    {
+        ContainerGap.Small => "gap-2",
+        ContainerGap.Medium => "gap-4",
+        ContainerGap.Large => "gap-8",
+        _ => string.Empty
+    };
+
+
+    private string DirectionClass => Direction switch
+    {
+        ContainerDirection.Col => "flex-col",
+        ContainerDirection.Row => "flex-row",
+        _ => string.Empty
+    };
+
+    private string AlignClass => Align switch
+    {
+        ContainerAlign.Start => "items-start justify-start",
+        ContainerAlign.Center => "items-center justify-center",
+        ContainerAlign.CenterPage => "min-h-screen justify-center items-center",
+        ContainerAlign.End => "justify-end items-end",
+        _ => string.Empty
+    };
+
+    public enum ContainerAlign
+    {
+        Start,
+        Center,
+        CenterPage,
+        End
+    }
+
+    public enum ContainerDirection
+    {
+        Col,
+        Row
+    }
+
+    public enum ContainerGap
+    {
+        Small,
+        Medium,
+        Large
+    }
+
+    private const string BaseCss = "flex w-full";
+    private string Css => $"{BaseCss} {AlignClass} {DirectionClass} {GapClass}";
+}

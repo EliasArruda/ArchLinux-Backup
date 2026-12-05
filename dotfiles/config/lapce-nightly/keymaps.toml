@@ -1,0 +1,7 @@
+[[keymaps]]
+command = ["save", "normal_mode"]
+key = "Ctrl+s"
+mode = "i"
+
+
+

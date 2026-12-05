@@ -1,0 +1,146 @@
+using Blazicons;
+using Microsoft.AspNetCore.Components;
+
+namespace Flowly.Shared.Components.Button;
+
+public partial class Button
+{
+    [Parameter]
+    public RenderFragment? ChildContent { get; set; }
+
+    [Parameter]
+    public string? Href { get; set; }
+
+    [Parameter]
+    public SvgIcon? Icon { get; set; }
+
+    [Parameter]
+    public ButtonIconPosition IconPosition { get; set; }
+
+    [Parameter]
+    public ButtonSize Size { get; set; }
+
+    [Parameter]
+    public ButtonTextWeight TextWeight { get; set; }
+
+    [Parameter]
+    public ButtonFontSize FontSize { get; set; }
+
+    [Parameter]
+    public ButtonPositionBorder PositionBorder { get; set; }
+
+    [Parameter]
+    public ButtonBorderSize BorderSize { get; set; }
+
+    [Parameter]
+    public ButtonVariant Variant { get; set; }
+
+    private string VariantClass => Variant switch
+    {
+        ButtonVariant.Primary => "bg-primary hover:bg-primary-hover text-accent-foreground",
+        ButtonVariant.Secondary => "bg-secondary hover:bg-secondary-hover text-muted-foreground",
+        ButtonVariant.Outline => "border border-border text-foreground/70",
+        ButtonVariant.Ghost => "text-muted-foreground hover:bg-surface-hover hover:text-primary/55",
+        _ => string.Empty
+    };
+
+    private string PositionBorderClass => PositionBorder switch
+    {
+        ButtonPositionBorder.Top => "border-t border-border",
+        ButtonPositionBorder.Left => "border-l border-border",
+        ButtonPositionBorder.Right => "border-r border-border",
+        ButtonPositionBorder.Bottom => "border-b border-border",
+        ButtonPositionBorder.FullBorder => "border border-border",
+        _ => string.Empty
+    };
+
+    private string TextWeightClass => TextWeight switch
+    {
+        ButtonTextWeight.Light => "font-light",
+        ButtonTextWeight.Medium => "font-medium",
+        ButtonTextWeight.Bold => "font-bold",
+        _ => string.Empty
+    };
+
+    private string ButtonSizeClass => Size switch
+    {
+        ButtonSize.Small => "h-8 px-3",
+        ButtonSize.Medium => "h-10 px-4",
+        ButtonSize.Large => "h-12 px-6",
+        _ => string.Empty
+    };
+
+    private string ButtonFontSizeClass => FontSize switch
+    {
+        ButtonFontSize.Small => "text-sm",
+        ButtonFontSize.Medium => "text-base",
+        ButtonFontSize.Large => "text-lg",
+        _ => string.Empty
+    };
+
+    private string ButtonBorderSizeClass =>
+
+    private const string BaseCss =
+        "inline-flex items-center justify-center font-serif";
+
+    private string Css =>
+        $"{BaseCss} {VariantClass} {ButtonSizeClass} {PositionBorderClass} {TextWeightClass} {ButtonFontSizeClass}";
+
+    public enum ButtonVariant
+    {
+        None,
+        Primary,
+        Secondary,
+        Outline,
+        Ghost
+    }
+
+    public enum ButtonBorderSize
+    {
+        None,
+        Small,
+        Medium,
+        Large
+    }
+
+    public enum ButtonPositionBorder
+    {
+        None,
+        Top,
+        Left,
+        Right,
+        Bottom,
+        FullBorder
+    }
+
+    public enum ButtonTextWeight
+    {
+        None,
+        Light,
+        Medium,
+        Bold
+    }
+
+    public enum ButtonFontSize
+    {
+        None,
+        Small,
+        Medium,
+        Large
+    }
+
+    public enum ButtonSize
+    {
+        None,
+        Small,
+        Medium,
+        Large
+    }
+
+    public enum ButtonIconPosition
+    {
+        None,
+        Left,
+        Right
+    }
+}

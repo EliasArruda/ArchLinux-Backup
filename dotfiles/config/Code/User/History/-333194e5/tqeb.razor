@@ -1,0 +1,23 @@
+@using CareerOS.Components.UI
+<nav class="flex flex-col w-1/5 h-full bg-surface-hover/15">
+  <div class="flex flex-col p-4 w-full gap-4">
+    <article class="flex flex-row items-center justify-between">
+      <div class="flex flex-row items-center gap-2">
+        <span class="flex items-center justify-center bg-primary size-10 rounded-md">C</span>
+        <div class="flex flex-col leading-4">
+          <h1 class="text-md">CareerOS</h1>
+          <span class="text-label text-subtle">Terminal v1.0</span>
+        </div>
+      </div>
+      <Badge Variant="Badge.BadgeColor.Primary" Text="v1.0" Style="Badge.BadgeStyle.Outline" />
+    </article>
+
+    <section class="flex flex-col w-full gap-2">
+      <Button Href="/" Icon="Lucide.Boxes" Variant="Button.ButtonVariant.Base" FullWidth
+              ContentPosition="Button.ButtonContentPosition.Left" Class="text-title">Overview</Button>
+
+      <Button Href="/Jobs" Icon="Lucide.Boxes" Variant="Button.ButtonVariant.Base" FullWidth
+              ContentPosition="Button.ButtonContentPosition.Left" Class="text-title">Overview</Button>
+    </section>
+  </div>
+</nav>

@@ -1,0 +1,20 @@
+@page "/stream"
+@attribute [StreamRendering]
+
+@code
+{
+    [PersistentState]
+    private List<string>? Products { get; set; }
+
+    private async Task<List<string>> BuscarProduto()
+    {
+        await Task.Delay(2000);
+
+        return []
+    }
+
+    protected override Task OnInitializedAsync()
+    {
+        return base.OnInitializedAsync();
+    }
+}

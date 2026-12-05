@@ -1,0 +1,25 @@
+# Modificadores
+
+- **public**: Pode ser acessado por outras partes da aplicação
+
+```cs
+public class Transaction {}
+```
+
+- **private**: So pode ser acessado dentro da classe que a contém
+
+```cs
+private class TransactionSummary {}
+```
+
+- **internal**: So pode ser acessada dentro do mesmo projeto
+
+```cs
+internal class PaymentService {}
+```
+
+- **sealed**: Impede que outra classe herde ela
+
+```cs
+public sealed class Transaction {}
+```

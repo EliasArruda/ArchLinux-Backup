@@ -1,0 +1,40 @@
+[Added Associations]
+application/vnd.openxmlformats-officedocument.wordprocessingml.document=firefox-developer-edition.desktop;
+application/java-archive=userapp-java -jar-KOB5C3.desktop;java-java17-openjdk.desktop;java-java-openjdk.desktop;
+application/zip=userapp-unzip-6OIUD3.desktop;
+x-scheme-handler/http=userapp-Floorp-CEDCN3.desktop;zen.desktop;
+x-scheme-handler/https=userapp-Floorp-CEDCN3.desktop;zen.desktop;
+x-scheme-handler/chrome=userapp-Floorp-CEDCN3.desktop;zen.desktop;
+text/html=zen.desktop;userapp-Floorp-CEDCN3.desktop;
+application/x-extension-htm=zen.desktop;
+application/x-extension-html=zen.desktop;
+application/x-extension-shtml=zen.desktop;
+application/xhtml+xml=zen.desktop;
+application/x-extension-xhtml=zen.desktop;
+application/x-extension-xht=zen.desktop;
+image/png=floorp.desktop;
+application/pdf=floorp.desktop;
+video/mp4=floorp.desktop;
+
+[Removed Associations]
+
+[Default Applications]
+application/zip=userapp-unzip-6OIUD3.desktop
+x-scheme-handler/http=userapp-Floorp-CEDCN3.desktop
+x-scheme-handler/https=userapp-Floorp-CEDCN3.desktop
+x-scheme-handler/chrome=userapp-Floorp-CEDCN3.desktop
+text/html=userapp-Floorp-CEDCN3.desktop
+application/x-extension-htm=userapp-Floorp-CEDCN3.desktop
+application/x-extension-html=userapp-Floorp-CEDCN3.desktop
+application/x-extension-shtml=userapp-Floorp-CEDCN3.desktop
+application/xhtml+xml=userapp-Floorp-CEDCN3.desktop
+application/x-extension-xhtml=userapp-Floorp-CEDCN3.desktop
+application/x-extension-xht=userapp-Floorp-CEDCN3.desktop
+image/png=floorp.desktop
+x-scheme-handler/mochi=mochi.desktop
+x-scheme-handler/about=floorp.desktop
+x-scheme-handler/unknown=floorp.desktop
+application/pdf=floorp.desktop
+video/mp4=floorp.desktop
+x-scheme-handler/claude-cli=claude-code-url-handler.desktop
+x-scheme-handler/codex=chatgpt.desktop

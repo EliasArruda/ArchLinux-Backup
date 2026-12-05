@@ -1,0 +1,93 @@
+{
+	"Global Usings": {
+		"prefix": "globalusings",
+		"body": [
+			"global using System;",
+			"global using System.Collections.Generic;",
+			"global using System.Linq;",
+			"global using System.Threading.Tasks;",
+			"",
+			"$0"
+		],
+		"description": "Template para GlobalUsings.cs"
+	},
+	"Smart Controller": {
+		"prefix": "ctrl",
+		"body": [
+			"using Microsoft.AspNetCore.Mvc;",
+			"",
+			"namespace ${1:Namespace};",
+			"",
+			"[ApiController]",
+			"[Route(\"[controller]\")]",
+			"public class $TM_FILENAME_BASE : ControllerBase",
+			"{",
+			"    $0",
+			"}"
+		],
+		"description": "Gera um Controller baseado no nome do arquivo"
+	},
+	"Smart Test": {
+		"prefix": "test",
+		"body": [
+			"using Xunit;",
+			"using FluentAssertions;",
+			"",
+			"namespace ${1:Namespace};",
+			"",
+			"public class $TM_FILENAME_BASE",
+			"{",
+			"    [Fact]",
+			"    public void Should_$2()",
+			"    {",
+			"        // Arrange",
+			"        $0",
+			"",
+			"        // Act",
+			"",
+			"        // Assert",
+			"    }",
+			"}"
+		],
+		"description": "Gera um Teste xUnit baseado no nome do arquivo"
+	},
+	"Smart Exception": {
+		"prefix": "exc",
+		"body": [
+			"namespace ${1:Namespace};",
+			"",
+			"public class $TM_FILENAME_BASE : Exception",
+			"{",
+			"    public $TM_FILENAME_BASE(string message) : base(message)",
+			"    {",
+			"        $0",
+			"    }",
+			"}"
+		],
+		"description": "Gera uma Exception baseada no nome do arquivo"
+	},
+	"Smart Record (Dto/Command/Event)": {
+		"prefix": "rec",
+		"body": [
+			"namespace ${1:Namespace};",
+			"",
+			"public record $TM_FILENAME_BASE",
+			"{",
+			"    $0",
+			"}"
+		],
+		"description": "Gera um Record para DTOs, Commands, etc"
+	},
+	"Smart Class / Interface": {
+		"prefix": "class",
+		"body": [
+			"namespace ${1:Namespace};",
+			"",
+			"public ${2|class,interface|} $TM_FILENAME_BASE",
+			"{",
+			"    $0",
+			"}"
+		],
+		"description": "Gera uma Classe ou Interface"
+	}
+}

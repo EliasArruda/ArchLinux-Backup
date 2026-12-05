@@ -1,0 +1,86 @@
+import { getHistoryBlaze } from './blazeApi.js';
+import { getAllSequences } from './db.js';
+import emitter from './websocket.js';
+import c from 'chalk';
+import { MarkovPredictor } from './predictor.js';
+
+const rounds = {};
+
+const ORDER = 4;
+const LAPLACE = Number(process.env.LAPLACE ?? 1);
+const MIN_SAMPLE = Number(process.env.MIN_SAMPLE ?? 10);
+const MIN_CONF = Number(process.env.MIN_CONF ?? 0.05);
+const DEBUG_PRED = String(process.env.DEBUG_PRED ?? '').toLowerCase() === '1';
+const PRINT_ALL = String(process.env.PRINT_ALL ?? '1').toLowerCase() === '1';
+
+const colorsNumbered = {
+  ['0']: 'white',
+  ['1']: 'red',
+  ['2']: 'black',
+};
+
+const colorsNumberedInverted = {
+  white: '0',
+  red: '1',
+  black: '2',
+};
+
+function fmtPct(x) {
+  return `${(x * 100).toFixed(1)}%`;
+}
+
+emitter.on('newRoll', async (data) => {
+  const history = await getHistoryBlaze();
+  const last = history.slice(-4);
+
+  const predictor = new MarkovPredictor({ order: ORDER, laplace: LAPLACE });
+  predictor.ingestHistory(history);
+
+  // Optional: seed with curated repeated 5-length patterns
+  const saved = getAllSequences();
+  predictor.ingestSequences(saved);
+
+  const prediction = predictor.predictBest(last, { minSampleSize: MIN_SAMPLE });
+
+  const passes =
+    prediction.sampleSize >= MIN_SAMPLE && prediction.confidence >= MIN_CONF;
+
+  if (!passes && (DEBUG_PRED || PRINT_ALL)) {
+    const parsedLast = last.map((color) => colorsNumbered[color]);
+    console.log(
+      `SEM SINAL: ${c.cyan(parsedLast.join(' '))} ` +
+        `(n=${prediction.sampleSize}, conf=${fmtPct(prediction.confidence)}, fallback=${prediction.usedFallback}) ` +
+        `top=${colorsNumbered[prediction.bestColor]} p=${fmtPct(prediction.bestProb)}`
+    );
+  }
+
+  if (passes) {
+    const parsedLast = last.map((color) => colorsNumbered[color]);
+    console.log(
+      `ULTIMAS 4 JOGADAS: ${c.cyan(parsedLast.join(' '))}  (n=${prediction.sampleSize})`
+    );
+    console.log(
+      `PROXIMA (top): ${c.green(colorsNumbered[prediction.bestColor])}  ` +
+        `p=${c.cyan(fmtPct(prediction.bestProb))}  ` +
+        `margem=${c.cyan(fmtPct(prediction.confidence))}` +
+        (prediction.usedFallback ? `  ${c.yellow('(fallback)')}` : '')
+    );
+
+    rounds[data.id] = prediction.bestColor;
+  }
+});
+
+emitter.on('rollComplete', (data) => {
+  const match = rounds[data.id];
+  if (!match) return;
+
+  const colorNumber = colorsNumberedInverted[data.color];
+
+  if (colorNumber === match) {
+    console.log(`${c.green('DEU BOM:')} ${c.cyan(data.color)}\n`);
+  } else if (match) {
+    console.log(`${c.red('DEU RUIM:')} ${c.cyan(data.color)}\n`);
+  }
+
+  delete rounds[data.id];
+});

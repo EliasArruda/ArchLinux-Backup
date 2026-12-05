@@ -1,0 +1,12 @@
+@page "/advanced"
+@rendermode InteractiveServer
+
+<input @bind="search" @bind:event="oninput" placeholder="Pesquisar">
+
+@code {
+  private string search { get; set; } = string.Empty;
+
+  public List<Transaction> filteredTransaction
+  {
+  }
+}

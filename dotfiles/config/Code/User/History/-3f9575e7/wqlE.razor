@@ -1,0 +1,8 @@
+@page "/advanced"
+@rendermode InteractiveServer
+
+<input @bind="" @bind:event="oninput" placeholder="Pesquisar">
+
+@code {
+  private readonly string search { get; set; } = string.Empty;
+}

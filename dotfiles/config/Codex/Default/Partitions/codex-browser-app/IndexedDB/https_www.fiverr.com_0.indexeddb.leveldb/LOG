@@ -1,0 +1,25 @@
+2026/10/15-13:22:22.752 24a14 Reusing MANIFEST /home/sukespinho/.config/Codex/Default/Partitions/codex-browser-app/IndexedDB/https_www.fiverr.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/10/15-13:22:22.752 24a14 Recovering log #128
+2026/10/15-13:22:22.752 24a14 Reusing old log /home/sukespinho/.config/Codex/Default/Partitions/codex-browser-app/IndexedDB/https_www.fiverr.com_0.indexeddb.leveldb/000128.log 
+2026/10/15-13:22:22.752 24a14 Delete type=2 #127
+2026/10/15-13:22:41.780 24a12 Level-0 table #133: started
+2026/10/15-13:22:41.781 24a12 Level-0 table #133: 1078 bytes OK
+2026/10/15-13:22:41.782 24a12 Delete type=0 #128
+2026/10/15-13:22:41.782 24a12 Manual compaction at level-0 from '\x007\x00\x00\x00' @ 72057594037927935 : 1 .. '\x008\x00\x00\x00' @ 0 : 0; will stop at '\x008\x00\x00\x05' @ 13270 : 1
+2026/10/15-13:22:41.782 24a12 Compacting 1@0 + 1@1 files
+2026/10/15-13:22:41.784 24a12 Generated table #134@0: 56 keys, 1499 bytes
+2026/10/15-13:22:41.784 24a12 Compacted 1@0 + 1@1 files => 1499 bytes
+2026/10/15-13:22:41.785 24a12 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/10/15-13:22:41.785 24a12 Delete type=2 #133
+2026/10/15-13:22:41.785 24a12 Manual compaction at level-0 from '\x008\x00\x00\x05' @ 13270 : 1 .. '\x008\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/10/15-13:22:41.884 24a12 Level-0 table #136: started
+2026/10/15-13:22:41.885 24a12 Level-0 table #136: 499 bytes OK
+2026/10/15-13:22:41.887 24a12 Delete type=0 #132
+2026/10/15-13:22:41.887 24a12 Delete type=2 #130
+2026/10/15-13:22:41.887 24a12 Manual compaction at level-0 from '\x008\x00\x00\x00' @ 72057594037927935 : 1 .. '\x009\x00\x00\x00' @ 0 : 0; will stop at '\x008\x00\x00\x05' @ 13297 : 0
+2026/10/15-13:22:41.887 24a12 Compacting 1@0 + 1@1 files
+2026/10/15-13:22:41.888 24a12 Generated table #137@0: 54 keys, 1471 bytes
+2026/10/15-13:22:41.888 24a12 Compacted 1@0 + 1@1 files => 1471 bytes
+2026/10/15-13:22:41.889 24a12 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/10/15-13:22:41.889 24a12 Delete type=2 #136
+2026/10/15-13:22:41.889 24a12 Manual compaction at level-0 from '\x008\x00\x00\x05' @ 13297 : 0 .. '\x009\x00\x00\x00' @ 0 : 0; will stop at (end)

@@ -1,0 +1,34 @@
+@page "/stream"
+@attribute [StreamRendering]
+
+@if (Products is null)
+{
+    <p>Carregando...</p>
+}
+else
+{
+    @foreach (var products in Products)
+    {
+        <span>@products</span>
+    }
+}
+
+@RendererInfo.Name
+
+@code
+{
+    [PersistentState]
+    public List<string>? Products { get; set; }
+
+    private async Task<List<string>> BuscarProduto()
+    {
+        await Task.Delay(2000);
+
+        return ["Mouse", "Teclado", "Tablet"];
+    }
+
+    protected override async Task OnInitializedAsync()
+    {
+        Products ??= await BuscarProduto();
+    }
+}

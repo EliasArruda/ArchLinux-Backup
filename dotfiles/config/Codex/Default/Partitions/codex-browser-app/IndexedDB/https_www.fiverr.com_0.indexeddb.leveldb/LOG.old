@@ -1,0 +1,46 @@
+2026/10/15-13:21:17.831 24a1a Reusing MANIFEST /home/sukespinho/.config/Codex/Default/Partitions/codex-browser-app/IndexedDB/https_www.fiverr.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/10/15-13:21:17.831 24a1a Recovering log #116
+2026/10/15-13:21:17.831 24a1a Reusing old log /home/sukespinho/.config/Codex/Default/Partitions/codex-browser-app/IndexedDB/https_www.fiverr.com_0.indexeddb.leveldb/000116.log 
+2026/10/15-13:21:18.883 24a1a Level-0 table #120: started
+2026/10/15-13:21:18.885 24a1a Level-0 table #120: 1283 bytes OK
+2026/10/15-13:21:18.887 24a1a Delete type=0 #116
+2026/10/15-13:21:18.887 24a1a Manual compaction at level-0 from '\x003\x00\x00\x00' @ 72057594037927935 : 1 .. '\x004\x00\x00\x00' @ 0 : 0; will stop at '\x003\x00\x00\x05' @ 13165 : 1
+2026/10/15-13:21:18.887 24a1a Compacting 1@0 + 1@1 files
+2026/10/15-13:21:18.888 24a1a Generated table #121@0: 28 keys, 1102 bytes
+2026/10/15-13:21:18.888 24a1a Compacted 1@0 + 1@1 files => 1102 bytes
+2026/10/15-13:21:18.889 24a1a compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/10/15-13:21:18.889 24a1a Delete type=2 #120
+2026/10/15-13:21:18.889 24a1a Manual compaction at level-0 from '\x003\x00\x00\x05' @ 13165 : 1 .. '\x004\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/10/15-13:21:18.890 24a1a Level-0 table #123: started
+2026/10/15-13:21:18.891 24a1a Level-0 table #123: 545 bytes OK
+2026/10/15-13:21:18.892 24a1a Delete type=0 #119
+2026/10/15-13:21:18.892 24a1a Delete type=2 #117
+2026/10/15-13:21:18.892 24a1a Manual compaction at level-0 from '\x004\x00\x00\x00' @ 72057594037927935 : 1 .. '\x005\x00\x00\x00' @ 0 : 0; will stop at '\x004\x00\x00\x05' @ 13182 : 1
+2026/10/15-13:21:18.892 24a1a Compacting 1@0 + 1@1 files
+2026/10/15-13:21:18.893 24a1a Generated table #124@0: 33 keys, 1182 bytes
+2026/10/15-13:21:18.893 24a1a Compacted 1@0 + 1@1 files => 1182 bytes
+2026/10/15-13:21:18.894 24a1a compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/10/15-13:21:18.895 24a1a Delete type=2 #123
+2026/10/15-13:21:18.895 24a1a Manual compaction at level-0 from '\x004\x00\x00\x05' @ 13182 : 1 .. '\x005\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/10/15-13:22:01.251 24a1a Level-0 table #126: started
+2026/10/15-13:22:01.253 24a1a Level-0 table #126: 1087 bytes OK
+2026/10/15-13:22:01.254 24a1a Delete type=2 #121
+2026/10/15-13:22:01.254 24a1a Delete type=0 #122
+2026/10/15-13:22:01.254 24a1a Manual compaction at level-0 from '\x005\x00\x00\x00' @ 72057594037927935 : 1 .. '\x006\x00\x00\x00' @ 0 : 0; will stop at '\x006\x00\x00\x05' @ 13220 : 1
+2026/10/15-13:22:01.254 24a1a Compacting 1@0 + 1@1 files
+2026/10/15-13:22:01.256 24a1a Generated table #127@0: 42 keys, 1332 bytes
+2026/10/15-13:22:01.256 24a1a Compacted 1@0 + 1@1 files => 1332 bytes
+2026/10/15-13:22:01.257 24a1a compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/10/15-13:22:01.257 24a1a Delete type=2 #126
+2026/10/15-13:22:01.257 24a12 Manual compaction at level-0 from '\x006\x00\x00\x05' @ 13220 : 1 .. '\x006\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/10/15-13:22:01.257 24a12 Level-0 table #129: started
+2026/10/15-13:22:01.259 24a12 Level-0 table #129: 502 bytes OK
+2026/10/15-13:22:01.260 24a12 Delete type=0 #125
+2026/10/15-13:22:01.260 24a12 Delete type=2 #124
+2026/10/15-13:22:01.261 24a1a Manual compaction at level-0 from '\x006\x00\x00\x00' @ 72057594037927935 : 1 .. '\x007\x00\x00\x00' @ 0 : 0; will stop at '\x006\x00\x00\x05' @ 13247 : 0
+2026/10/15-13:22:01.261 24a1a Compacting 1@0 + 1@1 files
+2026/10/15-13:22:01.262 24a1a Generated table #130@0: 44 keys, 1348 bytes
+2026/10/15-13:22:01.262 24a1a Compacted 1@0 + 1@1 files => 1348 bytes
+2026/10/15-13:22:01.263 24a1a compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/10/15-13:22:01.263 24a1a Delete type=2 #129
+2026/10/15-13:22:01.263 24a12 Manual compaction at level-0 from '\x006\x00\x00\x05' @ 13247 : 0 .. '\x007\x00\x00\x00' @ 0 : 0; will stop at (end)

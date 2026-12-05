@@ -1,0 +1,12 @@
+﻿@page "/"
+@rendermode InteractiveServer
+
+<h1>FinanceFlow</h1>
+
+@code {
+  private sealed class User
+  {
+    public required string Name { get; init; }
+    public required string Email { get; init; }
+  }
+}

@@ -1,0 +1,8 @@
+name: Local Config
+version: 1.0.0
+schema: v1
+models: 
+  - title: "Gemma 4 (Cloud)"
+    model: "gemma-4-31b"
+    provider: "google"
+    apiKey: "COLE_SUA_CHAVE_API_AQUI"

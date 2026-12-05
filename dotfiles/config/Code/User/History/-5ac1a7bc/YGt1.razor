@@ -1,0 +1,39 @@
+@page "/room/{RoomId}"
+
+@inject IJSRuntime JS
+@inject RoomManager RoomManager
+@inject NavigationManager Navigation
+
+<div class="w-full h-full p-4">
+  <video @ref="videoElement" class="w-full h-full border border-border object-contain" autoplay></video>
+</div>
+
+@code {
+  [Parameter]
+  public string RoomId { get; set; } = string.Empty;
+
+  private RoomModel? _room;
+  private ElementReference videoElement;
+
+  protected override async Task OnAfterRenderAsync(bool firstRender)
+  {
+    if (firstRender)
+    {
+      await JS.InvokeVoidAsync(
+        "attachScreenShare",
+        videoElement
+      );
+    }
+  }
+
+  protected override void OnParametersSet()
+  {
+    _room = RoomManager.GetRoom(RoomId);
+
+    if (_room is null)
+    {
+      Navigation.NavigateTo("/");
+      return;
+    }
+  }
+}

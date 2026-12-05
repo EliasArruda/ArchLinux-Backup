@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Screen Share Test</title>
+    </head>
+
+    <body>
+        <h1>Screen Share Test</h1>
+
+        <button id="start">Compartilhar tela</button>
+
+        <button id="stop">Parar</button>
+
+        <br /><br />
+
+        <video
+            id="preview"
+            autoplay
+            muted
+            playsinline
+            style="width: 800px; max-width: 100%; background: black"
+        ></video>
+
+        <script>
+            let stream = null;
+
+            const video = document.getElementById("preview");
+            const startButton = document.getElementById("start");
+            const stopButton = document.getElementById("stop");
+
+            startButton.addEventListener("click", async () => {
+                try {
+                    stream = await navigator.mediaDevices.getDisplayMedia({
+                        video: true,
+                        audio: true,
+                    });
+
+                    video.srcObject = stream;
+
+                    console.log("Stream:", stream);
+                    console.log("Tracks:", stream.getTracks());
+                    console.log("Video:", stream.getVideoTracks());
+                    console.log("Audio:", stream.getAudioTracks());
+
+                    const videoTrack = stream.getVideoTracks()[0];
+
+                    if (videoTrack) {
+                        console.log("Settings:", videoTrack.getSettings());
+                        console.log("Capabilities:", videoTrack.getCapabilities());
+                    }
+
+                    // Detecta quando o usuário clica em
+                    // "Parar compartilhamento" pelo navegador.
+                    videoTrack?.addEventListener("ended", () => {
+                        console.log("Compartilhamento encerrado.");
+                        video.srcObject = null;
+                        stream = null;
+                    });
+                } catch (error) {
+                    console.error("Erro ao compartilhar:", error);
+                }
+            });
+
+            stopButton.addEventListener("click", () => {
+                if (!stream) return;
+
+                stream.getTracks().forEach((track) => {
+                    track.stop();
+                });
+
+                video.srcObject = null;
+                stream = null;
+
+                console.log("Compartilhamento parado.");
+            });
+        </script>
+    </body>
+</html>

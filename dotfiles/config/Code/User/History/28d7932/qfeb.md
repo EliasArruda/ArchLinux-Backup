@@ -1,0 +1,42 @@
+## OnInitializedAsync
+
+Executa quando a instancia do componente é inicializado
+
+- **Motivos para uso**:
+
+```txt
+Carregar configurações
+Carregar dados iniciais
+Preparar o estado da página
+```
+
+- **Exemplo**:
+
+```razor
+@page "/initial"
+@rendermode InteractiveServer
+
+@if (IsLoading)
+{
+    <p>Carregando...</p>
+}
+else
+{
+    <p>@Message</p>
+}
+
+@code
+{
+    private bool IsLoading = true;
+    private string Message { get; set; } = string.Empty;
+
+    protected override async Task OnInitializedAsync()
+    {
+        // simulando uma consulta
+        await Task.Delay(1000);
+
+        Message = "Carregado com sucesso a consulta";
+        IsLoading = false;
+    }
+}
+```

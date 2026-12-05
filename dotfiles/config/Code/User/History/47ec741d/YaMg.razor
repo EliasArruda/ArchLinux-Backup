@@ -1,0 +1,13 @@
+@page "/Jobs"
+@using CareerOS.Infrastructure.Jobs
+@inject JobCollector JobCollector
+
+<button onclick="@Test">Scrappy</button>
+
+@code {
+  private async Task Test()
+  {
+    var html = await JobCollector.CollectAsync("");
+    Console.WriteLine(html);
+  }
+}

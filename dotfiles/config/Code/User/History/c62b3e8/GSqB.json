@@ -1,0 +1,13 @@
+[
+    {
+        "key": "ctrl+s",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                "vscode-neovim.escape",
+                "workbench.action.files.save"
+            ]
+        },
+        "when": "editorTextFocus && neovim.mode == 'insert'"
+    }
+]

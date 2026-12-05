@@ -1,0 +1,21 @@
+@page "/authorized"
+@using Microsoft.AspNetCore.Authorization
+@using Microsoft.AspNetCore.Components.Authorization
+
+@attribute [Authorize(Roles = "Fake")]
+
+<h3>Bem-vindo à Área Secreta!</h3>
+<p>Apenas usuários com a Role 'Fake' podem ver isso.</p>
+
+<AuthorizeView Roles="Fake">
+    <Authorized>
+        <div class="alert alert-success">
+            Você tem permissão de Administrador Fake! 🚀
+        </div>
+    </Authorized>
+    <NotAuthorized>
+        <div class="alert alert-danger">
+            Você está logado, mas NÃO tem a role 'Fake'. Acesso negado.
+        </div>
+    </NotAuthorized>
+</AuthorizeView>

@@ -1,0 +1,57 @@
+@using Flowly.Shared.Components.Container
+@using Flowly.Shared.Components.Stack
+
+@if (_visible)
+{
+    <Container Class="
+        min-w-80 max-w-sm
+        min-h-20
+        absolute bottom-5 right-5
+        overflow-hidden
+        border border-border
+        bg-background
+        rounded-xl
+        shadow-lg
+        z-50
+        ">
+        <Stack Direction="Stack.StackDirection.Row" Class="w-full min-h-20 items-stretch">
+            <div class="
+                flex w-20 shrink-0
+                items-center justify-center
+                @IconBackgroundClass
+                @IconColorClass
+                ">
+                <Blazicon Svg="@AlertIcon" class="text-3xl" />
+            </div>
+
+            <div class="
+                flex flex-1 flex-col
+                justify-center
+                px-5 py-3
+                ">
+                <span class="text-sm font-semibold text-foreground">
+                    @AlertTitle
+                </span>
+
+                @if (!string.IsNullOrWhiteSpace(Text))
+                {
+                    <span class="mt-1 text-sm text-muted-foreground">
+                        @Text
+                    </span>
+                }
+            </div>
+
+            <button type="button" @onclick="CloseAsync" aria-label="Fechar" class="
+                flex w-12 shrink-0
+                items-center justify-center
+                cursor-pointer
+                text-muted-foreground
+                transition-colors
+                hover:bg-muted
+                hover:text-foreground
+                ">
+                <Blazicon Svg="Lucide.X" class="text-lg" />
+            </button>
+        </Stack>
+    </Container>
+}

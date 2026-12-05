@@ -1,0 +1,10 @@
+@page "/auth/login"
+@using Subscrify.Application.DTOs.Auth
+@using Subscrify.Web.Components.Layout
+@using Subscrify.Web.Components.UI.Primitives.Enums
+@using Subscrify.Web.Components.UI.Primitives.Template.FormTemplate
+
+<AuthLayout>
+    <FormTemplate T="AuthUserDto" OnValidSubmit="OnValidSubmit" CurrentForm="FormType.Login" />
+</AuthLayout>
+

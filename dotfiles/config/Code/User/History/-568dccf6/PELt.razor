@@ -1,0 +1,29 @@
+@using Flowly.Shared.Components.Input
+<EditForm
+    Model="Dto"
+    FormName="FormName"
+    class="flex flex-col gap-4">
+    <Input
+        type="text"
+        Label="Full Name"
+        placeholder="John Doe" />
+
+    <Input
+        type="email"
+        Label="Email"
+        placeholder="name@example.com" />
+
+    <Input
+        type="password"
+        Label="Password"
+        placeholder="••••••••" />
+</EditForm>
+
+@code
+{
+    [Parameter]
+    public object Dto { get; set; } = new();
+
+    [Parameter]
+    public string FormName { get; set; } = string.Empty;
+}

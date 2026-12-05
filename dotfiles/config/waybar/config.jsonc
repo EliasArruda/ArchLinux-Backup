@@ -1,0 +1,131 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 36,
+    "spacing": 0,
+    "exclusive": true,
+    "passthrough": false,
+    "fixed-center": true,
+    "modules-left": [
+        "custom/launcher",
+        "sway/workspaces",
+        "sway/window",
+        "custom/music-player"
+    ],
+    "modules-center": [
+        "clock",
+        "clock#date"
+    ],
+    "modules-right": [
+        "custom/screen-recorder",
+        "pulseaudio",
+        "pulseaudio#microphone",
+        "tray"
+    ],
+    "custom/screen-recorder": {
+        "exec": "~/.config/waybar/modules/screen_recorder_init.sh | jq -c '.text = (if .class == \"recording\" then \" REC\" else \"\" end)'",
+        "interval": 1,
+        "return-type": "json",
+        "format": "{}",
+        "on-click": "~/.config/waybar/modules/screen_recorder.sh save",
+        "on-click-middle": "~/.config/waybar/modules/screen_recorder.sh restart",
+        "on-click-right": "~/.config/waybar/modules/screen_recorder.sh stop"
+    },
+    "custom/music-player": {
+        "interval": 1,
+        "format": "{}",
+        "return-type": "json",
+        "exec": "~/.config/waybar/modules/music_player.sh grep",
+        "on-click": "~/.config/waybar/modules/music_player.sh previous",
+        "on-click-middle": "~/.config/waybar/modules/music_player.sh pause",
+        "on-click-right": "~/.config/waybar/modules/music_player.sh next",
+        "max-length": 24,
+        "escape": true
+    },
+    "sway/workspaces": {
+        "on-click": "activate",
+        "format": "{name}",
+        "all-outputs": true,
+        "disable-scroll": false,
+        "active-only": false
+    },
+    "sway/window": {
+        "format": "{}",
+        "icon": true,
+        "icon-size": 16,
+        "max-length": 20
+    },
+    "tray": {
+        "show-passive-items": true,
+        "spacing": 10
+    },
+    "clock": {
+        "tooltip": false,
+        "format": "  {:%H:%M}"
+    },
+    "clock#date": {
+        "format": "{:%d %b}",
+        "tooltip-format": "<tt>{calendar}</tt>",
+        "calendar": {
+            "mode": "month",
+            "mode-mon-col": 3,
+            "on-click-right": "mode",
+            "format": {
+                "months": "<span color='#f5e0dc'><b>{}</b></span>",
+                "weekdays": "<span color='#f9e2af'><b>{}</b></span>",
+                "today": "<span color='#f38ba8'><b>{}</b></span>"
+            }
+        },
+        "actions": {
+            "on-click-right": "mode"
+        },
+        "max-length": 28
+    },
+    "pulseaudio": {
+        "format": "{icon} {volume}%",
+        "format-muted": "  muted",
+        "format-icons": {
+            "headphone": " ",
+            "hands-free": "󰂑",
+            "headset": "󰂑",
+            "phone": "",
+            "portable": "",
+            "car": "",
+            "default": [
+                " ",
+                " ",
+                " "
+            ]
+        },
+        "on-click-middle": "pamixer -t",
+        "on-click": "pavucontrol"
+    },
+    "pulseaudio#microphone": {
+        "format": "{format_source}",
+        "format-source": " {volume}%",
+        "format-source-muted": "",
+        "on-click": "pavucontrol -t 4",
+        "on-click-middle": "pactl set-source-mute @DEFAULT_SOURCE@ toggle",
+        "on-scroll-up": "pactl set-source-volume @DEFAULT_SOURCE@ +5%",
+        "on-scroll-down": "pactl set-source-volume @DEFAULT_SOURCE@ -5%",
+        "tooltip-format": "{source_desc} | {source_volume}%"
+    },
+    "custom/sep": {
+        "format": "|",
+        "tooltip": false
+    },
+    "custom/power": {
+        "tooltip": false,
+        "on-click": "~/.config/rofi/powermenu/type-2/powermenu.sh &",
+        "format": "⏻ "
+    },
+    "margin-top": 6,
+    "margin-left": 8,
+    "margin-right": 8,
+    "margin-bottom": 4,
+    "custom/launcher": {
+        "format": "󰣇",
+        "tooltip-format": "Abrir aplicativos",
+        "on-click": "wofi --show drun"
+    }
+}

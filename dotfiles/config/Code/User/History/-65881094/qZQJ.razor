@@ -1,0 +1,9 @@
+@using Microsoft.AspNetCore.Components.Routing
+@if (Href is not null)
+{
+    <button>@ChildContent</button>
+}
+else
+{
+    <NavLink href="@Href">@ChildContent</NavLink>
+}

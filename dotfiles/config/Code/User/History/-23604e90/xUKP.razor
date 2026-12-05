@@ -1,0 +1,17 @@
+@page "/initial"
+@rendermode InteractiveWebAssembly
+
+@code
+{
+    private bool IsLoading = true;
+    private string Message { get; set; } = string.Empty;
+
+    protected override async Task OnInitializedAsync()
+    {
+        // simular uma consulta
+        await Task.Delay(1000);
+
+        Message = "Carregado com sucesso";
+        IsLoading = false;
+    }
+}

@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.340.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudyGTK", "\home\sukespinho\studyprojects\APRENDENDO\StudyGTK\StudyGTK.csproj", "{D5E90F90-8074-2492-0469-B2CE8DF9AF4E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D5E90F90-8074-2492-0469-B2CE8DF9AF4E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D5E90F90-8074-2492-0469-B2CE8DF9AF4E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D5E90F90-8074-2492-0469-B2CE8DF9AF4E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D5E90F90-8074-2492-0469-B2CE8DF9AF4E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7533C564-8A82-4D9A-B22C-6F017C0B177C}
+	EndGlobalSection
+EndGlobal

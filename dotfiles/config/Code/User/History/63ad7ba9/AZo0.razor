@@ -1,0 +1,51 @@
+@using Subscrify.Web.Components.UI.Primitives.Enums
+<div class="@ContainerClass">
+  @ChildContent
+</div>
+
+@code {
+  [Parameter] public RenderFragment? ChildContent { get; set; }
+
+  [Parameter] public PositionType Position { get; set; } = PositionType.START;
+  [Parameter] public string Padding { get; set; } = string.Empty;
+  [Parameter] public string Gap { get; set; } = string.Empty;
+  [Parameter] public DirectionType Direction { get; set; } = DirectionType.ROW;
+  [Parameter]
+  public string ClassName { get; set; } = string.Empty;
+
+  private string ContainerClass =>
+      $"flex  {GetDirection()} {GetPaddingClass()} {GetPosition()} {GetGapClass()} {ClassName}";
+
+  private string GetPaddingClass() => Padding switch
+  {
+    "1" => "p-1",
+    "2" => "p-2",
+    "4" => "p-4",
+    "6" => "p-6",
+    _ => string.Empty,
+  };
+
+  private string GetGapClass() => Gap switch
+  {
+    "1" => "gap-1",
+    "2" => "gap-2",
+    "4" => "gap-4",
+    "6" => "gap-6",
+    _ => string.Empty,
+  };
+
+  private string GetPosition() => Position switch
+  {
+    PositionType.CENTER => "justify-center items-center",
+    PositionType.START => "justify-start items-start",
+    PositionType.END => "justify-end items-end",
+    _ => string.Empty,
+  };
+
+  private string GetDirection() => Direction switch
+  {
+    DirectionType.ROW => "flex-row",
+    DirectionType.COLUMN => "flex-col",
+    _ => string.Empty,
+  };
+}

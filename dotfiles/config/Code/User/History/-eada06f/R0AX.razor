@@ -1,0 +1,13 @@
+﻿@page "/"
+<PageTitle>Home</PageTitle>
+
+<button @onclick="Incrementar">Cliques: @Contador</button>
+
+@code {
+  private int Contador;
+
+  private void Incrementar()
+  {
+    Contador++;
+  }
+}

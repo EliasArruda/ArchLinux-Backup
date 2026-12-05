@@ -1,0 +1,564 @@
+10/13/2026, 1:08:12 PM 102 AutomaticUpdateCheck
+Checking for updates after 300000. Last Update Date: 2026-10-06T15:09:11.544Z. Current Date: 2026-10-13T16:08:12.066Z
+
+10/13/2026, 1:08:12 PM 103 AutomaticUpdateCheck
+Commencing updates at 1791907692103 in 300000 ms.
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension TypeScriptTeam.jsts-chat-features for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.csharp for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.dotenv for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.mermaid-markdown-features for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.prompt for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension 0xtanzim.filetree-pro for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension adrianwilczynski.alpine-js-intellisense for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension be5invis.vscode-custom-css for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension bradlc.vscode-tailwindcss for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension cweijan.dbclient-jdbc for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension cweijan.vscode-database-client2 for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension dbaeumer.vscode-eslint for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension esbenp.prettier-vscode for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension formulahendry.auto-close-tag for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension formulahendry.auto-rename-tag for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension golang.go for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension humao.rest-client for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension iranon.jelly-cursor for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension meganrogge.template-string-converter for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension miguelsolorio.symbols for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension morwils.copy-errors for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension ms-azuretools.vscode-containers for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension ms-dotnettools.csdevkit for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension ms-dotnettools.csharp for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension ms-dotnettools.vscode-dotnet-runtime for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension ms-vscode.makefile-tools for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension RimuruChan.vscode-fix-checksums-next for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension ritwickdey.LiveServer for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension ryuta46.multi-command for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension shd101wyy.markdown-preview-enhanced for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension sukespinho.sukespinho-keymaps for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension TakumiI.markdowntable for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension Tul.ayu-dark-purple for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension usernamehw.errorlens for .NET installation requests
+
+10/13/2026, 1:08:12 PM 105 DotnetVSCodeExtensionFound
+true
+Checking extension Vue.volar for .NET installation requests
+
+10/13/2026, 1:08:15 PM 336 DotnetFindPathCommandInvoked
+The find path command was invoked.
+{"acquireContext":{"version":"10.0.5","requestingExtensionId":"ms-dotnettools.csharp","architecture":"x64","mode":"aspnetcore"},"versionSpecRequirement":"greater_than_or_equal","rejectPreviews":true}
+
+10/13/2026, 1:08:15 PM 337 DotnetFindPathLookupSetting
+Looking up vscode setting.
+
+10/13/2026, 1:08:15 PM 338 [b05c3587-ac27-4447-b540-2b7aa80ed0a1] CacheGetEvent
+Checking the cache at 2026-10-13T16:08:15.338Z
+"dotnet" --list-runtimes --arch x64{"cwd":"/home/sukespinho/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-3.2.0/dist","encoding":"utf8","env":"HOME: /home/sukespinho\nLANG: en_US.UTF-8\nPATH: /home/sukespinho/.local/share/mise/installs/ruby/latest/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.bun/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/sukespinho/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin\nPWD: /home/sukespinho/studyprojects/APRENDENDO/Test\nSHELL: /usr/bin/bash\nTERM: xterm-kitty\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/sukespinho/.config/Code/CachedData/1b6a188127eeaf9194f945eb6eb89a657e93c54c\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 155810\nXDG_RUNTIME_DIR: /run/user/1000\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+undefined
+true
+
+10/13/2026, 1:08:15 PM 338 [b05c3587-ac27-4447-b540-2b7aa80ed0a1] CommandExecutionEvent
+Executing command "dotnet" --list-runtimes --arch x64 with options {"env":"HOME: /home/sukespinho\nLANG: en_US.UTF-8\nPATH: /home/sukespinho/.local/share/mise/installs/ruby/latest/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.bun/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/sukespinho/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin\nPWD: /home/sukespinho/studyprojects/APRENDENDO/Test\nSHELL: /usr/bin/bash\nTERM: xterm-kitty\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/sukespinho/.config/Code/CachedData/1b6a188127eeaf9194f945eb6eb89a657e93c54c\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 155810\nXDG_RUNTIME_DIR: /run/user/1000\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","dotnetInstallToolCacheTtlMs":9000,"cwd":"/home/sukespinho/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-3.2.0/dist","shell":true,"encoding":"utf8"}.
+
+10/13/2026, 1:08:15 PM 439 DotnetFindPathCommandInvoked
+The find path command was invoked.
+{"acquireContext":{"version":"10.0.9","requestingExtensionId":"ms-dotnettools.csdevkit","architecture":"x64","mode":"runtime"},"versionSpecRequirement":"latestFeature","rejectPreviews":true}
+
+10/13/2026, 1:08:15 PM 439 DotnetFindPathLookupSetting
+Looking up vscode setting.
+
+10/13/2026, 1:08:15 PM 440 [01372155-428d-4dc7-9b49-ea90d512423c] CacheGetEvent
+Checking the cache at 2026-10-13T16:08:15.440Z
+"dotnet" --list-runtimes --arch x64{"cwd":"/home/sukespinho/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-3.2.0/dist","encoding":"utf8","env":"HOME: /home/sukespinho\nLANG: en_US.UTF-8\nPATH: /home/sukespinho/.local/share/mise/installs/ruby/latest/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.bun/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/sukespinho/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin\nPWD: /home/sukespinho/studyprojects/APRENDENDO/Test\nSHELL: /usr/bin/bash\nTERM: xterm-kitty\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/sukespinho/.config/Code/CachedData/1b6a188127eeaf9194f945eb6eb89a657e93c54c\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 155810\nXDG_RUNTIME_DIR: /run/user/1000\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+undefined
+true
+
+10/13/2026, 1:08:15 PM 440 [01372155-428d-4dc7-9b49-ea90d512423c] CommandExecutionEvent
+Executing command "dotnet" --list-runtimes --arch x64 with options {"env":"HOME: /home/sukespinho\nLANG: en_US.UTF-8\nPATH: /home/sukespinho/.local/share/mise/installs/ruby/latest/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.bun/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/sukespinho/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin\nPWD: /home/sukespinho/studyprojects/APRENDENDO/Test\nSHELL: /usr/bin/bash\nTERM: xterm-kitty\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/sukespinho/.config/Code/CachedData/1b6a188127eeaf9194f945eb6eb89a657e93c54c\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 155810\nXDG_RUNTIME_DIR: /run/user/1000\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","dotnetInstallToolCacheTtlMs":9000,"cwd":"/home/sukespinho/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-3.2.0/dist","shell":true,"encoding":"utf8"}.
+
+10/13/2026, 1:08:15 PM 446 [b05c3587-ac27-4447-b540-2b7aa80ed0a1] CommandExecutionTimer
+The command "dotnet" --list-runtimes --arch x64 took 106.64 ms to run.
+106.64
+ "dotnet" --list-runtimes --arch x64
+2a2e2b4dc23d60b8356d9051902716865c635a4686dba329ca4f53e13e8fc78f
+
+10/13/2026, 1:08:15 PM 446 [b05c3587-ac27-4447-b540-2b7aa80ed0a1] CommandExecutionStatusEvent
+The command "dotnet" --list-runtimes --arch x64 exited:
+0.
+
+10/13/2026, 1:08:15 PM 447 [b05c3587-ac27-4447-b540-2b7aa80ed0a1] CommandExecutionStdOut
+The command "dotnet" --list-runtimes --arch x64 encountered stdout:
+Microsoft.AspNetCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]
+Microsoft.AspNetCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]
+Microsoft.NETCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.NETCore.App]
+Microsoft.NETCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.NETCore.App]
+
+
+10/13/2026, 1:08:15 PM 447 [b05c3587-ac27-4447-b540-2b7aa80ed0a1] CommandExecutionStdError
+The command "dotnet" --list-runtimes --arch x64 encountered stderr:
+
+
+10/13/2026, 1:08:15 PM 447 [b05c3587-ac27-4447-b540-2b7aa80ed0a1] CachePutEvent
+Adding to the cache at 2026-10-13T16:08:15.447Z
+"dotnet" --list-runtimes --arch x64{"cwd":"/home/sukespinho/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-3.2.0/dist","encoding":"utf8","env":"HOME: /home/sukespinho\nLANG: en_US.UTF-8\nPATH: /home/sukespinho/.local/share/mise/installs/ruby/latest/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.bun/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/sukespinho/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin\nPWD: /home/sukespinho/studyprojects/APRENDENDO/Test\nSHELL: /usr/bin/bash\nTERM: xterm-kitty\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/sukespinho/.config/Code/CachedData/1b6a188127eeaf9194f945eb6eb89a657e93c54c\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 155810\nXDG_RUNTIME_DIR: /run/user/1000\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.AspNetCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]\nMicrosoft.AspNetCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]\nMicrosoft.NETCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\nMicrosoft.NETCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+9000
+true
+
+10/13/2026, 1:08:15 PM 448 [b05c3587-ac27-4447-b540-2b7aa80ed0a1] CacheGetEvent
+Checking the cache at 2026-10-13T16:08:15.448Z
+"/usr/share/dotnet/dotnet" --list-runtimes --arch x64{"cwd":"/home/sukespinho/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-3.2.0/dist","encoding":"utf8","env":"HOME: /home/sukespinho\nLANG: en_US.UTF-8\nPATH: /home/sukespinho/.local/share/mise/installs/ruby/latest/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.bun/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/sukespinho/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin\nPWD: /home/sukespinho/studyprojects/APRENDENDO/Test\nSHELL: /usr/bin/bash\nTERM: xterm-kitty\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/sukespinho/.config/Code/CachedData/1b6a188127eeaf9194f945eb6eb89a657e93c54c\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 155810\nXDG_RUNTIME_DIR: /run/user/1000\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+undefined
+true
+
+10/13/2026, 1:08:15 PM 448 [b05c3587-ac27-4447-b540-2b7aa80ed0a1] CommandExecutionEvent
+Executing command "/usr/share/dotnet/dotnet" --list-runtimes --arch x64 with options {"env":"HOME: /home/sukespinho\nLANG: en_US.UTF-8\nPATH: /home/sukespinho/.local/share/mise/installs/ruby/latest/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.bun/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/sukespinho/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin\nPWD: /home/sukespinho/studyprojects/APRENDENDO/Test\nSHELL: /usr/bin/bash\nTERM: xterm-kitty\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/sukespinho/.config/Code/CachedData/1b6a188127eeaf9194f945eb6eb89a657e93c54c\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 155810\nXDG_RUNTIME_DIR: /run/user/1000\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","dotnetInstallToolCacheTtlMs":9000,"cwd":"/home/sukespinho/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-3.2.0/dist","shell":true,"encoding":"utf8"}.
+
+10/13/2026, 1:08:15 PM 485 [01372155-428d-4dc7-9b49-ea90d512423c] CommandExecutionTimer
+The command "dotnet" --list-runtimes --arch x64 took 44.97 ms to run.
+44.97
+ "dotnet" --list-runtimes --arch x64
+2a2e2b4dc23d60b8356d9051902716865c635a4686dba329ca4f53e13e8fc78f
+
+10/13/2026, 1:08:15 PM 485 [01372155-428d-4dc7-9b49-ea90d512423c] CommandExecutionStatusEvent
+The command "dotnet" --list-runtimes --arch x64 exited:
+0.
+
+10/13/2026, 1:08:15 PM 485 [01372155-428d-4dc7-9b49-ea90d512423c] CommandExecutionStdOut
+The command "dotnet" --list-runtimes --arch x64 encountered stdout:
+Microsoft.AspNetCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]
+Microsoft.AspNetCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]
+Microsoft.NETCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.NETCore.App]
+Microsoft.NETCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.NETCore.App]
+
+
+10/13/2026, 1:08:15 PM 485 [01372155-428d-4dc7-9b49-ea90d512423c] CommandExecutionStdError
+The command "dotnet" --list-runtimes --arch x64 encountered stderr:
+
+
+10/13/2026, 1:08:15 PM 485 [01372155-428d-4dc7-9b49-ea90d512423c] CachePutEvent
+Adding to the cache at 2026-10-13T16:08:15.485Z
+"dotnet" --list-runtimes --arch x64{"cwd":"/home/sukespinho/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-3.2.0/dist","encoding":"utf8","env":"HOME: /home/sukespinho\nLANG: en_US.UTF-8\nPATH: /home/sukespinho/.local/share/mise/installs/ruby/latest/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.bun/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/sukespinho/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin\nPWD: /home/sukespinho/studyprojects/APRENDENDO/Test\nSHELL: /usr/bin/bash\nTERM: xterm-kitty\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/sukespinho/.config/Code/CachedData/1b6a188127eeaf9194f945eb6eb89a657e93c54c\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 155810\nXDG_RUNTIME_DIR: /run/user/1000\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.AspNetCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]\nMicrosoft.AspNetCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]\nMicrosoft.NETCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\nMicrosoft.NETCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+9000
+true
+
+10/13/2026, 1:08:15 PM 486 [01372155-428d-4dc7-9b49-ea90d512423c] CacheGetEvent
+Checking the cache at 2026-10-13T16:08:15.486Z
+"/usr/share/dotnet/dotnet" --list-runtimes --arch x64{"cwd":"/home/sukespinho/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-3.2.0/dist","encoding":"utf8","env":"HOME: /home/sukespinho\nLANG: en_US.UTF-8\nPATH: /home/sukespinho/.local/share/mise/installs/ruby/latest/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.bun/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/sukespinho/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin\nPWD: /home/sukespinho/studyprojects/APRENDENDO/Test\nSHELL: /usr/bin/bash\nTERM: xterm-kitty\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/sukespinho/.config/Code/CachedData/1b6a188127eeaf9194f945eb6eb89a657e93c54c\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 155810\nXDG_RUNTIME_DIR: /run/user/1000\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+undefined
+true
+
+10/13/2026, 1:08:15 PM 486 [01372155-428d-4dc7-9b49-ea90d512423c] CommandExecutionEvent
+Executing command "/usr/share/dotnet/dotnet" --list-runtimes --arch x64 with options {"env":"HOME: /home/sukespinho\nLANG: en_US.UTF-8\nPATH: /home/sukespinho/.local/share/mise/installs/ruby/latest/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.bun/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/sukespinho/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin\nPWD: /home/sukespinho/studyprojects/APRENDENDO/Test\nSHELL: /usr/bin/bash\nTERM: xterm-kitty\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/sukespinho/.config/Code/CachedData/1b6a188127eeaf9194f945eb6eb89a657e93c54c\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 155810\nXDG_RUNTIME_DIR: /run/user/1000\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","dotnetInstallToolCacheTtlMs":9000,"cwd":"/home/sukespinho/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-3.2.0/dist","shell":true,"encoding":"utf8"}.
+
+10/13/2026, 1:08:15 PM 501 [b05c3587-ac27-4447-b540-2b7aa80ed0a1] CommandExecutionTimer
+The command "/usr/share/dotnet/dotnet" --list-runtimes --arch x64 took 53.00 ms to run.
+53.00
+ "/usr/share/dotnet/dotnet" --list-runtimes --arch x64
+447e175f64e7f6b5fa8ac62b1fb89862ed5bf9eeb7de7af36a92eda396bf3f95
+
+10/13/2026, 1:08:15 PM 502 [b05c3587-ac27-4447-b540-2b7aa80ed0a1] CommandExecutionStatusEvent
+The command "/usr/share/dotnet/dotnet" --list-runtimes --arch x64 exited:
+0.
+
+10/13/2026, 1:08:15 PM 502 [b05c3587-ac27-4447-b540-2b7aa80ed0a1] CommandExecutionStdOut
+The command "/usr/share/dotnet/dotnet" --list-runtimes --arch x64 encountered stdout:
+Microsoft.AspNetCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]
+Microsoft.AspNetCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]
+Microsoft.NETCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.NETCore.App]
+Microsoft.NETCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.NETCore.App]
+
+
+10/13/2026, 1:08:15 PM 502 [b05c3587-ac27-4447-b540-2b7aa80ed0a1] CommandExecutionStdError
+The command "/usr/share/dotnet/dotnet" --list-runtimes --arch x64 encountered stderr:
+
+
+10/13/2026, 1:08:15 PM 502 [b05c3587-ac27-4447-b540-2b7aa80ed0a1] CachePutEvent
+Adding to the cache at 2026-10-13T16:08:15.502Z
+"/usr/share/dotnet/dotnet" --list-runtimes --arch x64{"cwd":"/home/sukespinho/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-3.2.0/dist","encoding":"utf8","env":"HOME: /home/sukespinho\nLANG: en_US.UTF-8\nPATH: /home/sukespinho/.local/share/mise/installs/ruby/latest/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.bun/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/sukespinho/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin\nPWD: /home/sukespinho/studyprojects/APRENDENDO/Test\nSHELL: /usr/bin/bash\nTERM: xterm-kitty\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/sukespinho/.config/Code/CachedData/1b6a188127eeaf9194f945eb6eb89a657e93c54c\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 155810\nXDG_RUNTIME_DIR: /run/user/1000\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.AspNetCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]\nMicrosoft.AspNetCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]\nMicrosoft.NETCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\nMicrosoft.NETCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+9000
+true
+
+10/13/2026, 1:08:15 PM 502 [b05c3587-ac27-4447-b540-2b7aa80ed0a1] CacheGetEvent
+Checking the cache at 2026-10-13T16:08:15.502Z
+"/usr/share/dotnet/dotnet" --list-runtimes --arch x64{"cwd":"/home/sukespinho/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-3.2.0/dist","encoding":"utf8","env":"HOME: /home/sukespinho\nLANG: en_US.UTF-8\nPATH: /home/sukespinho/.local/share/mise/installs/ruby/latest/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.bun/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/sukespinho/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin\nPWD: /home/sukespinho/studyprojects/APRENDENDO/Test\nSHELL: /usr/bin/bash\nTERM: xterm-kitty\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/sukespinho/.config/Code/CachedData/1b6a188127eeaf9194f945eb6eb89a657e93c54c\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 155810\nXDG_RUNTIME_DIR: /run/user/1000\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.AspNetCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]\nMicrosoft.AspNetCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]\nMicrosoft.NETCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\nMicrosoft.NETCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+true
+
+10/13/2026, 1:08:15 PM 503 [b05c3587-ac27-4447-b540-2b7aa80ed0a1] DotnetConditionsValidated
+true
+/usr/share/dotnet/dotnet satisfies the conditions.
+
+10/13/2026, 1:08:15 PM 503 DotnetFindPathMetCondition
+/usr/share/dotnet/dotnet met the conditions.
+
+10/13/2026, 1:08:15 PM 504 GenericDotnetLockEvent
+Action: session-9fd8ff66ce Lock acquired: /run/user/1000/vscd-session-9fd8ff66ce.sock
+2026-10-13T16:08:15.504Z
+session-9fd8ff66ce
+session-9fd8ff66ce
+true
+
+10/13/2026, 1:08:15 PM 504 GenericDotnetLockEvent
+Action: installedLk-67e191c6-dfac-4d55-bae0-9acbb85870ce Lock acquired: /run/user/1000/vscd-installedLk.sock
+2026-10-13T16:08:15.504Z
+installedLk
+installedLk
+true
+
+10/13/2026, 1:08:15 PM 504 MarkedInstallInUse
+Session session-9fd8ff66ce marked /usr/share/dotnet/dotnet as in use.
+Sessions: {"session-10d83b0095":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-76b6e6b4f9":["/usr/share/dotnet/dotnet"],"session-7a18e19707":["/usr/share/dotnet/dotnet"],"session-89530748f2":["/usr/share/dotnet/dotnet"],"session-6f2a8126f4":["/usr/share/dotnet/dotnet"],"session-16878f753b":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-5a9fb7c21f":["/usr/share/dotnet/dotnet"],"session-5dfc736240":["/usr/share/dotnet/dotnet"],"session-978174c4d0":["/usr/share/dotnet/dotnet"],"session-3f60ad9e5b":["/usr/share/dotnet/dotnet"],"session-5ff713f1ee":["/usr/share/dotnet/dotnet"],"session-69f4d1f7cb":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-060f94e8d7":["/usr/share/dotnet/dotnet"],"session-d020da8976":["/usr/share/dotnet/dotnet"],"session-6c99492592":["/usr/share/dotnet/dotnet"],"session-f13654a825":["/usr/share/dotnet/dotnet"],"session-dae71e72a6":["/usr/share/dotnet/dotnet"],"session-f57f5be233":["/usr/share/dotnet/dotnet"],"session-f7483872d6":["/usr/share/dotnet/dotnet"],"session-f0915275fa":["/usr/share/dotnet/dotnet"],"session-204f0d4c36":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-8b0987e1ee":["/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-9f99ba64b9":["/usr/share/dotnet/dotnet"],"session-7ac91783ae":["/usr/share/dotnet/dotnet"],"session-597ce2cd21":["/usr/share/dotnet/dotnet"],"session-565872f87d":["/usr/share/dotnet/dotnet"],"session-6937eb77e6":["/usr/share/dotnet/dotnet"],"session-907bac8644":["/usr/share/dotnet/dotnet"],"session-9618ca894c":["/usr/share/dotnet/dotnet"],"session-01168068e7":["/usr/share/dotnet/dotnet"],"session-c8aa5e8129":["/usr/share/dotnet/dotnet"],"session-9ae252e543":["/usr/share/dotnet/dotnet"],"session-77c12d4ced":["/usr/share/dotnet/dotnet"],"session-7c1a2ec983":["/usr/share/dotnet/dotnet"],"session-e493492b07":["/usr/share/dotnet/dotnet"],"session-68771813a7":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-329074e0a5":["/usr/share/dotnet/dotnet"],"session-643d4dd3cd":["/usr/share/dotnet/dotnet"],"session-26fa9f08f1":["/usr/share/dotnet/dotnet"],"session-657af448f6":["/usr/share/dotnet/dotnet"],"session-aa996ad076":["/usr/share/dotnet/dotnet"],"session-54cdca5bb5":["/usr/share/dotnet/dotnet"],"session-95985e0cbe":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-fdbe108aa9":["/usr/share/dotnet/dotnet"],"session-d798b6bf2f":["/usr/share/dotnet/dotnet"],"session-e419afb04c":["/usr/share/dotnet/dotnet"],"session-caf2dd5a0c":["/usr/share/dotnet/dotnet"],"session-5725f0e413":["/usr/share/dotnet/dotnet"],"session-8208c0b786":["/usr/share/dotnet/dotnet"],"session-9e651bd1b7":["/usr/share/dotnet/dotnet"],"session-495e29bd2a":["/usr/share/dotnet/dotnet"],"session-fb1dd5f1c0":["/usr/share/dotnet/dotnet"],"session-2e2c57e39a":["/usr/share/dotnet/dotnet"],"session-349c1a4412":["/usr/share/dotnet/dotnet"],"session-42585cb0ba":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-dbdccb2427":["/usr/share/dotnet/dotnet"],"session-a6e0f8287d":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-81f3a12ec7":["/usr/share/dotnet/dotnet"],"session-780d3b6a12":["/usr/share/dotnet/dotnet"],"session-807bfa70ed":["/usr/share/dotnet/dotnet"],"session-f873bf870e":["/usr/share/dotnet/dotnet"],"session-778a8e2974":["/usr/share/dotnet/dotnet"],"session-60cb7cd1fe":["/usr/share/dotnet/dotnet"],"session-19d5270870":["/usr/share/dotnet/dotnet"],"session-70955219fa":["/usr/share/dotnet/dotnet"],"session-d148bd84df":["/usr/share/dotnet/dotnet"],"session-af54cbeb32":["/usr/share/dotnet/dotnet"],"session-44c1453bdb":["/usr/share/dotnet/dotnet"],"session-1202c5ae24":["/usr/share/dotnet/dotnet"],"session-46e31638f5":["/usr/share/dotnet/dotnet"],"session-aaeeb4ea8a":["/usr/share/dotnet/dotnet"],"session-1d439ffda2":["/usr/share/dotnet/dotnet"],"session-aec9156d08":["/usr/share/dotnet/dotnet"],"session-a86583da2e":["/usr/share/dotnet/dotnet"],"session-8e4a8a177e":["/usr/share/dotnet/dotnet"],"session-702e53a0ca":["/usr/share/dotnet/dotnet"],"session-b841be8fdb":["/usr/share/dotnet/dotnet"],"session-efc9376dfd":["/usr/share/dotnet/dotnet"],"session-aaa69198eb":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-61ced66c93":["/usr/share/dotnet/dotnet"],"session-570ba72c60":["/usr/share/dotnet/dotnet"],"session-8f39619aa4":["/usr/share/dotnet/dotnet"],"session-3592c72120":["/usr/share/dotnet/dotnet"],"session-5f0223ac8c":["/usr/share/dotnet/dotnet"],"session-27f424e095":["/usr/share/dotnet/dotnet"],"session-9118e9b207":["/usr/share/dotnet/dotnet"],"session-45ec80fcaa":["/usr/share/dotnet/dotnet"],"session-66b8e5dc6d":["/usr/share/dotnet/dotnet"],"session-203fbc225d":["/usr/share/dotnet/dotnet"],"session-85ecde0594":["/usr/share/dotnet/dotnet"],"session-5946a33c35":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-9987594e41":["/usr/share/dotnet/dotnet"],"session-bf03203681":["/usr/share/dotnet/dotnet"],"session-6a9b01dd4b":["/usr/share/dotnet/dotnet"],"session-6ac2136acc":["/usr/share/dotnet/dotnet"],"session-12d301ea08":["/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-2ec4636b99":["/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-df5d0b8b41":["/usr/share/dotnet/dotnet"],"session-f1096d483e":["/usr/share/dotnet/dotnet"],"session-1670f12666":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-c7cab217be":["/usr/share/dotnet/dotnet"],"session-0e8a614849":["/usr/share/dotnet/dotnet"],"session-416bad43e0":["/usr/share/dotnet/dotnet"],"session-b226e319a0":["/usr/share/dotnet/dotnet"],"session-f462848f68":["/usr/share/dotnet/dotnet"],"session-49cfc06acd":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-41920b313c":["/usr/share/dotnet/dotnet"],"session-42388f0375":["/usr/share/dotnet/dotnet"],"session-314064304e":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-9fd8ff66ce":["/usr/share/dotnet/dotnet"]}
+
+10/13/2026, 1:08:15 PM 574 [01372155-428d-4dc7-9b49-ea90d512423c] CommandExecutionTimer
+The command "/usr/share/dotnet/dotnet" --list-runtimes --arch x64 took 88.40 ms to run.
+88.40
+ "/usr/share/dotnet/dotnet" --list-runtimes --arch x64
+447e175f64e7f6b5fa8ac62b1fb89862ed5bf9eeb7de7af36a92eda396bf3f95
+
+10/13/2026, 1:08:15 PM 575 [01372155-428d-4dc7-9b49-ea90d512423c] CommandExecutionStatusEvent
+The command "/usr/share/dotnet/dotnet" --list-runtimes --arch x64 exited:
+0.
+
+10/13/2026, 1:08:15 PM 575 [01372155-428d-4dc7-9b49-ea90d512423c] CommandExecutionStdOut
+The command "/usr/share/dotnet/dotnet" --list-runtimes --arch x64 encountered stdout:
+Microsoft.AspNetCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]
+Microsoft.AspNetCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]
+Microsoft.NETCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.NETCore.App]
+Microsoft.NETCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.NETCore.App]
+
+
+10/13/2026, 1:08:15 PM 575 [01372155-428d-4dc7-9b49-ea90d512423c] CommandExecutionStdError
+The command "/usr/share/dotnet/dotnet" --list-runtimes --arch x64 encountered stderr:
+
+
+10/13/2026, 1:08:15 PM 575 [01372155-428d-4dc7-9b49-ea90d512423c] CachePutEvent
+Adding to the cache at 2026-10-13T16:08:15.575Z
+"/usr/share/dotnet/dotnet" --list-runtimes --arch x64{"cwd":"/home/sukespinho/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-3.2.0/dist","encoding":"utf8","env":"HOME: /home/sukespinho\nLANG: en_US.UTF-8\nPATH: /home/sukespinho/.local/share/mise/installs/ruby/latest/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.bun/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/sukespinho/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin\nPWD: /home/sukespinho/studyprojects/APRENDENDO/Test\nSHELL: /usr/bin/bash\nTERM: xterm-kitty\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/sukespinho/.config/Code/CachedData/1b6a188127eeaf9194f945eb6eb89a657e93c54c\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 155810\nXDG_RUNTIME_DIR: /run/user/1000\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.AspNetCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]\nMicrosoft.AspNetCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]\nMicrosoft.NETCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\nMicrosoft.NETCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+9000
+true
+
+10/13/2026, 1:08:15 PM 576 [01372155-428d-4dc7-9b49-ea90d512423c] CacheGetEvent
+Checking the cache at 2026-10-13T16:08:15.576Z
+"/usr/share/dotnet/dotnet" --list-runtimes --arch x64{"cwd":"/home/sukespinho/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-3.2.0/dist","encoding":"utf8","env":"HOME: /home/sukespinho\nLANG: en_US.UTF-8\nPATH: /home/sukespinho/.local/share/mise/installs/ruby/latest/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.bun/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/sukespinho/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin\nPWD: /home/sukespinho/studyprojects/APRENDENDO/Test\nSHELL: /usr/bin/bash\nTERM: xterm-kitty\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/sukespinho/.config/Code/CachedData/1b6a188127eeaf9194f945eb6eb89a657e93c54c\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 155810\nXDG_RUNTIME_DIR: /run/user/1000\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.AspNetCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]\nMicrosoft.AspNetCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]\nMicrosoft.NETCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\nMicrosoft.NETCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+true
+
+10/13/2026, 1:08:15 PM 576 [01372155-428d-4dc7-9b49-ea90d512423c] DotnetConditionsValidated
+true
+/usr/share/dotnet/dotnet satisfies the conditions.
+
+10/13/2026, 1:08:15 PM 576 DotnetFindPathMetCondition
+/usr/share/dotnet/dotnet met the conditions.
+
+10/13/2026, 1:08:15 PM 576 GenericDotnetLockEvent
+Action: installedLk-6d2bc259-fcf9-4e25-bd55-e66751bb390b Lock acquire retryable error: EADDRINUSE (listen EADDRINUSE: address already in use /run/user/1000/vscd-installedLk.sock) retry 1/40001
+2026-10-13T16:08:15.576Z
+installedLk
+installedLk
+true
+
+10/13/2026, 1:08:15 PM 579 GenericDotnetLockEvent
+Action: installedLk-67e191c6-dfac-4d55-bae0-9acbb85870ce Lock freed: /run/user/1000/vscd-installedLk.sock
+2026-10-13T16:08:15.579Z
+installedLk
+installedLk
+true
+
+10/13/2026, 1:08:15 PM 579 DotnetCommandSucceeded
+findPath
+
+10/13/2026, 1:08:15 PM 611 GenericDotnetLockEvent
+Action: installedLk-6d2bc259-fcf9-4e25-bd55-e66751bb390b Unable to connect to existing lock: {"errno":-104,"code":"ECONNRESET","syscall":"connect","address":"/run/user/1000/vscd-installedLk.sock"}.
+2026-10-13T16:08:15.611Z
+installedLk
+installedLk
+true
+
+10/13/2026, 1:08:15 PM 611 GenericDotnetLockEvent
+Action: installedLk-6d2bc259-fcf9-4e25-bd55-e66751bb390b found Lock is stale, as ECONNRESET detected.
+2026-10-13T16:08:15.611Z
+installedLk
+installedLk
+true
+
+10/13/2026, 1:08:15 PM 611 GenericDotnetLockEvent
+Action: installedLk-6d2bc259-fcf9-4e25-bd55-e66751bb390b - Stale lock detected, cleaning up.
+2026-10-13T16:08:15.611Z
+installedLk
+installedLk
+true
+
+10/13/2026, 1:08:15 PM 611 GenericDotnetLockEvent
+Cleaning up stale lock: /run/user/1000/vscd-installedLk.sock
+2026-10-13T16:08:15.611Z
+installedLk
+installedLk
+true
+
+10/13/2026, 1:08:15 PM 676 GenericDotnetLockEvent
+Action: installedLk-6d2bc259-fcf9-4e25-bd55-e66751bb390b Lock acquired: /run/user/1000/vscd-installedLk.sock
+2026-10-13T16:08:15.676Z
+installedLk
+installedLk
+true
+
+10/13/2026, 1:08:15 PM 676 MarkedInstallInUse
+Session session-9fd8ff66ce marked /usr/share/dotnet/dotnet as in use.
+Sessions: {"session-10d83b0095":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-76b6e6b4f9":["/usr/share/dotnet/dotnet"],"session-7a18e19707":["/usr/share/dotnet/dotnet"],"session-89530748f2":["/usr/share/dotnet/dotnet"],"session-6f2a8126f4":["/usr/share/dotnet/dotnet"],"session-16878f753b":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-5a9fb7c21f":["/usr/share/dotnet/dotnet"],"session-5dfc736240":["/usr/share/dotnet/dotnet"],"session-978174c4d0":["/usr/share/dotnet/dotnet"],"session-3f60ad9e5b":["/usr/share/dotnet/dotnet"],"session-5ff713f1ee":["/usr/share/dotnet/dotnet"],"session-69f4d1f7cb":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-060f94e8d7":["/usr/share/dotnet/dotnet"],"session-d020da8976":["/usr/share/dotnet/dotnet"],"session-6c99492592":["/usr/share/dotnet/dotnet"],"session-f13654a825":["/usr/share/dotnet/dotnet"],"session-dae71e72a6":["/usr/share/dotnet/dotnet"],"session-f57f5be233":["/usr/share/dotnet/dotnet"],"session-f7483872d6":["/usr/share/dotnet/dotnet"],"session-f0915275fa":["/usr/share/dotnet/dotnet"],"session-204f0d4c36":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-8b0987e1ee":["/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-9f99ba64b9":["/usr/share/dotnet/dotnet"],"session-7ac91783ae":["/usr/share/dotnet/dotnet"],"session-597ce2cd21":["/usr/share/dotnet/dotnet"],"session-565872f87d":["/usr/share/dotnet/dotnet"],"session-6937eb77e6":["/usr/share/dotnet/dotnet"],"session-907bac8644":["/usr/share/dotnet/dotnet"],"session-9618ca894c":["/usr/share/dotnet/dotnet"],"session-01168068e7":["/usr/share/dotnet/dotnet"],"session-c8aa5e8129":["/usr/share/dotnet/dotnet"],"session-9ae252e543":["/usr/share/dotnet/dotnet"],"session-77c12d4ced":["/usr/share/dotnet/dotnet"],"session-7c1a2ec983":["/usr/share/dotnet/dotnet"],"session-e493492b07":["/usr/share/dotnet/dotnet"],"session-68771813a7":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-329074e0a5":["/usr/share/dotnet/dotnet"],"session-643d4dd3cd":["/usr/share/dotnet/dotnet"],"session-26fa9f08f1":["/usr/share/dotnet/dotnet"],"session-657af448f6":["/usr/share/dotnet/dotnet"],"session-aa996ad076":["/usr/share/dotnet/dotnet"],"session-54cdca5bb5":["/usr/share/dotnet/dotnet"],"session-95985e0cbe":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-fdbe108aa9":["/usr/share/dotnet/dotnet"],"session-d798b6bf2f":["/usr/share/dotnet/dotnet"],"session-e419afb04c":["/usr/share/dotnet/dotnet"],"session-caf2dd5a0c":["/usr/share/dotnet/dotnet"],"session-5725f0e413":["/usr/share/dotnet/dotnet"],"session-8208c0b786":["/usr/share/dotnet/dotnet"],"session-9e651bd1b7":["/usr/share/dotnet/dotnet"],"session-495e29bd2a":["/usr/share/dotnet/dotnet"],"session-fb1dd5f1c0":["/usr/share/dotnet/dotnet"],"session-2e2c57e39a":["/usr/share/dotnet/dotnet"],"session-349c1a4412":["/usr/share/dotnet/dotnet"],"session-42585cb0ba":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-dbdccb2427":["/usr/share/dotnet/dotnet"],"session-a6e0f8287d":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-81f3a12ec7":["/usr/share/dotnet/dotnet"],"session-780d3b6a12":["/usr/share/dotnet/dotnet"],"session-807bfa70ed":["/usr/share/dotnet/dotnet"],"session-f873bf870e":["/usr/share/dotnet/dotnet"],"session-778a8e2974":["/usr/share/dotnet/dotnet"],"session-60cb7cd1fe":["/usr/share/dotnet/dotnet"],"session-19d5270870":["/usr/share/dotnet/dotnet"],"session-70955219fa":["/usr/share/dotnet/dotnet"],"session-d148bd84df":["/usr/share/dotnet/dotnet"],"session-af54cbeb32":["/usr/share/dotnet/dotnet"],"session-44c1453bdb":["/usr/share/dotnet/dotnet"],"session-1202c5ae24":["/usr/share/dotnet/dotnet"],"session-46e31638f5":["/usr/share/dotnet/dotnet"],"session-aaeeb4ea8a":["/usr/share/dotnet/dotnet"],"session-1d439ffda2":["/usr/share/dotnet/dotnet"],"session-aec9156d08":["/usr/share/dotnet/dotnet"],"session-a86583da2e":["/usr/share/dotnet/dotnet"],"session-8e4a8a177e":["/usr/share/dotnet/dotnet"],"session-702e53a0ca":["/usr/share/dotnet/dotnet"],"session-b841be8fdb":["/usr/share/dotnet/dotnet"],"session-efc9376dfd":["/usr/share/dotnet/dotnet"],"session-aaa69198eb":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-61ced66c93":["/usr/share/dotnet/dotnet"],"session-570ba72c60":["/usr/share/dotnet/dotnet"],"session-8f39619aa4":["/usr/share/dotnet/dotnet"],"session-3592c72120":["/usr/share/dotnet/dotnet"],"session-5f0223ac8c":["/usr/share/dotnet/dotnet"],"session-27f424e095":["/usr/share/dotnet/dotnet"],"session-9118e9b207":["/usr/share/dotnet/dotnet"],"session-45ec80fcaa":["/usr/share/dotnet/dotnet"],"session-66b8e5dc6d":["/usr/share/dotnet/dotnet"],"session-203fbc225d":["/usr/share/dotnet/dotnet"],"session-85ecde0594":["/usr/share/dotnet/dotnet"],"session-5946a33c35":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-9987594e41":["/usr/share/dotnet/dotnet"],"session-bf03203681":["/usr/share/dotnet/dotnet"],"session-6a9b01dd4b":["/usr/share/dotnet/dotnet"],"session-6ac2136acc":["/usr/share/dotnet/dotnet"],"session-12d301ea08":["/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-2ec4636b99":["/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-df5d0b8b41":["/usr/share/dotnet/dotnet"],"session-f1096d483e":["/usr/share/dotnet/dotnet"],"session-1670f12666":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-c7cab217be":["/usr/share/dotnet/dotnet"],"session-0e8a614849":["/usr/share/dotnet/dotnet"],"session-416bad43e0":["/usr/share/dotnet/dotnet"],"session-b226e319a0":["/usr/share/dotnet/dotnet"],"session-f462848f68":["/usr/share/dotnet/dotnet"],"session-49cfc06acd":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-41920b313c":["/usr/share/dotnet/dotnet"],"session-42388f0375":["/usr/share/dotnet/dotnet"],"session-314064304e":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-9fd8ff66ce":["/usr/share/dotnet/dotnet"]}
+
+10/13/2026, 1:08:15 PM 694 GenericDotnetLockEvent
+Action: installedLk-6d2bc259-fcf9-4e25-bd55-e66751bb390b Lock freed: /run/user/1000/vscd-installedLk.sock
+2026-10-13T16:08:15.694Z
+installedLk
+installedLk
+true
+
+10/13/2026, 1:08:15 PM 694 DotnetCommandSucceeded
+findPath
+
+10/13/2026, 1:08:15 PM 694 DotnetFindPathCommandInvoked
+The find path command was invoked.
+{"acquireContext":{"version":"10.0.9","requestingExtensionId":"ms-dotnettools.csdevkit","architecture":"x64","mode":"aspnetcore"},"versionSpecRequirement":"latestFeature","rejectPreviews":true}
+
+10/13/2026, 1:08:15 PM 694 DotnetFindPathLookupSetting
+Looking up vscode setting.
+
+10/13/2026, 1:08:15 PM 695 [15cea220-deab-497d-8b9b-6ac352bf12a9] CacheGetEvent
+Checking the cache at 2026-10-13T16:08:15.695Z
+"dotnet" --list-runtimes --arch x64{"cwd":"/home/sukespinho/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-3.2.0/dist","encoding":"utf8","env":"HOME: /home/sukespinho\nLANG: en_US.UTF-8\nPATH: /home/sukespinho/.local/share/mise/installs/ruby/latest/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.bun/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/sukespinho/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin\nPWD: /home/sukespinho/studyprojects/APRENDENDO/Test\nSHELL: /usr/bin/bash\nTERM: xterm-kitty\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/sukespinho/.config/Code/CachedData/1b6a188127eeaf9194f945eb6eb89a657e93c54c\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 155810\nXDG_RUNTIME_DIR: /run/user/1000\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.AspNetCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]\nMicrosoft.AspNetCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]\nMicrosoft.NETCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\nMicrosoft.NETCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+true
+
+10/13/2026, 1:08:15 PM 695 [15cea220-deab-497d-8b9b-6ac352bf12a9] CacheGetEvent
+Checking the cache at 2026-10-13T16:08:15.695Z
+"/usr/share/dotnet/dotnet" --list-runtimes --arch x64{"cwd":"/home/sukespinho/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-3.2.0/dist","encoding":"utf8","env":"HOME: /home/sukespinho\nLANG: en_US.UTF-8\nPATH: /home/sukespinho/.local/share/mise/installs/ruby/latest/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.bun/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/sukespinho/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin\nPWD: /home/sukespinho/studyprojects/APRENDENDO/Test\nSHELL: /usr/bin/bash\nTERM: xterm-kitty\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/sukespinho/.config/Code/CachedData/1b6a188127eeaf9194f945eb6eb89a657e93c54c\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 155810\nXDG_RUNTIME_DIR: /run/user/1000\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.AspNetCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]\nMicrosoft.AspNetCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]\nMicrosoft.NETCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\nMicrosoft.NETCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+true
+
+10/13/2026, 1:08:15 PM 695 [15cea220-deab-497d-8b9b-6ac352bf12a9] CacheGetEvent
+Checking the cache at 2026-10-13T16:08:15.695Z
+"/usr/share/dotnet/dotnet" --list-runtimes --arch x64{"cwd":"/home/sukespinho/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-3.2.0/dist","encoding":"utf8","env":"HOME: /home/sukespinho\nLANG: en_US.UTF-8\nPATH: /home/sukespinho/.local/share/mise/installs/ruby/latest/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.bun/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/sukespinho/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin\nPWD: /home/sukespinho/studyprojects/APRENDENDO/Test\nSHELL: /usr/bin/bash\nTERM: xterm-kitty\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/sukespinho/.config/Code/CachedData/1b6a188127eeaf9194f945eb6eb89a657e93c54c\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 155810\nXDG_RUNTIME_DIR: /run/user/1000\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.AspNetCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]\nMicrosoft.AspNetCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]\nMicrosoft.NETCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\nMicrosoft.NETCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+true
+
+10/13/2026, 1:08:15 PM 695 [15cea220-deab-497d-8b9b-6ac352bf12a9] DotnetConditionsValidated
+true
+/usr/share/dotnet/dotnet satisfies the conditions.
+
+10/13/2026, 1:08:15 PM 695 DotnetFindPathMetCondition
+/usr/share/dotnet/dotnet met the conditions.
+
+10/13/2026, 1:08:15 PM 696 GenericDotnetLockEvent
+Action: installedLk-16555b2c-aa35-4543-b240-a41efdf9d664 Lock acquired: /run/user/1000/vscd-installedLk.sock
+2026-10-13T16:08:15.696Z
+installedLk
+installedLk
+true
+
+10/13/2026, 1:08:15 PM 696 MarkedInstallInUse
+Session session-9fd8ff66ce marked /usr/share/dotnet/dotnet as in use.
+Sessions: {"session-10d83b0095":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-76b6e6b4f9":["/usr/share/dotnet/dotnet"],"session-7a18e19707":["/usr/share/dotnet/dotnet"],"session-89530748f2":["/usr/share/dotnet/dotnet"],"session-6f2a8126f4":["/usr/share/dotnet/dotnet"],"session-16878f753b":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-5a9fb7c21f":["/usr/share/dotnet/dotnet"],"session-5dfc736240":["/usr/share/dotnet/dotnet"],"session-978174c4d0":["/usr/share/dotnet/dotnet"],"session-3f60ad9e5b":["/usr/share/dotnet/dotnet"],"session-5ff713f1ee":["/usr/share/dotnet/dotnet"],"session-69f4d1f7cb":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-060f94e8d7":["/usr/share/dotnet/dotnet"],"session-d020da8976":["/usr/share/dotnet/dotnet"],"session-6c99492592":["/usr/share/dotnet/dotnet"],"session-f13654a825":["/usr/share/dotnet/dotnet"],"session-dae71e72a6":["/usr/share/dotnet/dotnet"],"session-f57f5be233":["/usr/share/dotnet/dotnet"],"session-f7483872d6":["/usr/share/dotnet/dotnet"],"session-f0915275fa":["/usr/share/dotnet/dotnet"],"session-204f0d4c36":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-8b0987e1ee":["/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-9f99ba64b9":["/usr/share/dotnet/dotnet"],"session-7ac91783ae":["/usr/share/dotnet/dotnet"],"session-597ce2cd21":["/usr/share/dotnet/dotnet"],"session-565872f87d":["/usr/share/dotnet/dotnet"],"session-6937eb77e6":["/usr/share/dotnet/dotnet"],"session-907bac8644":["/usr/share/dotnet/dotnet"],"session-9618ca894c":["/usr/share/dotnet/dotnet"],"session-01168068e7":["/usr/share/dotnet/dotnet"],"session-c8aa5e8129":["/usr/share/dotnet/dotnet"],"session-9ae252e543":["/usr/share/dotnet/dotnet"],"session-77c12d4ced":["/usr/share/dotnet/dotnet"],"session-7c1a2ec983":["/usr/share/dotnet/dotnet"],"session-e493492b07":["/usr/share/dotnet/dotnet"],"session-68771813a7":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-329074e0a5":["/usr/share/dotnet/dotnet"],"session-643d4dd3cd":["/usr/share/dotnet/dotnet"],"session-26fa9f08f1":["/usr/share/dotnet/dotnet"],"session-657af448f6":["/usr/share/dotnet/dotnet"],"session-aa996ad076":["/usr/share/dotnet/dotnet"],"session-54cdca5bb5":["/usr/share/dotnet/dotnet"],"session-95985e0cbe":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-fdbe108aa9":["/usr/share/dotnet/dotnet"],"session-d798b6bf2f":["/usr/share/dotnet/dotnet"],"session-e419afb04c":["/usr/share/dotnet/dotnet"],"session-caf2dd5a0c":["/usr/share/dotnet/dotnet"],"session-5725f0e413":["/usr/share/dotnet/dotnet"],"session-8208c0b786":["/usr/share/dotnet/dotnet"],"session-9e651bd1b7":["/usr/share/dotnet/dotnet"],"session-495e29bd2a":["/usr/share/dotnet/dotnet"],"session-fb1dd5f1c0":["/usr/share/dotnet/dotnet"],"session-2e2c57e39a":["/usr/share/dotnet/dotnet"],"session-349c1a4412":["/usr/share/dotnet/dotnet"],"session-42585cb0ba":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-dbdccb2427":["/usr/share/dotnet/dotnet"],"session-a6e0f8287d":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-81f3a12ec7":["/usr/share/dotnet/dotnet"],"session-780d3b6a12":["/usr/share/dotnet/dotnet"],"session-807bfa70ed":["/usr/share/dotnet/dotnet"],"session-f873bf870e":["/usr/share/dotnet/dotnet"],"session-778a8e2974":["/usr/share/dotnet/dotnet"],"session-60cb7cd1fe":["/usr/share/dotnet/dotnet"],"session-19d5270870":["/usr/share/dotnet/dotnet"],"session-70955219fa":["/usr/share/dotnet/dotnet"],"session-d148bd84df":["/usr/share/dotnet/dotnet"],"session-af54cbeb32":["/usr/share/dotnet/dotnet"],"session-44c1453bdb":["/usr/share/dotnet/dotnet"],"session-1202c5ae24":["/usr/share/dotnet/dotnet"],"session-46e31638f5":["/usr/share/dotnet/dotnet"],"session-aaeeb4ea8a":["/usr/share/dotnet/dotnet"],"session-1d439ffda2":["/usr/share/dotnet/dotnet"],"session-aec9156d08":["/usr/share/dotnet/dotnet"],"session-a86583da2e":["/usr/share/dotnet/dotnet"],"session-8e4a8a177e":["/usr/share/dotnet/dotnet"],"session-702e53a0ca":["/usr/share/dotnet/dotnet"],"session-b841be8fdb":["/usr/share/dotnet/dotnet"],"session-efc9376dfd":["/usr/share/dotnet/dotnet"],"session-aaa69198eb":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-61ced66c93":["/usr/share/dotnet/dotnet"],"session-570ba72c60":["/usr/share/dotnet/dotnet"],"session-8f39619aa4":["/usr/share/dotnet/dotnet"],"session-3592c72120":["/usr/share/dotnet/dotnet"],"session-5f0223ac8c":["/usr/share/dotnet/dotnet"],"session-27f424e095":["/usr/share/dotnet/dotnet"],"session-9118e9b207":["/usr/share/dotnet/dotnet"],"session-45ec80fcaa":["/usr/share/dotnet/dotnet"],"session-66b8e5dc6d":["/usr/share/dotnet/dotnet"],"session-203fbc225d":["/usr/share/dotnet/dotnet"],"session-85ecde0594":["/usr/share/dotnet/dotnet"],"session-5946a33c35":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-9987594e41":["/usr/share/dotnet/dotnet"],"session-bf03203681":["/usr/share/dotnet/dotnet"],"session-6a9b01dd4b":["/usr/share/dotnet/dotnet"],"session-6ac2136acc":["/usr/share/dotnet/dotnet"],"session-12d301ea08":["/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-2ec4636b99":["/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-df5d0b8b41":["/usr/share/dotnet/dotnet"],"session-f1096d483e":["/usr/share/dotnet/dotnet"],"session-1670f12666":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-c7cab217be":["/usr/share/dotnet/dotnet"],"session-0e8a614849":["/usr/share/dotnet/dotnet"],"session-416bad43e0":["/usr/share/dotnet/dotnet"],"session-b226e319a0":["/usr/share/dotnet/dotnet"],"session-f462848f68":["/usr/share/dotnet/dotnet"],"session-49cfc06acd":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-41920b313c":["/usr/share/dotnet/dotnet"],"session-42388f0375":["/usr/share/dotnet/dotnet"],"session-314064304e":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-9fd8ff66ce":["/usr/share/dotnet/dotnet"]}
+
+10/13/2026, 1:08:15 PM 706 GenericDotnetLockEvent
+Action: installedLk-16555b2c-aa35-4543-b240-a41efdf9d664 Lock freed: /run/user/1000/vscd-installedLk.sock
+2026-10-13T16:08:15.706Z
+installedLk
+installedLk
+true
+
+10/13/2026, 1:08:15 PM 706 DotnetCommandSucceeded
+findPath
+
+10/13/2026, 1:08:15 PM 706 DotnetFindPathCommandInvoked
+The find path command was invoked.
+{"acquireContext":{"version":"8.0","requestingExtensionId":"ms-dotnettools.csdevkit","installType":"global","architecture":"x64","mode":"sdk"},"versionSpecRequirement":"greater_than_or_equal"}
+
+10/13/2026, 1:08:15 PM 706 DotnetFindPathLookupSetting
+Looking up vscode setting.
+
+10/13/2026, 1:08:15 PM 707 [90598a66-6565-4684-92e0-2ec3065eecd6] CacheGetEvent
+Checking the cache at 2026-10-13T16:08:15.707Z
+"dotnet" --list-runtimes --arch x64{"cwd":"/home/sukespinho/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-3.2.0/dist","encoding":"utf8","env":"HOME: /home/sukespinho\nLANG: en_US.UTF-8\nPATH: /home/sukespinho/.local/share/mise/installs/ruby/latest/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.bun/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/sukespinho/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin\nPWD: /home/sukespinho/studyprojects/APRENDENDO/Test\nSHELL: /usr/bin/bash\nTERM: xterm-kitty\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/sukespinho/.config/Code/CachedData/1b6a188127eeaf9194f945eb6eb89a657e93c54c\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 155810\nXDG_RUNTIME_DIR: /run/user/1000\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.AspNetCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]\nMicrosoft.AspNetCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]\nMicrosoft.NETCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\nMicrosoft.NETCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+true
+
+10/13/2026, 1:08:15 PM 707 [90598a66-6565-4684-92e0-2ec3065eecd6] CacheGetEvent
+Checking the cache at 2026-10-13T16:08:15.707Z
+"/usr/share/dotnet/dotnet" --list-sdks --arch x64{"cwd":"/home/sukespinho/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-3.2.0/dist","encoding":"utf8","env":"HOME: /home/sukespinho\nLANG: en_US.UTF-8\nPATH: /home/sukespinho/.local/share/mise/installs/ruby/latest/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.bun/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/sukespinho/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin\nPWD: /home/sukespinho/studyprojects/APRENDENDO/Test\nSHELL: /usr/bin/bash\nTERM: xterm-kitty\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/sukespinho/.config/Code/CachedData/1b6a188127eeaf9194f945eb6eb89a657e93c54c\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 155810\nXDG_RUNTIME_DIR: /run/user/1000\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+undefined
+true
+
+10/13/2026, 1:08:15 PM 707 [90598a66-6565-4684-92e0-2ec3065eecd6] CommandExecutionEvent
+Executing command "/usr/share/dotnet/dotnet" --list-sdks --arch x64 with options {"env":"HOME: /home/sukespinho\nLANG: en_US.UTF-8\nPATH: /home/sukespinho/.local/share/mise/installs/ruby/latest/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.bun/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/sukespinho/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin\nPWD: /home/sukespinho/studyprojects/APRENDENDO/Test\nSHELL: /usr/bin/bash\nTERM: xterm-kitty\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/sukespinho/.config/Code/CachedData/1b6a188127eeaf9194f945eb6eb89a657e93c54c\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 155810\nXDG_RUNTIME_DIR: /run/user/1000\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","dotnetInstallToolCacheTtlMs":9000,"cwd":"/home/sukespinho/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-3.2.0/dist","shell":true,"encoding":"utf8"}.
+
+10/13/2026, 1:08:15 PM 715 [90598a66-6565-4684-92e0-2ec3065eecd6] CommandExecutionTimer
+The command "/usr/share/dotnet/dotnet" --list-sdks --arch x64 took 7.07 ms to run.
+7.07
+ "/usr/share/dotnet/dotnet" --list-sdks --arch x64
+447e175f64e7f6b5fa8ac62b1fb89862ed5bf9eeb7de7af36a92eda396bf3f95
+
+10/13/2026, 1:08:15 PM 715 [90598a66-6565-4684-92e0-2ec3065eecd6] CommandExecutionStatusEvent
+The command "/usr/share/dotnet/dotnet" --list-sdks --arch x64 exited:
+0.
+
+10/13/2026, 1:08:15 PM 715 [90598a66-6565-4684-92e0-2ec3065eecd6] CommandExecutionStdOut
+The command "/usr/share/dotnet/dotnet" --list-sdks --arch x64 encountered stdout:
+8.0.131 [/usr/share/dotnet/sdk]
+10.0.112 [/usr/share/dotnet/sdk]
+
+
+10/13/2026, 1:08:15 PM 715 [90598a66-6565-4684-92e0-2ec3065eecd6] CommandExecutionStdError
+The command "/usr/share/dotnet/dotnet" --list-sdks --arch x64 encountered stderr:
+
+
+10/13/2026, 1:08:15 PM 715 [90598a66-6565-4684-92e0-2ec3065eecd6] CachePutEvent
+Adding to the cache at 2026-10-13T16:08:15.715Z
+"/usr/share/dotnet/dotnet" --list-sdks --arch x64{"cwd":"/home/sukespinho/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-3.2.0/dist","encoding":"utf8","env":"HOME: /home/sukespinho\nLANG: en_US.UTF-8\nPATH: /home/sukespinho/.local/share/mise/installs/ruby/latest/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.bun/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/sukespinho/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin\nPWD: /home/sukespinho/studyprojects/APRENDENDO/Test\nSHELL: /usr/bin/bash\nTERM: xterm-kitty\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/sukespinho/.config/Code/CachedData/1b6a188127eeaf9194f945eb6eb89a657e93c54c\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 155810\nXDG_RUNTIME_DIR: /run/user/1000\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"8.0.131 [/usr/share/dotnet/sdk]\n10.0.112 [/usr/share/dotnet/sdk]\n","stderr":"","status":"0"}
+9000
+true
+
+10/13/2026, 1:08:15 PM 716 [90598a66-6565-4684-92e0-2ec3065eecd6] CacheGetEvent
+Checking the cache at 2026-10-13T16:08:15.715Z
+"/usr/share/dotnet/dotnet" --list-runtimes --arch x64{"cwd":"/home/sukespinho/.vscode/extensions/ms-dotnettools.vscode-dotnet-runtime-3.2.0/dist","encoding":"utf8","env":"HOME: /home/sukespinho\nLANG: en_US.UTF-8\nPATH: /home/sukespinho/.local/share/mise/installs/ruby/latest/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.bun/bin:/home/sukespinho/.local/share/pnpm/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/go/bin:/home/sukespinho/.bun/bin:/home/sukespinho/.config/herd-lite/bin:/home/sukespinho/.local/share/pnpm:/home/sukespinho/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/sukespinho/.local/share/flatpak/exports/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin:/home/sukespinho/.dotnet/tools:/home/sukespinho/.local/bin:/home/sukespinho/.spicetify:/home/sukespinho/.lmstudio/bin\nPWD: /home/sukespinho/studyprojects/APRENDENDO/Test\nSHELL: /usr/bin/bash\nTERM: xterm-kitty\nVSCODE_CLI: 1\nVSCODE_CODE_CACHE_PATH: /home/sukespinho/.config/Code/CachedData/1b6a188127eeaf9194f945eb6eb89a657e93c54c\nVSCODE_HANDLES_UNCAUGHT_ERRORS: true\nVSCODE_PID: 155810\nXDG_RUNTIME_DIR: /run/user/1000\nELECTRON_RUN_AS_NODE: 1\nDOTNET_MULTILEVEL_LOOKUP: 0\nDOTNET_CLI_UI_LANGUAGE: en-US\nDOTNET_NOLOGO: true\n","shell":true}
+{"stdout":"Microsoft.AspNetCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]\nMicrosoft.AspNetCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.AspNetCore.App]\nMicrosoft.NETCore.App 8.0.31 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\nMicrosoft.NETCore.App 10.0.12 [/usr/share/dotnet/shared/Microsoft.NETCore.App]\n","stderr":"","status":"0"}
+true
+
+10/13/2026, 1:08:15 PM 716 [90598a66-6565-4684-92e0-2ec3065eecd6] FeatureBandDoesNotExist
+A feature band couldn't be determined for the requested version: 8.0.
+
+10/13/2026, 1:08:15 PM 716 [90598a66-6565-4684-92e0-2ec3065eecd6] FeatureBandDoesNotExist
+A feature band couldn't be determined for the requested version: 8.0.
+
+10/13/2026, 1:08:15 PM 716 [90598a66-6565-4684-92e0-2ec3065eecd6] DotnetConditionsValidated
+true
+/usr/share/dotnet/dotnet satisfies the conditions.
+
+10/13/2026, 1:08:15 PM 716 DotnetFindPathMetCondition
+/usr/share/dotnet/dotnet met the conditions.
+
+10/13/2026, 1:08:15 PM 716 GenericDotnetLockEvent
+Action: installedLk-cc9eedc3-7b8a-4a66-a89a-e3b95a795809 Lock acquired: /run/user/1000/vscd-installedLk.sock
+2026-10-13T16:08:15.716Z
+installedLk
+installedLk
+true
+
+10/13/2026, 1:08:15 PM 716 MarkedInstallInUse
+Session session-9fd8ff66ce marked /usr/share/dotnet/dotnet as in use.
+Sessions: {"session-10d83b0095":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-76b6e6b4f9":["/usr/share/dotnet/dotnet"],"session-7a18e19707":["/usr/share/dotnet/dotnet"],"session-89530748f2":["/usr/share/dotnet/dotnet"],"session-6f2a8126f4":["/usr/share/dotnet/dotnet"],"session-16878f753b":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-5a9fb7c21f":["/usr/share/dotnet/dotnet"],"session-5dfc736240":["/usr/share/dotnet/dotnet"],"session-978174c4d0":["/usr/share/dotnet/dotnet"],"session-3f60ad9e5b":["/usr/share/dotnet/dotnet"],"session-5ff713f1ee":["/usr/share/dotnet/dotnet"],"session-69f4d1f7cb":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-060f94e8d7":["/usr/share/dotnet/dotnet"],"session-d020da8976":["/usr/share/dotnet/dotnet"],"session-6c99492592":["/usr/share/dotnet/dotnet"],"session-f13654a825":["/usr/share/dotnet/dotnet"],"session-dae71e72a6":["/usr/share/dotnet/dotnet"],"session-f57f5be233":["/usr/share/dotnet/dotnet"],"session-f7483872d6":["/usr/share/dotnet/dotnet"],"session-f0915275fa":["/usr/share/dotnet/dotnet"],"session-204f0d4c36":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-8b0987e1ee":["/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-9f99ba64b9":["/usr/share/dotnet/dotnet"],"session-7ac91783ae":["/usr/share/dotnet/dotnet"],"session-597ce2cd21":["/usr/share/dotnet/dotnet"],"session-565872f87d":["/usr/share/dotnet/dotnet"],"session-6937eb77e6":["/usr/share/dotnet/dotnet"],"session-907bac8644":["/usr/share/dotnet/dotnet"],"session-9618ca894c":["/usr/share/dotnet/dotnet"],"session-01168068e7":["/usr/share/dotnet/dotnet"],"session-c8aa5e8129":["/usr/share/dotnet/dotnet"],"session-9ae252e543":["/usr/share/dotnet/dotnet"],"session-77c12d4ced":["/usr/share/dotnet/dotnet"],"session-7c1a2ec983":["/usr/share/dotnet/dotnet"],"session-e493492b07":["/usr/share/dotnet/dotnet"],"session-68771813a7":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-329074e0a5":["/usr/share/dotnet/dotnet"],"session-643d4dd3cd":["/usr/share/dotnet/dotnet"],"session-26fa9f08f1":["/usr/share/dotnet/dotnet"],"session-657af448f6":["/usr/share/dotnet/dotnet"],"session-aa996ad076":["/usr/share/dotnet/dotnet"],"session-54cdca5bb5":["/usr/share/dotnet/dotnet"],"session-95985e0cbe":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-fdbe108aa9":["/usr/share/dotnet/dotnet"],"session-d798b6bf2f":["/usr/share/dotnet/dotnet"],"session-e419afb04c":["/usr/share/dotnet/dotnet"],"session-caf2dd5a0c":["/usr/share/dotnet/dotnet"],"session-5725f0e413":["/usr/share/dotnet/dotnet"],"session-8208c0b786":["/usr/share/dotnet/dotnet"],"session-9e651bd1b7":["/usr/share/dotnet/dotnet"],"session-495e29bd2a":["/usr/share/dotnet/dotnet"],"session-fb1dd5f1c0":["/usr/share/dotnet/dotnet"],"session-2e2c57e39a":["/usr/share/dotnet/dotnet"],"session-349c1a4412":["/usr/share/dotnet/dotnet"],"session-42585cb0ba":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-dbdccb2427":["/usr/share/dotnet/dotnet"],"session-a6e0f8287d":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-81f3a12ec7":["/usr/share/dotnet/dotnet"],"session-780d3b6a12":["/usr/share/dotnet/dotnet"],"session-807bfa70ed":["/usr/share/dotnet/dotnet"],"session-f873bf870e":["/usr/share/dotnet/dotnet"],"session-778a8e2974":["/usr/share/dotnet/dotnet"],"session-60cb7cd1fe":["/usr/share/dotnet/dotnet"],"session-19d5270870":["/usr/share/dotnet/dotnet"],"session-70955219fa":["/usr/share/dotnet/dotnet"],"session-d148bd84df":["/usr/share/dotnet/dotnet"],"session-af54cbeb32":["/usr/share/dotnet/dotnet"],"session-44c1453bdb":["/usr/share/dotnet/dotnet"],"session-1202c5ae24":["/usr/share/dotnet/dotnet"],"session-46e31638f5":["/usr/share/dotnet/dotnet"],"session-aaeeb4ea8a":["/usr/share/dotnet/dotnet"],"session-1d439ffda2":["/usr/share/dotnet/dotnet"],"session-aec9156d08":["/usr/share/dotnet/dotnet"],"session-a86583da2e":["/usr/share/dotnet/dotnet"],"session-8e4a8a177e":["/usr/share/dotnet/dotnet"],"session-702e53a0ca":["/usr/share/dotnet/dotnet"],"session-b841be8fdb":["/usr/share/dotnet/dotnet"],"session-efc9376dfd":["/usr/share/dotnet/dotnet"],"session-aaa69198eb":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-61ced66c93":["/usr/share/dotnet/dotnet"],"session-570ba72c60":["/usr/share/dotnet/dotnet"],"session-8f39619aa4":["/usr/share/dotnet/dotnet"],"session-3592c72120":["/usr/share/dotnet/dotnet"],"session-5f0223ac8c":["/usr/share/dotnet/dotnet"],"session-27f424e095":["/usr/share/dotnet/dotnet"],"session-9118e9b207":["/usr/share/dotnet/dotnet"],"session-45ec80fcaa":["/usr/share/dotnet/dotnet"],"session-66b8e5dc6d":["/usr/share/dotnet/dotnet"],"session-203fbc225d":["/usr/share/dotnet/dotnet"],"session-85ecde0594":["/usr/share/dotnet/dotnet"],"session-5946a33c35":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-9987594e41":["/usr/share/dotnet/dotnet"],"session-bf03203681":["/usr/share/dotnet/dotnet"],"session-6a9b01dd4b":["/usr/share/dotnet/dotnet"],"session-6ac2136acc":["/usr/share/dotnet/dotnet"],"session-12d301ea08":["/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-2ec4636b99":["/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-df5d0b8b41":["/usr/share/dotnet/dotnet"],"session-f1096d483e":["/usr/share/dotnet/dotnet"],"session-1670f12666":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-c7cab217be":["/usr/share/dotnet/dotnet"],"session-0e8a614849":["/usr/share/dotnet/dotnet"],"session-416bad43e0":["/usr/share/dotnet/dotnet"],"session-b226e319a0":["/usr/share/dotnet/dotnet"],"session-f462848f68":["/usr/share/dotnet/dotnet"],"session-49cfc06acd":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-41920b313c":["/usr/share/dotnet/dotnet"],"session-42388f0375":["/usr/share/dotnet/dotnet"],"session-314064304e":["/usr/share/dotnet/dotnet","/home/sukespinho/.config/Code/User/globalStorage/ms-dotnettools.vscode-dotnet-runtime/.dotnet/10.0.12~x64~aspnetcore/dotnet"],"session-9fd8ff66ce":["/usr/share/dotnet/dotnet"]}
+
+10/13/2026, 1:08:15 PM 725 GenericDotnetLockEvent
+Action: installedLk-cc9eedc3-7b8a-4a66-a89a-e3b95a795809 Lock freed: /run/user/1000/vscd-installedLk.sock
+2026-10-13T16:08:15.725Z
+installedLk
+installedLk
+true
+
+10/13/2026, 1:08:15 PM 725 DotnetCommandSucceeded
+findPath
+

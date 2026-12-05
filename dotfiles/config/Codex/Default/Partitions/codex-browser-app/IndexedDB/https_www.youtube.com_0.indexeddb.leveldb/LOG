@@ -1,0 +1,7 @@
+2026/10/14-11:33:55.050 6494 Reusing MANIFEST /home/sukespinho/.config/Codex/Default/Partitions/codex-browser-app/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/10/14-11:33:55.050 6494 Recovering log #3
+2026/10/14-11:33:55.085 6494 Reusing old log /home/sukespinho/.config/Codex/Default/Partitions/codex-browser-app/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/000003.log 
+2026/10/14-11:34:37.936 648e Level-0 table #5: started
+2026/10/14-11:34:37.955 648e Level-0 table #5: 2229673 bytes OK
+2026/10/14-11:34:37.997 648e Delete type=0 #3
+2026/10/14-11:34:37.997 648e Manual compaction at level-0 from (begin) .. (end); will stop at (end)

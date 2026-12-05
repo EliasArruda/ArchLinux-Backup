@@ -1,0 +1,7 @@
+## Estruturais x Comportamentais
+
+- **Estruturais**: Como o sistema é organizado, pense em coisas que _existem/compoem_ o sistema
+
+```txt
+Classes -> objetos -> componentes
+```

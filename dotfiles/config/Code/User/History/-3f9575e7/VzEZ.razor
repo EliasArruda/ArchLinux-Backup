@@ -1,0 +1,13 @@
+@page "/advanced"
+@rendermode InteractiveServer
+
+
+@code
+{
+  private readonly List<Transaction> transactions = [
+    new(){Id = 1, Description = "Salario", Amount = 2500m, Type = TransactionType.Income},
+    new(){Id = 2, Description = "Mercado", Amount = 3500m, Type = TransactionType.Income},
+    new(){Id = 3, Description = "Internet", Amount = 6500m, Type = TransactionType.Expense},
+    new(){Id = 4, Description = "Aluguel", Amount = 9500m, Type = TransactionType.Expense},
+  ];
+}

@@ -1,0 +1,6 @@
+role: default
+model: ollama:especialista
+clients:
+  - type: ollama
+    models:
+      - name: especialista

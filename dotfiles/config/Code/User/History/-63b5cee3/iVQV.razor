@@ -1,0 +1,41 @@
+@using Flowly.Shared.Components.Button
+@typeparam TDto
+<EditForm
+    Model="@Dto"
+    FormName="@FormName"
+    OnValidSubmit="ValidSubmit"
+    class="flex flex-col gap-4">
+    <DataAnnotationsValidator />
+    @RendererInfo.Name<Button
+        type="submit"
+        TextWeight="Button.ButtonTextWeight.Bold"
+        Variant="Button.ButtonVariant.Primary"
+        Size="Button.ButtonSize.Large"
+        Icon="Lucide.ArrowRight"
+        IconPosition="Button.ButtonIconPosition.Right"
+        Gap="Button.ButtonGap.Small"
+        Class="font-serif tracking-wide rounded-sm hover:cursor-pointer">
+        Create Account
+    </Button>
+</EditForm>
+
+@code
+{
+    [Parameter]
+    public EventCallback<EditContext> ValidSubmit { get; set; }
+
+    [Parameter, EditorRequired]
+    public required TDto Dto { get; set; }
+
+    [Parameter]
+    public string FormName { get; set; } = string.Empty;
+
+    [Parameter]
+    public TypeForm Type { get; set; } = TypeForm.Register;
+
+    public enum TypeForm
+    {
+        Register,
+        Login
+    }
+}

@@ -1,0 +1,15 @@
+@page "/pai"
+@rendermode InteractiveServer
+
+<Filho OnClick="ReceberAviso" />
+<p>@message</p>
+
+@code
+{
+    private string message = "";
+
+    private void ReceberAviso(string text)
+    {
+        message = text;
+    }
+}

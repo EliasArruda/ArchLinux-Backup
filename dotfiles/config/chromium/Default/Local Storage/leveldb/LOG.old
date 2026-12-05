@@ -1,0 +1,21 @@
+2026/09/19-19:57:34.226 5 Reusing MANIFEST /home/sukespinho/.config/chromium/Default/Local Storage/leveldb/MANIFEST-000001
+2026/09/19-19:57:34.227 5 Recovering log #10
+2026/09/19-19:57:34.227 5 Reusing old log /home/sukespinho/.config/chromium/Default/Local Storage/leveldb/000010.log 
+2026/09/19-19:57:47.644 7 Level-0 table #14: started
+2026/09/19-19:57:47.698 7 Level-0 table #14: 28604 bytes OK
+2026/09/19-19:57:47.725 7 Delete type=0 #10
+2026/09/19-19:58:02.261 7 Level-0 table #16: started
+2026/09/19-19:58:02.262 7 Level-0 table #16: 12499 bytes OK
+2026/09/19-19:58:02.264 7 Delete type=0 #13
+2026/09/19-19:58:02.264 7 Compacting 4@0 + 1@1 files
+2026/09/19-19:58:02.266 7 Generated table #17@0: 150 keys, 49280 bytes
+2026/09/19-19:58:02.266 7 Compacted 4@0 + 1@1 files => 49280 bytes
+2026/09/19-19:58:02.267 7 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/09/19-19:58:02.268 7 Delete type=2 #11
+2026/09/19-19:58:02.268 7 Delete type=2 #7
+2026/09/19-19:58:02.268 7 Delete type=2 #9
+2026/09/19-19:58:02.268 7 Delete type=2 #14
+2026/09/19-19:58:02.268 7 Delete type=2 #16
+2026/09/19-19:58:18.563 7 Level-0 table #19: started
+2026/09/19-19:58:18.565 7 Level-0 table #19: 42251 bytes OK
+2026/09/19-19:58:18.567 7 Delete type=0 #15

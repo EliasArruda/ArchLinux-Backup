@@ -1,0 +1,66 @@
+#!/usr/bin/env python3
+"""Zed stdin formatter: reuse Neovim tools and the project's formatter choice."""
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+
+
+def ancestors(path):
+    return (path, *path.parents)
+
+
+def executable(name, directory):
+    # Project tools take priority; never download packages during save.
+    for parent in ancestors(directory):
+        candidate = parent / "node_modules" / ".bin" / name
+        if candidate.is_file() and os.access(candidate, os.X_OK):
+            return str(candidate)
+    found = shutil.which(name)
+    if found:
+        return found
+    for folder in (".local/share/nvim/mason/bin", ".dotnet/tools", "go/bin", ".local/bin"):
+        candidate = Path.home() / folder / name
+        if candidate.is_file() and os.access(candidate, os.X_OK):
+            return str(candidate)
+    raise RuntimeError(f"{name} não encontrado no projeto, PATH ou ferramentas do Neovim")
+
+
+def commands(kind, path):
+    directory = path.parent
+    if kind == "web":
+        biome = any((p / f).is_file() for p in ancestors(directory) for f in ("biome.json", "biome.jsonc"))
+        name = "biome" if biome else "prettier"
+        args = ["format", "--stdin-file-path", str(path)] if biome else ["--stdin-filepath", str(path)]
+        return [[executable(name, directory), *args]]
+    recipes = {
+        "lua": [("stylua", ["--stdin-filepath", str(path), "-"])],
+        "sh": [("shfmt", ["-filename", str(path)])],
+        "xml": [("xmlformat", ["-"])],
+        "go": [("gofumpt", []), ("goimports", ["-srcdir", str(path)])],
+        "cs": [("csharpier", ["format", "--write-stdout"])],
+    }
+    return [[executable(name, directory), *args] for name, args in recipes[kind]]
+
+
+def main():
+    kind, filename = sys.argv[1:]
+    path = Path(filename).absolute()
+    data = sys.stdin.buffer.read()
+    # Buffer all output so a failed second formatter never emits partial edits.
+    for command in commands(kind, path):
+        result = subprocess.run(command, input=data, stdout=subprocess.PIPE,
+                                stderr=subprocess.PIPE, cwd=path.parent, timeout=15)
+        if result.returncode:
+            raise RuntimeError(result.stderr.decode(errors="replace").strip() or f"Falha: {command[0]}")
+        data = result.stdout
+    sys.stdout.buffer.write(data)
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except (RuntimeError, ValueError, KeyError, OSError, subprocess.TimeoutExpired) as error:
+        print(f"nvim-format: {error}", file=sys.stderr)
+        sys.exit(1)

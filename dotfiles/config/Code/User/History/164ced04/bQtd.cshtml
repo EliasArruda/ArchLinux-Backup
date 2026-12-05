@@ -1,0 +1,20 @@
+﻿@inject Microsoft.AspNetCore.Hosting.IWebHostEnvironment env
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<!-- O Vue vai montar a reatividade aqui -->
+<div id="app"></div>
+
+@section Scripts {
+    @if (env.IsDevelopment())
+    {
+        <!-- Modo Desenvolvimento: Aponta para o servidor do Vite (HMR ativo) -->
+        <script type="module" src="http://localhost:5173/src/main.ts"></script>
+    }
+    else
+    {
+        <!-- Modo Produção: Aponta para o arquivo estático buildado -->
+        <script type="module" src="~/dist/assets/main.js"></script>
+    }
+}

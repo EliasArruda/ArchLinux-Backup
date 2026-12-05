@@ -1,0 +1,13 @@
+@using Flowly.Shared.Components.Stack
+<Stack As="@As">
+@ChildContent
+</Stack>
+
+@code
+{
+    [Parameter]
+    public RenderFragment? ChildContent { get; set; }
+
+    [Parameter]
+    public string As { get; set; } = "div";
+}

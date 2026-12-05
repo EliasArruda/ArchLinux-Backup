@@ -1,0 +1,62 @@
+@using Subscrify.Web.Components.UI.Static
+@typeparam T
+
+<EditForm Model="FormModel" OnInvalidSubmit="@((e) => HandleInvalidSubmit(e))" OnValidSubmit="HandleValidSubmit"
+          FormName="FormName" Enhance>
+  <DataAnnotationsValidator />
+  <Stack Direction="Enums.DirectionType.COLUMN" Gap="6">
+
+    @if (CurrentForm is Enums.FormType.Register)
+    {
+      <Stack Position="Enums.PositionType.CENTER" Direction="Enums.DirectionType.ROW" Gap="2">
+        <div x-data="{inputValue: ''}" class="flex flex-col gap-2">
+          <div class="label"><span>First Name<span class="text-red-700">*</span></span></div>
+          <InputText @bind-Value="FormModel.FirstName" x-model="inputValue" class="input w-[85%]" placeholder="John" />
+          <ErrorMessage DataAnnotations="true" For="@(() => FormModel.FirstName)"
+                        Class="error-message badge badge-ghost text-xs" :class="inputValue.length >= 1 ? 'hidden':'block'" />
+        </div>
+
+        <div x-data="{inputValue: ''}" class="flex flex-col gap-2">
+          <div class="label"><span>Last Name<span class="text-red-700">*</span></span></div>
+          <InputText @bind-Value="FormModel.LastName" x-model="inputValue" class="input " placeholder="Doe" />
+          <ErrorMessage DataAnnotations="true" For="@(() => FormModel.LastName)" Class="error-message badge badge-ghost"
+                        :class="inputValue.length >= 1 ? 'hidden':'block'" />
+        </div>
+      </Stack>
+    }
+
+    <div x-data="{inputValue: ''}" class="flex flex-col justify-center gap-2 w-full">
+      <div class="label"><span>Email<span class="text-red-700">*</span></span></div>
+      <InputText @bind-Value="FormModel.Email" x-model="inputValue" class="input w-full"
+                 placeholder="@("person@example.com")" />
+      <ErrorMessage DataAnnotations="true" For="@(() => FormModel.Email)" Class="error-message badge badge-ghost"
+                    :class="inputValue.length >= 1 ? 'hidden':'block'" />
+    </div>
+
+    <div class="flex flex-col justify-center gap-2 w-full">
+      <div class="label">
+        <span>Password<span class="text-red-700">*</span></span>
+      </div>
+      <div @key="FormModel.Password" x-data="{message: ''}">
+        <InputText @bind-Value="Value" x-model="message" class="input w-full" placeholder="Create a strong password" />
+        <div class="w-full flex justify-end items-end">
+        </div>
+        <Stack ClassName="mt-4" Direction="Primitives.Enums.DirectionType.ROW" Gap="2">
+          <div class="badge transition duration-300 ease-in"
+               :class="message.length >= 8 ? 'badge-success':'badge-ghost'">
+            8+ Characters</div>
+            <div class="badge transition duration-300 ease-in"
+                 :class="/[A-Z]/.test(message) ? 'badge-success':'badge-ghost'">Uppercase</div>
+            <div class="badge transition duration-300 ease-in"
+                 :class="/[0-9]/.test(message) ? 'badge-success':'badge-ghost'">Number</div>
+            <div class="badge transition duration-300 ease-in"
+                 :class="/[^a-zA-Z0-9\s]/.test(message) ? 'badge-success':'badge-ghost'">Special Character</div>
+          </Stack>
+        </div>
+        <ErrorMessage DataAnnotations="true" For="@(() => FormModel.Password)"
+                      Class="flex error-message badge badge-ghost" :class="message.length >= 1 ? 'hidden':'block'" />
+      
+      </div>
+      <button type="submit" class="btn w-full">Submit</button>
+    </Stack>
+  </EditForm>

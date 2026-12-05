@@ -1,0 +1,29 @@
+@page "/login"
+@using BlazorAprende.Services
+
+@inject IAuthService _services;
+@inject NavigationManager _nav;
+
+<EditForm Model="_dto" OnValidSubmit="HandleValidSubmit" FormName="form_register" Enhance>
+    <InputText @bind-Value="_dto.Email" />
+    <InputText @bind-Value="_dto.Password" />
+    <button>Submit</button>
+</EditForm>
+
+@code {
+    public class ApplicationUser
+    {
+        public string Email { get; set; } = string.Empty;
+        public string Password { get; set; } = string.Empty;
+    }
+
+    [SupplyParameterFromForm]
+    public ApplicationUser _dto { get; set; } = new();
+
+    public async Task HandleValidSubmit()
+    {
+        var result = await _services.CreateUser(_dto.Email, _dto.Password);
+        if (result.Succeeded)
+            _nav.NavigateTo("/login");
+    }
+}

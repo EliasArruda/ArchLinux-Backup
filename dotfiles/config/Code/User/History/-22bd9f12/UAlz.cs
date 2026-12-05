@@ -1,0 +1,38 @@
+using Microsoft.AspNetCore.Components;
+
+namespace Flowly.Shared.Components.Container;
+
+public partial class Container
+{
+    [Parameter]
+    public RenderFragment? ChildContent { get; set; }
+
+    [Parameter]
+    public ContainerAlign Align { get; set; } = default;
+
+    private string AlignClass => Align switch
+    {
+        ContainerAlign.Start => "items-start justify-start",
+        ContainerAlign.Center => "items-center justify-center",
+        ContainerAlign.CenterPage => "h-screen justify-center items-center",
+        ContainerAlign.End => "justify-end items-end",
+        _ => string.Empty
+    };
+
+    public enum ContainerAlign
+    {
+        Start,
+        Center,
+        CenterPage,
+        End
+    }
+
+    public enum ContainerDirection
+    {
+        Col,
+        Row
+    }
+
+    private const string BaseCss = "flex w-full";
+    private string Css => $"{BaseCss} {AlignClass}";
+}

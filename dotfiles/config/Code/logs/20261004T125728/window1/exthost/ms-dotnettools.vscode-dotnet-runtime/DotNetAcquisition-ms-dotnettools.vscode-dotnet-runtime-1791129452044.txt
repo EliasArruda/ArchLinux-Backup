@@ -1,0 +1,146 @@
+10/4/2026, 12:57:32 PM 45 AutomaticUpdateCheck
+Checking for updates after 300000. Last Update Date: 2026-10-04T15:51:22.170Z. Current Date: 2026-10-04T15:57:32.045Z
+
+10/4/2026, 12:57:32 PM 45 AutomaticUpdateCheck
+Skipping update check as the last successful update was within 24 hours: 369875 ms vs 86400000
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension TypeScriptTeam.jsts-chat-features for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.csharp for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.dotenv for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.mermaid-markdown-features for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension vscode.prompt for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension 0xtanzim.filetree-pro for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension adrianwilczynski.alpine-js-intellisense for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension be5invis.vscode-custom-css for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension bradlc.vscode-tailwindcss for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension cweijan.dbclient-jdbc for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension cweijan.vscode-database-client2 for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension dbaeumer.vscode-eslint for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension esbenp.prettier-vscode for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension formulahendry.auto-close-tag for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension formulahendry.auto-rename-tag for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension golang.go for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension humao.rest-client for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension iranon.jelly-cursor for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension meganrogge.template-string-converter for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension miguelsolorio.symbols for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension morwils.copy-errors for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension ms-azuretools.vscode-containers for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension ms-dotnettools.csdevkit for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension ms-dotnettools.csharp for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension ms-dotnettools.vscode-dotnet-runtime for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension ms-vscode.makefile-tools for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension RimuruChan.vscode-fix-checksums-next for .NET installation requests
+
+10/4/2026, 12:57:32 PM 46 DotnetVSCodeExtensionFound
+true
+Checking extension ritwickdey.LiveServer for .NET installation requests
+
+10/4/2026, 12:57:32 PM 47 DotnetVSCodeExtensionFound
+true
+Checking extension ryuta46.multi-command for .NET installation requests
+
+10/4/2026, 12:57:32 PM 47 DotnetVSCodeExtensionFound
+true
+Checking extension shd101wyy.markdown-preview-enhanced for .NET installation requests
+
+10/4/2026, 12:57:32 PM 47 DotnetVSCodeExtensionFound
+true
+Checking extension sukespinho.sukespinho-keymaps for .NET installation requests
+
+10/4/2026, 12:57:32 PM 47 DotnetVSCodeExtensionFound
+true
+Checking extension TakumiI.markdowntable for .NET installation requests
+
+10/4/2026, 12:57:32 PM 47 DotnetVSCodeExtensionFound
+true
+Checking extension Tul.ayu-dark-purple for .NET installation requests
+
+10/4/2026, 12:57:32 PM 47 DotnetVSCodeExtensionFound
+true
+Checking extension usernamehw.errorlens for .NET installation requests
+
+10/4/2026, 12:57:32 PM 47 DotnetVSCodeExtensionFound
+true
+Checking extension Vue.volar for .NET installation requests
+

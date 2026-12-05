@@ -1,0 +1,9 @@
+{
+  "settings.json": true,
+  "keymap.json": true,
+  "bin/nvim-format": false,
+  "themes/midnight-neovim.json": false,
+  "themes/LICENSE-midnight.txt": false,
+  "snippets/csharp.json": true,
+  "snippets/vue.json": true
+}

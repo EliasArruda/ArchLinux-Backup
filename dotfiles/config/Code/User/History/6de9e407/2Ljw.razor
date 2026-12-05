@@ -1,0 +1,13 @@
+@page "/produtos/{Id:int}"
+
+
+
+@code
+{
+    public int Id { get; set; }
+
+    protected override async Task OnParametersSetAsync()
+    {
+        Console.WriteLine(Id);
+    }
+}

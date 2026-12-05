@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:18
+    container_name: AuryNotes
+    environment:
+      POSTGRES_USER: ${POSTGRES_Aury_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_AURY_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    ports:
+      - "{POSTGRES_PORT}"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+volumes:
+  pgdata:

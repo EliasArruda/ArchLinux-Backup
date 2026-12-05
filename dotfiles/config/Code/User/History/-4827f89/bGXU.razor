@@ -1,0 +1,24 @@
+@using System.Linq.Expressions
+@typeparam TDvalu;
+@implements IDisposable
+
+@foreach (var message in EditContext.GetValidation)
+
+@code {
+    [CascadingParameter]
+    private EditContext EditContext { get; set; } = default!;
+
+    [Parameter]
+    public Expression<Func<TDvalu>> For { get; set; } = default!;
+
+    [Parameter]
+    public string Class { get; set; } = default!;
+
+    private FieldIdentifier _fieldIdentifier;
+
+    protected override void OnInitialized()
+    {
+        _fieldIdentifier = FieldIdentifier.Create(For);
+        EditContext.OnValidationStateChanged +=
+    }
+}

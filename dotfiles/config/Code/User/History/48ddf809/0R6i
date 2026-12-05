@@ -1,0 +1,34 @@
+PROJECT = Flowly.Infrastructure
+STARTUP = Flowly
+
+up:
+	docker compose up -d
+
+down:
+	docker compose down
+
+logs:
+	docker compose logs -f
+
+migration:
+	dotnet ef migrations add $(name) \
+		--project $(PROJECT) \
+		--startup-project $(STARTUP)
+
+update:
+	dotnet ef database update \
+		--project $(PROJECT) \
+		--startup-project $(STARTUP)
+
+remove-migration:
+	dotnet ef migrations remove \
+		--project $(PROJECT) \
+		--startup-project $(STARTUP)
+
+migrations:
+	dotnet ef migrations list \
+		--project $(PROJECT) \
+		--startup-project $(STARTUP)
+
+clean:
+	dotnet clean

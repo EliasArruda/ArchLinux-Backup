@@ -1,0 +1,7 @@
+@page "/authorized"
+@using Microsoft.AspNetCore.Authorization
+
+@attribute [Authorize(Roles = "Fake")]
+
+<h3>Bem-vindo à Área Secreta!</h3>
+<p>Apenas usuários com a Role 'Fake' podem ver isso.</p>

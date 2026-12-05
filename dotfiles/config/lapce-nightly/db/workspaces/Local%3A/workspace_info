@@ -1,0 +1,81 @@
+{
+  "split": {
+    "children": [],
+    "direction": "Horizontal"
+  },
+  "panel": {
+    "panels": {
+      "RightTop": [
+        "DocumentSymbol"
+      ],
+      "BottomLeft": [
+        "Terminal",
+        "Search",
+        "Problem",
+        "CallHierarchy",
+        "References",
+        "Implementation"
+      ],
+      "LeftTop": [
+        "FileExplorer",
+        "Plugin",
+        "SourceControl",
+        "Debug"
+      ]
+    },
+    "styles": {
+      "LeftBottom": {
+        "active": 0,
+        "shown": false,
+        "maximized": false
+      },
+      "BottomRight": {
+        "active": 0,
+        "shown": false,
+        "maximized": false
+      },
+      "LeftTop": {
+        "active": 0,
+        "shown": true,
+        "maximized": false
+      },
+      "RightBottom": {
+        "active": 0,
+        "shown": false,
+        "maximized": false
+      },
+      "BottomLeft": {
+        "active": 0,
+        "shown": false,
+        "maximized": false
+      },
+      "RightTop": {
+        "active": 0,
+        "shown": false,
+        "maximized": false
+      }
+    },
+    "size": {
+      "left": 579.8203125,
+      "left_split": 0.5,
+      "bottom": 300.0,
+      "bottom_split": 0.5,
+      "right": 250.0,
+      "right_split": 0.5
+    },
+    "sections": {
+      "OpenEditor": true,
+      "Error": true,
+      "Breakpoint": true,
+      "StackFrame": true,
+      "Process": true,
+      "Changes": true,
+      "Warn": true,
+      "Variable": true,
+      "FileExplorer": true,
+      "Available": true,
+      "Installed": true
+    }
+  },
+  "breakpoints": {}
+}

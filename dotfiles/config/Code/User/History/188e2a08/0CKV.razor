@@ -1,0 +1,69 @@
+﻿@page "/"
+@rendermode InteractiveServer
+
+<div style="display: flex; flex-direction: column; width: 100%; height: 100vh; padding: 1rem; margin-bottom: 2rem;">
+  <h1>FinanceFlow</h1>
+  <span>User: @user.Name</span>
+  <span>Email: @user.Email</span>
+  <span>Balance: @user.Balance.ToString("N2")</span>
+  <button @onclick="Deposit"
+          style="background-color: darkmagenta; width: 10%; border-radius: 2px; color: white;">Deposit</button>
+</div>
+
+<h2>Transacao</h2>
+<div>
+  <p>Description: @transaction.Description</p>
+  <p>Valor: R$ @transaction.Amount.ToString("N2")</p>
+</div>
+
+@code {
+  private readonly User user = new()
+  {
+    Name = "Elias",
+    Email = "elias@gmail.com"
+  };
+
+  private readonly Transaction transaction = new()
+  {
+    Id = 1,
+    Description = "Salario",
+    Amount = 2500m,
+    Type = TransactionType.Income
+  };
+
+  private void Deposit()
+  {
+    user.Deposit(100m);
+  }
+
+  private sealed class User
+  {
+    public required string Name { get; init; }
+    public required string Email { get; init; }
+    public string? Biography { get; set; }
+    public decimal Balance { get; private set; }
+    public void Deposit(decimal amount)
+    {
+      if (amount <= 0)
+      {
+        return;
+      }
+
+      Balance += amount;
+    }
+  }
+
+  private sealed class Transaction
+  {
+    public int Id { get; set; }
+    public required string Description { get; init; }
+    public decimal Amount { get; init; }
+    public TransactionType Type { get; init; }
+  }
+
+  public enum TransactionType
+  {
+    Income,
+    Expense
+  }
+}

@@ -1,0 +1,71 @@
+## @bind
+
+O `@bind` conecta um campo da `interface` a uma `variável`
+
+```razor
+@page "/form"
+@rendermode InteractiveServer
+
+<input @bind="Text">
+<span>Texto: @Text</span>
+
+@code
+{
+    public string Text { get; set; } = string.Empty;
+}
+```
+
+- **Atualização enquanto digita**: Por padrão o `@bind` normalmente em `onchange` quando se perde o `focus` do `input`. Mudando para `oniput` isso se torna recorrente suas atualização enquanto digita
+
+```razor
+<input
+    @bind="description"
+    @bind:event="oninput" />
+```
+
+---
+
+## EditForm
+
+Controla o **formulario** e seu estado
+
+```razor
+@page "/form"
+
+<EditForm Model="form" OnValidSubmit="Save" FormName="create-transaction">
+    <InputText @bind-Value="form.Description" />
+    <InputNumber @bind-Value="form.Amount" />
+    <button type="submit">Submit</button>
+</EditForm>
+
+<p>Message: @Message</p>
+
+@code
+{
+    private TransactionForm form = new();
+    private string Message { get; set; } = string.Empty;
+
+    private void Save()
+    {
+        Message = $"Salvo {form.Description} com sucesso";
+    }
+}
+```
+
+- **Diferença**: Em comparação ao utilizar o `form` normal, juntamente com a utlização de `EditForm` se torna dependente do uso de `Input` com `I` maiusculo
+
+```razor
+@* Elemento HTML comum *@
+<input @bind="description" />
+
+@* Componente de formulário do Blazor *@
+<InputText @bind-Value="form.Description" />
+```
+
+---
+
+## Data Annotations
+
+Adicionar regras diretamente ao `model`
+
+- **Atributos Comuns**

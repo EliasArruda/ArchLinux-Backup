@@ -1,0 +1,26 @@
+using System.ComponentModel.DataAnnotations;
+
+namespace FocusFlow.Web.Features.Auth.DTOs.CustomValidation;
+
+public class StrongPasswordAttribute : ValidationAttribute
+{
+    protected override ValidationResult? IsValid(object? value, ValidationContext validationContext)
+    {
+        if (value is not string password)
+            return new ValidationResult("Invalid password");
+
+        if (password.Length < 8)
+            return new ValidationResult("");
+
+        if (password.Any(char.IsUpper))
+            return new ValidationResult("");
+
+        if (password.Any(char.IsLower))
+            return new ValidationResult("");
+
+        if (password.Any(c => !char.IsAsciiLetterOrDigit(c)))
+            return new ValidationResult("");
+
+        return ValidationResult.Success;
+    }
+}

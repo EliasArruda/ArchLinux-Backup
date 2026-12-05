@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.340.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HelloPhotino.Vue", "\home\sukespinho\studyprojects\NUXTJS_PROJECTS\HelloPhotino.Vue.csproj", "{AAEDA62B-5883-8DD1-068A-FF2701F3CDF2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AAEDA62B-5883-8DD1-068A-FF2701F3CDF2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AAEDA62B-5883-8DD1-068A-FF2701F3CDF2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AAEDA62B-5883-8DD1-068A-FF2701F3CDF2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AAEDA62B-5883-8DD1-068A-FF2701F3CDF2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {35BD6AAC-A940-4FCA-9500-D6EF3A590186}
+	EndGlobalSection
+EndGlobal

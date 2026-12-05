@@ -1,0 +1,13 @@
+﻿
+public abstract class Transaction
+{
+    public string Id { get; set; } = Guid.NewGuid().ToString("N");
+    public string Description { get; set; } = string.Empty;
+    public Decimal Amount { get; set; }
+    public TransactionType Type { get; set; }
+    public enum TransactionType
+    {
+        Income,
+        Expense
+    }
+}

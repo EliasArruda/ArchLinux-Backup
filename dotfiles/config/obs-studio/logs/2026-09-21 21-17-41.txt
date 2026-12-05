@@ -1,0 +1,181 @@
+21:17:41.617: Crash or unclean shutdown detected
+21:17:44.177: [Safe Mode] Normal launch selected, loading third-party plugins is enabled
+21:17:44.179: Platform: Wayland
+21:17:44.179: CPU Name: 12th Gen Intel(R) Core(TM) i3-12100F
+21:17:44.179: CPU Speed: 3890.931MHz
+21:17:44.179: Physical Cores: 4, Logical Cores: 8
+21:17:44.179: Physical Memory: 31925MB Total, 18113MB Free
+21:17:44.179: Kernel Version: Linux 7.2.6-arch2-1
+21:17:44.179: Distribution: "Arch Linux" Unknown
+21:17:44.179: Session Type: wayland
+21:17:44.181: Current Date/Time: 2026-09-21, 09:17:44 PM
+21:17:44.181: Browser Hardware Acceleration: true
+21:17:44.181: Qt Version: 6.11.2 (runtime), 6.11.1 (compiled)
+21:17:44.181: Portable mode: false
+21:17:44.221: OBS 32.2.2 (linux)
+21:17:44.221: ---------------------------------
+21:17:44.224: ---------------------------------
+21:17:44.224: audio settings reset:
+21:17:44.224: 	samples per sec: 48000
+21:17:44.224: 	speakers:        2
+21:17:44.224: 	max buffering:   960 milliseconds
+21:17:44.224: 	buffering type:  dynamically increasing
+21:17:44.228: ---------------------------------
+21:17:44.228: Initializing OpenGL...
+21:17:44.228: Using EGL/Wayland
+21:17:44.256: Initialized EGL 1.5
+21:17:44.267: Loading up OpenGL on adapter AMD AMD Radeon RX 550 / 550 Series (radeonsi, polaris12, ACO, DRM 3.64, 7.2.6-arch2-1)
+21:17:44.267: OpenGL loaded successfully, version 4.6 (Core Profile) Mesa 26.2.3-arch1.1, shading language 4.60
+21:17:44.364: ---------------------------------
+21:17:44.364: video settings reset:
+21:17:44.364: 	base resolution:   1600x900
+21:17:44.364: 	output resolution: 1280x720
+21:17:44.364: 	downscale filter:  Bicubic
+21:17:44.364: 	fps:               60/1
+21:17:44.364: 	format:            NV12
+21:17:44.364: 	YUV mode:          Rec. 709/Partial
+21:17:44.364: NV12 texture support enabled
+21:17:44.364: P010 texture support not available
+21:17:44.366: Audio monitoring device:
+21:17:44.366: 	name: Default
+21:17:44.366: 	id: default
+21:17:44.389: ---------------------------------
+21:17:44.392: Failed to load 'en-US' text for module: 'decklink-captions.so'
+21:17:44.395: Failed to load 'en-US' text for module: 'decklink-output-ui.so'
+21:17:44.397: A DeckLink iterator could not be created.  The DeckLink drivers may not be installed
+21:17:44.397: Failed to initialize module 'decklink.so'
+21:17:44.528: [pipewire] Available capture sources:
+21:17:44.529: [pipewire]     - Monitor source
+21:17:44.529: [pipewire]     - Window source
+21:17:44.537: v4l2loopback not installed, virtual camera not registered
+21:17:44.615: VAAPI: API version 1.24
+21:17:44.616: FFmpeg VAAPI H264 encoding supported
+21:17:44.619: FFmpeg VAAPI AV1 encoding not supported
+21:17:44.621: FFmpeg VAAPI HEVC encoding supported
+21:17:44.635: os_dlopen(libnvidia-encode.so.1->libnvidia-encode.so.1): libnvidia-encode.so.1: cannot open shared object file: No such file or directory
+21:17:44.635: 
+21:17:44.635: NVENC not supported
+21:17:44.635: Failed to initialize module 'obs-nvenc.so'
+21:17:44.682: [obs-websocket] [obs_module_load] you can haz websockets (Version: 5.7.4 | RPC Version: 1)
+21:17:44.682: [obs-websocket] [obs_module_load] Qt version (compile-time): 6.11.1 | Qt version (run-time): 6.11.2
+21:17:44.682: [obs-websocket] [obs_module_load] Linked ASIO Version: 103802
+21:17:44.693: [obs-websocket] [obs_module_load] Module loaded.
+21:17:44.761: ---------------------------------
+21:17:44.761:   Loaded Modules:
+21:17:44.761:     text-freetype2.so
+21:17:44.761:     rtmp-services.so
+21:17:44.761:     obs-x264.so
+21:17:44.761:     obs-websocket.so
+21:17:44.761:     obs-webrtc.so
+21:17:44.761:     obs-vst.so
+21:17:44.761:     obs-transitions.so
+21:17:44.761:     obs-qsv11.so
+21:17:44.761:     obs-outputs.so
+21:17:44.761:     obs-libfdk.so
+21:17:44.761:     obs-filters.so
+21:17:44.761:     obs-ffmpeg.so
+21:17:44.761:     linux-v4l2.so
+21:17:44.761:     linux-pulseaudio.so
+21:17:44.761:     linux-pipewire.so
+21:17:44.761:     linux-jack.so
+21:17:44.761:     linux-capture.so
+21:17:44.761:     linux-alsa.so
+21:17:44.761:     image-source.so
+21:17:44.761:     frontend-tools.so
+21:17:44.761:     decklink-output-ui.so
+21:17:44.761:     decklink-captions.so
+21:17:44.761: ---------------------------------
+21:17:44.762: ---------------------------------
+21:17:44.762: Available Encoders:
+21:17:44.762:   Video Encoders:
+21:17:44.762: 	- ffmpeg_svt_av1 (SVT-AV1)
+21:17:44.762: 	- ffmpeg_aom_av1 (AOM AV1)
+21:17:44.762: 	- ffmpeg_vaapi_tex (FFmpeg VAAPI H.264)
+21:17:44.762: 	- hevc_ffmpeg_vaapi_tex (FFmpeg VAAPI HEVC)
+21:17:44.762: 	- obs_x264 (x264)
+21:17:44.762:   Audio Encoders:
+21:17:44.762: 	- ffmpeg_aac (FFmpeg AAC)
+21:17:44.762: 	- ffmpeg_opus (FFmpeg Opus)
+21:17:44.762: 	- ffmpeg_pcm_s16le (FFmpeg PCM (16-bit))
+21:17:44.762: 	- ffmpeg_pcm_s24le (FFmpeg PCM (24-bit))
+21:17:44.762: 	- ffmpeg_pcm_f32le (FFmpeg PCM (32-bit float))
+21:17:44.762: 	- ffmpeg_alac (FFmpeg ALAC (24-bit))
+21:17:44.762: 	- ffmpeg_flac (FFmpeg FLAC (16-bit))
+21:17:44.762: 	- libfdk_aac (libfdk AAC)
+21:17:44.762: ==== Startup complete ===============================================
+21:17:44.801: All scene data cleared
+21:17:44.801: ------------------------------------------------
+21:17:44.807: pulse-input: Server name: 'PulseAudio (on PipeWire 1.6.8) 15.0.0'
+21:17:44.807: pulse-input: Audio format: s32le, 48000 Hz, 2 channels
+21:17:44.807: pulse-input: Started recording from 'alsa_output.pci-0000_00_1f.3.analog-stereo.monitor'
+21:17:44.807: [Loaded global audio device]: 'Desktop Audio'
+21:17:44.807: pulse-input: Server name: 'PulseAudio (on PipeWire 1.6.8) 15.0.0'
+21:17:44.807: pulse-input: Audio format: s24le, 48000 Hz, 1 channels
+21:17:44.807: pulse-input: Sample format s24le not supported by OBS,using float32le instead for recording
+21:17:44.807: pulse-input: Started recording from 'alsa_input.usb-3142_fifine_Headset-00.mono-fallback' (default)
+21:17:44.807: [Loaded global audio device]: 'Mic/Aux'
+21:17:44.807: PipeWire initialized
+21:17:44.810: alsa-input: PCM 'front:CARD=Microphone,DEV=0' rate set to 48000
+21:17:44.810: alsa-input: PCM 'front:CARD=Microphone,DEV=0' channels set to 1
+21:17:44.812: Switched to scene 'Scene'
+21:17:44.812: ------------------------------------------------
+21:17:44.812: Loaded scenes:
+21:17:44.812: - scene 'Scene':
+21:17:44.812:     - source: 'Screen Capture (PipeWire)' (pipewire-screen-capture-source)
+21:17:44.812:     - source: 'Audio Capture Device (ALSA)' (alsa_input_capture)
+21:17:44.812: ------------------------------------------------
+21:17:44.855: [pipewire] Screencast session created
+21:17:44.902: [pipewire] Asking for monitor and window
+21:17:45.020: [pipewire] source selected, setting up screencast
+21:17:45.022: [pipewire] Server version: 1.6.8
+21:17:45.022: [pipewire] Library version: 1.6.8
+21:17:45.022: [pipewire] Header version: 1.6.8
+21:17:45.022: [pipewire] Created stream 0x5629f4fd4aa0
+21:17:45.022: [pipewire] Stream 0x5629f4fd4aa0 state: "connecting" (error: none)
+21:17:45.023: [pipewire] Playing stream 0x5629f4fd4aa0
+21:17:45.023: [pipewire] Stream 0x5629f4fd4aa0 state: "paused" (error: none)
+21:17:45.026: [pipewire] Negotiated format:
+21:17:45.026: [pipewire]     Format: 12 (Spa:Enum:VideoFormat:BGRA)
+21:17:45.026: [pipewire]     Modifier: 0x0
+21:17:45.026: [pipewire]     Size: 1600x900
+21:17:45.026: [pipewire]     Framerate: 0/1
+21:17:45.027: [pipewire] Negotiated format:
+21:17:45.027: [pipewire]     Format: 12 (Spa:Enum:VideoFormat:BGRA)
+21:17:45.027: [pipewire]     Modifier: 0xffffffffffffff
+21:17:45.027: [pipewire]     Size: 1600x900
+21:17:45.027: [pipewire]     Framerate: 0/1
+21:17:45.033: [pipewire] Stream 0x5629f4fd4aa0 state: "streaming" (error: none)
+21:17:45.547: adding 21 milliseconds of audio buffering, total audio buffering is now 21 milliseconds (source: Desktop Audio)
+21:17:45.547: 
+21:17:45.815: [rtmp-services plugin] Successfully updated file 'services.json' (version 290)
+21:17:45.815: [rtmp-services plugin] Successfully updated package (version 290)
+21:23:04.158: Starting recording due to hotkey
+21:23:04.159: ---------------------------------
+21:23:04.159: [x264 encoder: 'simple_video_stream'] preset: veryfast
+21:23:04.163: [x264 encoder: 'simple_video_stream'] settings:
+21:23:04.163: 	rate_control: CBR
+21:23:04.163: 	bitrate:      6000
+21:23:04.163: 	buffer size:  6000
+21:23:04.163: 	crf:          23
+21:23:04.163: 	fps_num:      60
+21:23:04.163: 	fps_den:      1
+21:23:04.163: 	width:        1280
+21:23:04.163: 	height:       720
+21:23:04.163: 	keyint:       250
+21:23:04.163: 
+21:23:04.201: libfdk_aac encoder created
+21:23:04.201: libfdk_aac bitrate: 160, channels: 2
+21:23:04.208: ==== Recording Start ===============================================
+21:23:04.208: [mp4 output: 'simple_file_output'] Writing Hybrid MP4/MOV file '/home/sukespinho/Pictures/2026-09-21 21-23-04.mp4'...
+21:23:04.841: Stopping recording due to hotkey
+21:23:05.299: [mp4 muxer: 'simple_file_output'] Flushing final fragment...
+21:23:05.300: [mp4 muxer: 'simple_file_output'] Number of fragments: 1
+21:23:05.300: [mp4 muxer: 'simple_file_output'] Full moov size: 1 KiB
+21:23:05.300: [mp4 muxer: 'simple_file_output'] Final mdat size: 393 KiB
+21:23:05.300: Output 'simple_file_output': stopping
+21:23:05.300: Output 'simple_file_output': Total frames output: 39
+21:23:05.300: Output 'simple_file_output': Total drawn frames: 66
+21:23:05.300: [mp4 output: 'simple_file_output'] Waiting for file writer to finish...
+21:23:05.300: [mp4 output: 'simple_file_output'] File output complete. Finalization took 0 ms.
+21:23:05.300: ==== Recording Stop ================================================
+21:23:05.307: libfdk_aac encoder destroyed

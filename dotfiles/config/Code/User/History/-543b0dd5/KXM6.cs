@@ -1,0 +1,29 @@
+using Subscrify.Infrastructure.Identity.Entities;
+
+namespace Subscrify.Infrastructure.DependencyInjection;
+
+public static class ServicesExtensions
+{
+    public static IServiceCollection AddInfrastructure(this IServiceCollection _services)
+    {
+        _services.AddIdentity<ApplicationUser, ApplicationRole>(options =>
+        {
+            // Password
+            options.Password.RequireDigit = true;
+            options.Password.RequiredLength = 8;
+            options.Password.RequiredUniqueChars = 1;
+            options.Password.RequireLowercase = true;
+            options.Password.RequireNonAlphanumeric = true;
+            options.Password.RequireUppercase = true;
+
+            // User
+            options.User.RequireUniqueEmail = true;
+
+            // Security
+            options.SignIn.RequireConfirmedEmail = true;
+            options.SignIn.
+        });
+        _services.AddCascadingAuthenticationState();
+        return _services;
+    }
+}

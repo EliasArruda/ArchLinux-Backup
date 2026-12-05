@@ -1,0 +1,111 @@
+import fs from 'fs';
+import path from 'path';
+import { getHistoryRecords } from './blazeApi.js';
+
+const DATA_DIR = process.env.DATA_DIR || './data';
+const OUT_FILE = process.env.OUT_FILE || path.join(DATA_DIR, 'history.jsonl');
+
+const DAYS_BACK = Number(process.env.DAYS_BACK ?? 7); // how many days windows to fetch
+const MAX_PAGES_PER_DAY = Number(process.env.MAX_PAGES_PER_DAY ?? 200);
+const MAX_MB = Number(process.env.MAX_MB ?? 50); // hard cap output size
+const SLEEP_MS = Number(process.env.SLEEP_MS ?? 150);
+
+function ensureDir(p) {
+  fs.mkdirSync(p, { recursive: true });
+}
+
+function sleep(ms) {
+  return new Promise((r) => setTimeout(r, ms));
+}
+
+function fileSizeBytes(p) {
+  try {
+    return fs.statSync(p).size;
+  } catch {
+    return 0;
+  }
+}
+
+function appendLine(p, obj) {
+  fs.appendFileSync(p, `${JSON.stringify(obj)}\n`, 'utf8');
+}
+
+function toIso(d) {
+  return d.toISOString();
+}
+
+function dayWindow(offsetDays) {
+  const end = new Date();
+  end.setUTCDate(end.getUTCDate() - offsetDays);
+  const start = new Date(end);
+  start.setUTCDate(start.getUTCDate() - 1);
+  return { startDate: toIso(start), endDate: toIso(end) };
+}
+
+async function main() {
+  ensureDir(DATA_DIR);
+
+  const maxBytes = MAX_MB * 1024 * 1024;
+  let written = 0;
+  let totalRecords = 0;
+
+  console.log(
+    `Downloading history to ${OUT_FILE} (cap=${MAX_MB}MB, days=${DAYS_BACK}, pages/day<=${MAX_PAGES_PER_DAY})`
+  );
+
+  for (let day = 0; day < DAYS_BACK; day++) {
+    const { startDate, endDate } = dayWindow(day);
+    console.log(`Day window ${day + 1}/${DAYS_BACK}: ${startDate} -> ${endDate}`);
+
+    for (let page = 1; page <= MAX_PAGES_PER_DAY; page++) {
+      const sizeNow = fileSizeBytes(OUT_FILE);
+      if (sizeNow >= maxBytes) {
+        console.log(`Reached cap: ${(sizeNow / 1024 / 1024).toFixed(1)}MB`);
+        console.log(`Total records written: ${totalRecords}`);
+        return;
+      }
+
+      let records;
+      try {
+        records = await getHistoryRecords({ startDate, endDate, page });
+      } catch (err) {
+        console.log(`Stopped (blocked/error) on day=${day} page=${page}: ${err?.message || err}`);
+        break;
+      }
+
+      if (!records.length) break;
+
+      // Save minimal info: timestamp + color number
+      // color: 0=white, 1=red, 2=black
+      for (const r of records) {
+        const color = r?.color;
+        if (color === 0 || color === 1 || color === 2) {
+          appendLine(OUT_FILE, {
+            ts: r?.created_at ? Date.parse(r.created_at) : Date.now(),
+            color,
+          });
+          written++;
+          totalRecords++;
+        }
+      }
+
+      if (page % 10 === 0) {
+        const size = fileSizeBytes(OUT_FILE);
+        console.log(
+          `Progress: day=${day} page=${page} lines=${totalRecords} size=${(size / 1024 / 1024).toFixed(1)}MB`
+        );
+      }
+
+      await sleep(SLEEP_MS);
+    }
+  }
+
+  const size = fileSizeBytes(OUT_FILE);
+  console.log(`Done. lines=${totalRecords} size=${(size / 1024 / 1024).toFixed(1)}MB`);
+}
+
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});
+

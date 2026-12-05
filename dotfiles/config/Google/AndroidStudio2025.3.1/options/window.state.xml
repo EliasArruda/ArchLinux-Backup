@@ -1,0 +1,14 @@
+<application>
+  <component name="DimensionService">
+    <location key="WELCOME_SCREEN.0.0.1600.900" x="800" y="416" />
+  </component>
+  <component name="WindowManager">
+    <frame x="0" y="67" width="1600" height="833" extendedState="6" />
+  </component>
+  <component name="WindowStateApplicationService">
+    <state x="800" y="416" key="WELCOME_SCREEN" timestamp="1771468587133">
+      <screen x="0" y="0" width="1600" height="900" />
+    </state>
+    <state x="800" y="416" key="WELCOME_SCREEN/0.0.1600.900" timestamp="1771468587133" />
+  </component>
+</application>

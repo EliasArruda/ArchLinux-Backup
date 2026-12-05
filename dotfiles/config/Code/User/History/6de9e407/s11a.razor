@@ -1,0 +1,17 @@
+@page "/produtos/{Id:int}"
+
+
+<span></span>
+
+
+@code
+{
+    public int Id { get; set; }
+
+    private string Message { get; set; } = string.Empty;
+
+    protected override async Task OnParametersSetAsync()
+    {
+        Message = Id.ToString();
+    }
+}

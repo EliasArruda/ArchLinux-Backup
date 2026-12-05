@@ -1,0 +1,6 @@
+2026/11/26-06:40:52.111 5 Reusing MANIFEST /home/sukespinho/.config/Codex/Default/Partitions/codex-browser-app/Local Storage/leveldb/MANIFEST-000001
+2026/11/26-06:40:52.112 5 Recovering log #125
+2026/11/26-06:40:52.115 5 Reusing old log /home/sukespinho/.config/Codex/Default/Partitions/codex-browser-app/Local Storage/leveldb/000125.log 
+2026/11/26-07:34:59.905 9 Level-0 table #129: started
+2026/11/26-07:34:59.928 9 Level-0 table #129: 29607 bytes OK
+2026/11/26-07:34:59.929 9 Delete type=0 #125

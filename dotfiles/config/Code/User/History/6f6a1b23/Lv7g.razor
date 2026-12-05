@@ -1,0 +1,10 @@
+@page "/auth/register"
+@using Subscrify.Application.DTOs.Auth
+@using Subscrify.Web.Components.Layout
+@using Subscrify.Web.Components.UI.Primitives.Enums
+@using Subscrify.Web.Components.UI.Primitives.Template.FormTemplate
+
+<AuthLayout>
+  <FormTemplate T="AuthUserRegisterDto" FormModel="RegisterDto" OnvalidSubmit="OnValidSubmit"
+                OnInvalidSubmit="OnInvalidSubmit" Context="EditCtx" CurrentForm="FormType.Register" />
+</AuthLayout>

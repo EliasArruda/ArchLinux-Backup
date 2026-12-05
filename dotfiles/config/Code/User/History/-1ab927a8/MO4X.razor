@@ -1,0 +1,17 @@
+@namespace Voxen
+
+<h1>@Count</h1>
+
+<button @onclick="Increment">
+    Incrementar
+</button>
+
+@code
+{
+    private int Count;
+
+    private void Increment()
+    {
+        Count++;
+    }
+}

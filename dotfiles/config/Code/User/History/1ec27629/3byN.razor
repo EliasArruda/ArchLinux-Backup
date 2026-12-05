@@ -1,0 +1,16 @@
+<h1>CareerOS</h1>
+
+<p>Meu primeiro aplicativo Photino + Blazor.</p>
+
+<button @onclick="Increment">
+  Cliques: @count
+</button>
+
+@code {
+  private int count = 0;
+
+  private void Increment()
+  {
+    count++;
+  }
+}

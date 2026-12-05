@@ -1,0 +1,16 @@
+using System.ComponentModel.DataAnnotations;
+
+namespace FocusFlow.Web.Features.Auth.DTOs;
+
+public sealed record UserRequestDTO
+{
+    [Required]
+    public string Username { get; set; } = string.Empty;
+
+    [Required]
+    [EmailAddress]
+    public string Email { get; set; } = string.Empty;
+
+    [Required(ErrorMessage = "The password is required.")]
+    [StringLength(128, MinimumLength = 8, ErrorMessage = "")]
+}

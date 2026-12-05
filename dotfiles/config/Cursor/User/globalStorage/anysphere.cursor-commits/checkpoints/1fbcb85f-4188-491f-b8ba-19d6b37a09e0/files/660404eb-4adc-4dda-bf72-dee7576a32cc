@@ -1,0 +1,156 @@
+import { EventEmitter } from 'events';
+import { WebSocket } from 'ws';
+
+const emitter = new EventEmitter();
+const WS_URL = 'wss://api-gaming.blaze.bet.br/replication/?EIO=3&transport=websocket';
+
+const rounds = [];
+const DEBUG_WS = String(process.env.DEBUG_WS ?? '').toLowerCase() === '1';
+
+function safeSend(ws, msg) {
+  if (ws.readyState === WebSocket.OPEN) ws.send(msg);
+}
+
+function parseSocketIoMessage(raw) {
+  // Socket.IO/Engine.IO can include numeric prefixes.
+  // Common packets:
+  // - "0{...}" open (handshake)
+  // - "2" ping, "3" pong
+  // - "40" connected to namespace
+  // - '42["event", {...}]' event packet
+  if (!raw) return null;
+
+  if (raw.startsWith('0{')) {
+    return { type: 'open', handshake: raw.slice(1) };
+  }
+
+  const trimmed = raw.replace(/^\d+/, '');
+  if (trimmed === '2') return { type: 'ping' };
+  if (trimmed === '3') return { type: 'pong' };
+  if (trimmed.startsWith('40')) return { type: 'namespace_connected' };
+
+  const payload = trimmed.startsWith('42') ? trimmed.slice(2) : trimmed;
+  if (payload.startsWith('[')) {
+    const arr = JSON.parse(payload);
+    return { type: 'event', event: arr?.[0], data: arr?.[1] };
+  }
+
+  return { type: 'other', raw: trimmed };
+}
+
+function connect({ attempt = 0 } = {}) {
+  const ws = new WebSocket(WS_URL);
+  let subscribed = false;
+  let connectedNamespace = false;
+
+  ws.on('open', () => {
+    console.log('Connected to Blaze API');
+    // Some servers expect the client to initiate Socket.IO namespace connect
+    safeSend(ws, '40');
+    if (DEBUG_WS) console.log('WS -> sent 40 (connect namespace) [on open]');
+    safeSend(ws, '420["cmd",{"id":"subscribe","payload":{"room":"double_room_1"}}]');
+    subscribed = true;
+    if (DEBUG_WS) console.log('WS -> subscribed double_room_1 [on open]');
+  });
+
+  ws.on('error', (err) => {
+    console.log('WebSocket error:', err?.message || err);
+  });
+
+  ws.on('close', (code, reason) => {
+    const r = reason ? reason.toString() : '';
+    console.log(`WebSocket closed (code=${code}) ${r}`.trim());
+    const delay = Math.min(15000, 500 * Math.pow(2, attempt));
+    setTimeout(() => connect({ attempt: attempt + 1 }), delay);
+  });
+
+  ws.on('message', (buf) => {
+    const raw = buf.toString();
+
+    try {
+      const msg = parseSocketIoMessage(raw);
+      if (!msg) return;
+
+      if (DEBUG_WS && msg.type === 'other') {
+        console.log('WS other:', msg.raw);
+      }
+
+      if (msg.type === 'open') {
+        // Complete Socket.IO connect on top of Engine.IO
+        safeSend(ws, '40');
+        if (DEBUG_WS) console.log('WS -> sent 40 (connect namespace)');
+        if (!subscribed) {
+          safeSend(ws, '420["cmd",{"id":"subscribe","payload":{"room":"double_room_1"}}]');
+          subscribed = true;
+          if (DEBUG_WS) console.log('WS -> subscribed double_room_1');
+        }
+        return;
+      }
+
+      if (msg.type === 'ping') {
+        // Engine.IO ping → respond with pong
+        safeSend(ws, '3');
+        return;
+      }
+
+      if (msg.type === 'namespace_connected') {
+        connectedNamespace = true;
+        if (DEBUG_WS) console.log('WS <- namespace connected');
+        // Only subscribe after namespace is ready
+        if (!subscribed) {
+          safeSend(ws, '420["cmd",{"id":"subscribe","payload":{"room":"double_room_1"}}]');
+          subscribed = true;
+          if (DEBUG_WS) console.log('WS -> subscribed double_room_1');
+        }
+        return;
+      }
+
+      if (msg.type !== 'event') return;
+      const allowedEvents = new Set(['cmd', 'data']);
+      if (!allowedEvents.has(msg.event)) {
+        if (DEBUG_WS) {
+          console.log('WS event:', msg.event);
+          try {
+            console.log('WS data:', JSON.stringify(msg.data).slice(0, 500));
+          } catch {
+            console.log('WS data:', msg.data);
+          }
+        }
+        return;
+      }
+
+      const data = msg.data;
+      const { id, payload } = data || {};
+      if (id !== 'double.tick') return;
+
+      const { id: idRound, status, color, roll } = payload || {};
+      const colors = ['white', 'red', 'black'];
+
+      const dataParsed = {
+        id: idRound,
+        status,
+        color: colors[color] || color,
+        roll,
+      };
+
+      if (status === 'waiting' && !rounds.includes(idRound)) {
+        emitter.emit('newRoll', dataParsed);
+        rounds.push(idRound);
+      }
+
+      if (status === 'complete' && rounds.includes(idRound)) {
+        rounds.splice(rounds.indexOf(idRound), 1);
+        emitter.emit('rollComplete', dataParsed);
+      }
+    } catch (error) {
+      console.log({
+        error,
+        raw,
+      });
+    }
+  });
+}
+
+connect();
+
+export default emitter;

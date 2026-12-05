@@ -1,0 +1,24 @@
+2025/10/21-19:06:09.839 14e3a Reusing MANIFEST /home/sukespinho/.config/CurseForge/WebStorage/2/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2025/10/21-19:06:09.839 14e3a Recovering log #117
+2025/10/21-19:06:09.839 14e3a Reusing old log /home/sukespinho/.config/CurseForge/WebStorage/2/IndexedDB/indexeddb.leveldb/000117.log 
+2025/10/21-19:06:09.908 14e3a Level-0 table #122: started
+2025/10/21-19:06:09.909 14e3a Level-0 table #122: 1960 bytes OK
+2025/10/21-19:06:09.910 14e3a Delete type=0 #117
+2025/10/21-19:06:09.910 14e3a Manual compaction at level-0 from '\x00\x13\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x14\x00\x00\x00' @ 0 : 0; will stop at '\x00\x13\x00\x00\xc8\x05\x00s\x00t\x00o\x00r\x00e' @ 1945 : 1
+2025/10/21-19:06:09.910 14e3a Compacting 1@0 + 1@1 files
+2025/10/21-19:06:09.911 14e3a Generated table #123@0: 92 keys, 2185 bytes
+2025/10/21-19:06:09.911 14e3a Compacted 1@0 + 1@1 files => 2185 bytes
+2025/10/21-19:06:09.913 14e3a compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/21-19:06:09.913 14e3a Delete type=2 #122
+2025/10/21-19:06:09.913 14e3a Manual compaction at level-0 from '\x00\x13\x00\x00\xc8\x05\x00s\x00t\x00o\x00r\x00e' @ 1945 : 1 .. '\x00\x14\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/10/21-19:06:10.561 14e3a Level-0 table #125: started
+2025/10/21-19:06:10.563 14e3a Level-0 table #125: 412 bytes OK
+2025/10/21-19:06:10.565 14e3a Delete type=0 #121
+2025/10/21-19:06:10.565 14e3a Delete type=2 #119
+2025/10/21-19:06:10.565 14e3a Manual compaction at level-0 from '\x00\x13\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x14\x00\x00\x00' @ 0 : 0; will stop at '\x00\x13\x00\x00\x04' @ 1991 : 1
+2025/10/21-19:06:10.565 14e3a Compacting 1@0 + 1@1 files
+2025/10/21-19:06:10.566 14e3a Generated table #126@0: 92 keys, 2185 bytes
+2025/10/21-19:06:10.566 14e3a Compacted 1@0 + 1@1 files => 2185 bytes
+2025/10/21-19:06:10.567 14e3a compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/21-19:06:10.567 14e3a Delete type=2 #125
+2025/10/21-19:06:10.567 14e3a Manual compaction at level-0 from '\x00\x13\x00\x00\x04' @ 1991 : 1 .. '\x00\x14\x00\x00\x00' @ 0 : 0; will stop at (end)

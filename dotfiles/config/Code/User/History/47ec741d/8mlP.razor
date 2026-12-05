@@ -1,0 +1,27 @@
+@page "/Jobs"
+@rendermode InteractiveServer
+@inject IndeedProvider IndeedProvider
+
+<button @onclick="Extract" class="hover:cursor-pointer">Scrappy</button>
+
+<pre>
+  <code>@Message</code>
+</pre>
+
+@code {
+  private string Message { get; set; } = string.Empty;
+
+  private async Task Extract()
+  {
+    try
+    {
+      var result = await IndeedProvider.ListResult();
+      Message = $"{result}";
+      Console.WriteLine(result);
+    }
+    catch (Exception ex)
+    {
+      Message = $"Error: {ex}";
+    }
+  }
+}

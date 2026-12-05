@@ -1,0 +1,43 @@
+@if (As == InputAs.Blazor)
+{
+    <div class="@WrapperCss">
+        @if (StartIcon is not null)
+        {
+            <span class="@StartIconCss">
+            @StartIcon
+            </span>
+        }
+        <InputText
+            @bind-Value="Value"
+            class="@Css"
+            @attributes="AdditionalAttributes" />
+        @if (EndIcon is not null)
+        {
+            <span class="@EndIconCss">
+            @EndIcon
+            </span>
+        }
+    </div>
+}
+else
+{
+    <div class="@WrapperCss">
+        @if (StartIcon is not null)
+        {
+            <span class="@StartIconCss">
+            @StartIcon
+            </span>
+        }
+        <input
+            value="@Value"
+            @oninput="HandleInput"
+            class="@Css"
+            @attributes="AdditionalAttributes" />
+        @if (EndIcon is not null)
+        {
+            <span class="@EndIconCss">
+            @EndIcon
+            </span>
+        }
+    </div>
+}

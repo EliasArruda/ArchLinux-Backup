@@ -1,0 +1,28 @@
+@page "/should"
+
+<span>@Number</span>
+
+<button @onclick="IncrementWithoutRendering">Update Sem Renderizar</button>
+<button @onclick="Render">Update Renderizando</button>
+
+@code
+{
+    private int Number { get; set; } = default;
+    private bool allowedRender = true;
+
+    private void IncrementWithoutRendering()
+    {
+        Number++;
+        allowedRender = false;
+    }
+
+    private void Render()
+    {
+        Number++;
+    }
+
+    protected override bool ShouldRender()
+    {
+        return allowedRender;
+    }
+}

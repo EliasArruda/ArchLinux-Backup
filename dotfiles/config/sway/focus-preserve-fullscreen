@@ -1,0 +1,17 @@
+#!/bin/sh
+
+direction=$1
+fullscreen_mode=$(swaymsg -t get_tree | jq -r '.. | objects | select(.focused? == true) | .fullscreen_mode')
+
+if [ "${fullscreen_mode:-0}" -gt 0 ]; then
+    swaymsg fullscreen disable
+    swaymsg focus "$direction"
+
+    if [ "$fullscreen_mode" -eq 2 ]; then
+        swaymsg fullscreen enable global
+    else
+        swaymsg fullscreen enable
+    fi
+else
+    swaymsg focus "$direction"
+fi

@@ -1,0 +1,12 @@
+2026/06/08-00:34:41.673 1c651 Reusing MANIFEST /home/sukespinho/.config/CurseForge/Local Storage/leveldb/MANIFEST-000001
+2026/06/08-00:34:41.748 1c651 Recovering log #638
+2026/06/08-00:34:41.757 1c651 Level-0 table #642: started
+2026/06/08-00:34:41.761 1c651 Level-0 table #642: 47791 bytes OK
+2026/06/08-00:34:41.761 1c651 Recovering log #641
+2026/06/08-00:34:41.761 1c651 Reusing old log /home/sukespinho/.config/CurseForge/Local Storage/leveldb/000641.log 
+2026/06/08-00:34:41.763 1c651 Delete type=0 #638
+2026/06/08-00:34:56.583 1c650 Level-0 table #644: started
+2026/06/08-00:34:56.584 1c650 Level-0 table #644: 22160 bytes OK
+2026/06/08-00:34:56.585 1c650 Delete type=0 #641
+2026/06/08-00:37:51.331 1c651 Level-0 table #646: started
+2026/06/08-00:37:51.333 1c651 Level-0 table #646: 27691 bytes OK

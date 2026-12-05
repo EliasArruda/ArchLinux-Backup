@@ -1,0 +1,15 @@
+@using Flowly.Shared.Components.Input
+@using Flowly.Shared.Components.Stack
+@rendermode InteractiveAuto
+<Stack Direction="Stack.StackDirection.Column">
+    <Input
+        type="text"
+        Label="Full Name"
+        placeholder="John Doe" />
+</Stack>
+
+@code
+{
+    [Parameter]
+    public string Label { get; set; } = string.Empty;
+}

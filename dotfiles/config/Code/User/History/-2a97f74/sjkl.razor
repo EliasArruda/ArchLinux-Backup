@@ -1,0 +1,11 @@
+<div></div>
+
+@code {
+    [Parameter]
+    public EventCallback<string> ValueChanged { get; set; }
+
+    protected override bool ShouldRender()
+    {
+        return base.ShouldRender();
+    }
+}

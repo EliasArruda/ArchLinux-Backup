@@ -1,0 +1,41 @@
+﻿@page "/"
+@using System.ComponentModel.DataAnnotations
+
+<EditForm Model="@usuario" OnValidSubmit="HandleValidInput" OnInvalidSubmit="HandleInvalidInput" Enhance>
+    <DataAnnotationsValidator />
+    <div style="display: flex; flex-direction: column; gap: 1rem; margin: 2rem;">
+        <InputText @bind-Value="@usuario.Name" />
+        <ValidationMessage For="() => usuario.Name" />
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 1rem; margin: 2rem;">
+        <InputText @bind-Value="@usuario.Email" />
+        <ValidationMessage For="() => usuario.Email" />
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 1rem; margin: 2rem;">
+        <InputText @bind-Value="@usuario.Password" />
+        <ValidationMessage For="() => usuario.Password" />
+    </div>
+    <button type="submit">Submit</button>
+</EditForm>
+
+@code {
+    public class Usuario
+    {
+        [Required]
+        [StringLength(2, ErrorMessage = "Deve ter no maximo 2 caracteres")]
+        public string Name { get; set; } = string.Empty;
+        
+        [Required]
+        [EmailAddress(ErrorMessage = "Esse conteudo deve ser um email")]
+        public string Email { get; set; } = string.Empty;
+        
+        [Required]
+        [StringLength(maximumLength: 10, ErrorMessage = "Deve ter no maximo 10 e no minimo 8", MinimumLength = 8)]
+        public string Password { get; set; } = string.Empty;
+    }
+    
+    public Usuario usuario { get; set; } = new();
+    
+    public void HandleValidInput() { }
+    public void HandleInvalidInput() { }
+}

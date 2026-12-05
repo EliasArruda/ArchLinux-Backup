@@ -1,0 +1,15 @@
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+secrets*
+.ssh/
+.gnupg/
+.cache/
+*.log
+*.sqlite
+*.sqlite3
+*.db

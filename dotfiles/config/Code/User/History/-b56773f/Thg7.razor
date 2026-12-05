@@ -1,0 +1,41 @@
+@page "/vue-page"
+@inject IJSRuntime JS
+
+<h3>Esta página é Blazor, mas a parte de baixo é Vue!</h3>
+
+<!-- O Vue será montado aqui dentro -->
+<div id="vue-container"></div>
+
+@code {
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (firstRender)
+        {
+            // Tentamos chamar a função do Vue algumas vezes
+            // até que o script do Vite termine de carregar
+            int attempts = 0;
+            bool success = false;
+
+            while (!success && attempts < 10)
+            {
+                try
+                {
+                    await JS.InvokeVoidAsync("initVueApp", "vue-container");
+                    success = true;
+                    Console.WriteLine("✅ Vue montado com sucesso!");
+                }
+                catch
+                {
+                    attempts++;
+                    Console.WriteLine($"⏳ Aguardando o Vite carregar... Tentativa {attempts}");
+                    await Task.Delay(200); // Espera 200ms antes de tentar de novo
+                }
+            }
+
+            if (!success)
+            {
+                Console.WriteLine("❌ Erro: O Vue não foi carregado a tempo.");
+            }
+        }
+    }
+}

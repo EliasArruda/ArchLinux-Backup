@@ -1,0 +1,32 @@
+@page "/register"
+@using BlazorAprende.Security
+@using BlazorAprende.Services
+@using Microsoft.AspNetCore.Components.Authorization
+@using Microsoft.AspNetCore.Identity
+
+@inject IAuthService _service
+@inject NavigationManager _nav
+@inject AuthenticationStateProvider _provider
+
+
+<EditForm Model="userInputs" OnValidSubmit="OnValidSubmit" FormName="form_register" Enhance>
+    <InputText @bind-Value="@userInputs.Email" />
+    <InputText @bind-Value="@userInputs.Password" />
+    <button type="submit">Submit</button>
+</EditForm>
+
+@code {
+
+    public class ApplicationUser
+    {
+        public string Email { get; set; } = string.Empty;
+        public string Password { get; set; } = string.Empty;
+    }
+    
+    public ApplicationUser userInputs { get; set; } = new();
+    void OnValidSubmit()
+    {
+        Console.WriteLine("Caiu aqui");
+        Console.WriteLine(userInputs.Email);
+    }
+}

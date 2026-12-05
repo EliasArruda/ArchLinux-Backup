@@ -1,0 +1,24 @@
+@page "/room/{RoomId}"
+@inject RoomManager RoomManager
+@inject NavigationManager Navigation
+
+<div class="w-full h-full bg-yellow-300">
+  <video class=""></video>
+</div>
+
+@code {
+  [Parameter]
+  public string RoomId { get; set; } = string.Empty;
+
+  private bool _roomExists;
+
+  protected override void OnParametersSet()
+  {
+    _roomExists = RoomManager.Exists(RoomId);
+
+    if (!_roomExists)
+    {
+      Navigation.NavigateTo("/");
+    }
+  }
+}

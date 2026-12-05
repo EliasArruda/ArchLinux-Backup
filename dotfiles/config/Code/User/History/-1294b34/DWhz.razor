@@ -1,0 +1,27 @@
+@using Flowly.Shared.Components.Text
+
+<Text As="h1" Variant="@LogoSizeClass" Color="Text.TextColor.Primary" Font="Text.TextFont.Serif"
+      Weight="Text.TextWeight.Bold" Tracking="Text.TextTracking.Wider">Flowly</Text>
+
+@code
+{
+    [Parameter]
+    public LogoSize Size { get; set; }
+
+    private Text.TextVariant LogoSizeClass => Size switch
+    {
+        LogoSize.Small => Text.TextVariant.Heading,
+        LogoSize.Medium => Text.TextVariant.Subheading,
+        LogoSize.Large => Text.TextVariant.Title,
+        _ => Text.TextVariant.None
+    };
+
+    public enum LogoSize
+    {
+        ExtraSmall,
+        Small,
+        Medium,
+        Large
+    }
+
+}

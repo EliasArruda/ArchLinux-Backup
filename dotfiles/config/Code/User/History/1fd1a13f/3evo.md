@@ -1,0 +1,11 @@
+## Good Morning
+
+Bom dia em ingles, sendo o horario entre `6H a 12H`
+
+---
+
+## Good Afternoon
+
+Boa tarde em ingles, sendo o horario entre `12H a 18H`
+
+---

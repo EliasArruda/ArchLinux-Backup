@@ -1,0 +1,49 @@
+@rendermode InteractiveServer
+
+@using AuryNotes.Web.Components.Shared.Input
+@using AuryNotes.Web.Components.Shared.Typography
+@using AuryNotes.Web.Features.Auth.DTOs
+@using AuryNotes.Web.Features.Auth.Services
+
+@inject AuthService Auth
+
+<EditForm Model="@UserRequest" FormName="RegisterForm" OnValidSubmit="RegisterAsync" class="flex flex-col gap-4 w-full">
+  <DataAnnotationsValidator />
+  <div>
+    <Input Type="text" Label="Username" @bind-BindValue="UserRequest.Username" />
+    <ValidationMessage For="@(() => UserRequest.Username)" class="text-red-300 text-sm mt-2" />
+  </div>
+  <div>
+    <Input Type="email" Label="Email" @bind-BindValue="UserRequest.Email" />
+    <ValidationMessage For="@(() => UserRequest.Email)" class="text-red-300 text-sm mt-2" />
+  </div>
+  <div>
+    <Input Type="password" Label="Password" @bind-BindValue="UserRequest.Password" />
+    <ValidationMessage For="@(() => UserRequest.Password)" class="text-red-300 text-sm mt-2" />
+  </div>
+  <button type="submit" class="bg-primary mb-2 cursor-pointer p-3 rounded-2xl text-black">
+    @(IsLoading is true ? "Sending..." : "Create")
+  </button>
+  <Typography Variant="Typography.TypographyVariant.Subtitle" Class="text-xs">Ao continuar, você concorda com nossos
+    termos e com a
+    política de privacidade.</Typography>
+  </EditForm>
+
+@code {
+  private UserRequestDto UserRequest { get; } = new();
+  private bool IsLoading;
+
+  private async Task RegisterAsync()
+  {
+    IsLoading = true;
+
+    try
+    {
+      await Auth.CreateUserAsync(UserRequest);
+    }
+    finally
+    {
+      IsLoading = false;
+    }
+  }
+}

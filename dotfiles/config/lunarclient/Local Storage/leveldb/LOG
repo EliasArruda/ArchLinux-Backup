@@ -1,0 +1,21 @@
+2026/03/06-20:30:07.526 1173 Reusing MANIFEST /home/sukespinho/.config/lunarclient/Local Storage/leveldb/MANIFEST-000001
+2026/03/06-20:30:07.593 1173 Recovering log #429
+2026/03/06-20:30:07.594 1173 Reusing old log /home/sukespinho/.config/lunarclient/Local Storage/leveldb/000429.log 
+2026/03/06-20:30:23.656 1144 Level-0 table #433: started
+2026/03/06-20:30:23.661 1144 Level-0 table #433: 23688 bytes OK
+2026/03/06-20:30:23.663 1144 Delete type=0 #429
+2026/03/06-20:30:23.663 1144 Compacting 4@0 + 1@1 files
+2026/03/06-20:30:23.667 1144 Generated table #434@0: 151 keys, 49400 bytes
+2026/03/06-20:30:23.667 1144 Compacted 4@0 + 1@1 files => 49400 bytes
+2026/03/06-20:30:23.668 1144 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/03/06-20:30:23.668 1144 Delete type=2 #428
+2026/03/06-20:30:23.669 1144 Delete type=2 #423
+2026/03/06-20:30:23.669 1144 Delete type=2 #433
+2026/03/06-20:30:23.669 1144 Delete type=2 #430
+2026/03/06-20:30:23.669 1144 Delete type=2 #425
+2026/03/06-20:31:31.669 1144 Level-0 table #436: started
+2026/03/06-20:31:31.671 1144 Level-0 table #436: 21470 bytes OK
+2026/03/06-20:31:31.673 1144 Delete type=0 #432
+2026/03/06-20:33:18.453 1144 Level-0 table #438: started
+2026/03/06-20:33:18.500 1144 Level-0 table #438: 20652 bytes OK
+2026/03/06-20:33:18.578 1144 Delete type=0 #435

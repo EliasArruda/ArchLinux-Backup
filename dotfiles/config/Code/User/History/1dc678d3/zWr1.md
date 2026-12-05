@@ -1,0 +1,27 @@
+## Casos De Uso
+
+Representa principalmente:
+
+```txt
+O QUE o sistema faz, e não COMO ele faz
+```
+
+Ele mostra as **funcionalidades do sistema** do ponto de vista de quem interage com ele
+
+```txt
+Usuario -> Sistema -> Funcionalidade
+```
+
+---
+
+## < include >
+
+**Obrigatorio**: Precisa de outro para ser executado
+
+```txt
+(Sacar dinheiro)
+       |
+       | <<include>>
+       ↓
+(Conferir cadastro)
+```

@@ -1,0 +1,626 @@
+{
+  "Name": "CurseClient",
+  "Process": "Curse.Agent.Host",
+  "PID": 69247,
+  "Arguments": [
+    "/tmp/.mount_cursef1w1nYJ/resources/app.asar.unpacked/plugins/curse/linux/Curse.Agent.Host",
+    "--port=63672",
+    "--to-port=63692",
+    "--pid=69051",
+    "--appDataPath=/home/sukespinho/.config/CurseForge",
+    "--api-key=19aa765d-b803-4d11-9e36-201e5ed0db89",
+    "--clientId=Overwolf"
+  ],
+  "ProcessStart": "2026-06-05T03:02:02.0890937Z",
+  "Version": "1.306.1.34456",
+  "BuildDate": "2000-01-02T21:08:32Z",
+  "Start": "2026-06-05T00:02:02.6310098-03:00",
+  "Log": [
+{
+  "timestamp": "2026-06-05T00:02:02.6234906-03:00",
+  "level": "Warn",
+  "thread": 1,
+  "memory": 0.0,
+  "message": "Failed to modified BuiltInConverters: Cannot set initonly static field 'BuiltInConverters' after type 'Newtonsoft.Json.Serialization.DefaultContractResolver' is initialized."
+},
+{
+  "timestamp": "2026-06-05T00:02:02.6276923-03:00",
+  "level": "Info",
+  "thread": 1,
+  "memory": 0.0,
+  "message": "Startup Name: CurseForge, Version: 1.306.1.34456"
+},
+{
+  "timestamp": "2026-06-05T00:02:02.6308683-03:00",
+  "level": "Info",
+  "thread": 1,
+  "memory": 0.0,
+  "message": "Running Mods Agent with args: --port=63672,--to-port=63692,--pid=69051,--appDataPath=/home/sukespinho/.config/CurseForge,--clientId=Overwolf"
+},
+{
+  "timestamp": "2026-06-05T00:02:02.6311841-03:00",
+  "level": "Info",
+  "thread": 1,
+  "memory": 0.0,
+  "message": "start monitor process: 69051"
+},
+{
+  "timestamp": "2026-06-05T00:02:03.494042-03:00",
+  "level": "Info",
+  "thread": 1,
+  "memory": 0.0,
+  "message": "Unable to load game instances from disk. No file was found at: /home/sukespinho/.config/CurseForge/agent/GameInstances/ModpackGameInstances.json"
+},
+{
+  "timestamp": "2026-06-05T00:02:03.6083216-03:00",
+  "level": "Info",
+  "thread": 1,
+  "memory": 0.0,
+  "message": "Mods Agent server started on port 63672"
+},
+{
+  "timestamp": "2026-06-05T00:02:03.6502315-03:00",
+  "level": "Info",
+  "thread": 6,
+  "memory": 0.0,
+  "message": "Web Socket session connected"
+},
+{
+  "timestamp": "2026-06-05T00:02:03.7606884-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Update simultaneous downloads '1' => '3'"
+},
+{
+  "timestamp": "2026-06-05T00:02:03.7627493-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "UpdateOverrideLauncher"
+},
+{
+  "timestamp": "2026-06-05T00:02:03.7641838-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Initializing Curse Mods Agent"
+},
+{
+  "timestamp": "2026-06-05T00:02:03.7667209-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "update client Info ''..."
+},
+{
+  "timestamp": "2026-06-05T00:02:03.8152147-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Network connected and internet available"
+},
+{
+  "timestamp": "2026-06-05T00:02:03.8376045-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "AddonServiceClient - CfCore Url: https://api.curseforge.com"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.2161561-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Attempt #1 of 2 on GameDatabase -> GetRemoteItems"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.2168698-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Getting Games from server"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.2510997-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Loaded 27 games from the server"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.2512585-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Saving games to local cache at /home/sukespinho/.config/CurseForge/agent/gamesCache.json"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.2721796-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "[GameRepository] Completed download of cache",
+  "data": {
+    "name": "Games",
+    "elapsedTime": "51.00"
+  }
+},
+{
+  "timestamp": "2026-06-05T00:02:04.2890811-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Initializing local databases..."
+},
+{
+  "timestamp": "2026-06-05T00:02:04.2905459-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Initializing SQLite database..."
+},
+{
+  "timestamp": "2026-06-05T00:02:04.2982505-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Running migrations on: /home/sukespinho/.config/CurseForge/agent/database/app.db"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.3322763-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "WAL mode enabled."
+},
+{
+  "timestamp": "2026-06-05T00:02:04.3396601-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Beginning database upgrade"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.3423935-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Checking whether journal table exists"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.3441079-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Fetching list of already executed scripts."
+},
+{
+  "timestamp": "2026-06-05T00:02:04.3481161-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "No new scripts need to be executed - completing."
+},
+{
+  "timestamp": "2026-06-05T00:02:04.3482338-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Migrations completed successfully."
+},
+{
+  "timestamp": "2026-06-05T00:02:04.3522408-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "SQLite initialized: version=3.46.1, supports_upsert=true"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.3530179-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "SQLite database initialized at: /home/sukespinho/.config/CurseForge/agent/database/app.db"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.3536437-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Recovering stale project operations..."
+},
+{
+  "timestamp": "2026-06-05T00:02:04.3977759-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "No stale project operations found."
+},
+{
+  "timestamp": "2026-06-05T00:02:04.398214-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Initializing game instances."
+},
+{
+  "timestamp": "2026-06-05T00:02:04.4135785-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Found RegisterType on Type: 'Curse.Radium.Addons.AddonGameInstance'"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.413981-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Found RegisterType on Type: 'Curse.Games.Minecraft.MinecraftGameInstance'"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.414225-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Initializing game instance of type Curse.Radium.Addons.AddonGameInstance"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.4378697-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "[AddonGameInstance] LoadInstancesFromDisk loaded 0 instances"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.4379755-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Initializing game instance of type Curse.Games.Minecraft.MinecraftGameInstance"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.8147301-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "[MinecraftGameInstance] LoadInstancesFromDisk loaded 5 instances"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.8265117-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Game Minecraft (Id: 432) was detected at /home/sukespinho/Documents/curseforge/minecraft/Instances/Cobblemon.gg - #1 Cobblemon Experience - Game of The Year/"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.8396632-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Initialized game Cobblemon.gg - #1 Cobblemon Experience - Game of The Year instance"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.8397033-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Game Minecraft (Id: 432) was detected at /home/sukespinho/Documents/curseforge/minecraft/Instances/Desolate Planet - A Crash Landing Remake/"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.8468164-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Initialized game Desolate Planet - A Crash Landing Remake instance"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.8468378-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Game Minecraft (Id: 432) was detected at /home/sukespinho/Documents/curseforge/minecraft/Instances/Better MC [NEOFORGE] BMC5/"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.850136-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Initialized game Better MC [NEOFORGE] BMC5 instance"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.8501459-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Game Minecraft (Id: 432) was detected at /home/sukespinho/Documents/curseforge/minecraft/Instances/COBBLEVERSE - Pokemon Adventure [Cobblemon]/"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.8539061-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Initialized game COBBLEVERSE - Pokemon Adventure [Cobblemon] instance"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.8539139-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Game Minecraft (Id: 432) was detected at /home/sukespinho/Documents/curseforge/minecraft/Instances/Cobblemon - Poke Legends Modpack/"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.8558587-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Initialized game Cobblemon - Poke Legends Modpack instance"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.8590217-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Game instances initialization completed. Operation took 460 ms"
+},
+{
+  "timestamp": "2026-06-05T00:02:04.8596509-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Initializing Modpack instances."
+},
+{
+  "timestamp": "2026-06-05T00:02:04.8625408-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Attempt #1 of 3 on InstalledAddonDatabase -> GetAddons"
+},
+{
+  "timestamp": "2026-06-05T00:02:05.0593336-03:00",
+  "level": "Info",
+  "thread": 14,
+  "memory": 0.0,
+  "message": "Running startup game detection"
+},
+{
+  "timestamp": "2026-06-05T00:02:05.0611294-03:00",
+  "level": "Info",
+  "thread": 14,
+  "memory": 0.0,
+  "message": "Performing quick game detection for 27 games..."
+},
+{
+  "timestamp": "2026-06-05T00:02:05.0684832-03:00",
+  "level": "Info",
+  "thread": 14,
+  "memory": 0.0,
+  "message": "Completed startup game detection. We have a total of 5 detected game instances. Operation took 9 ms"
+},
+{
+  "timestamp": "2026-06-05T00:02:05.0696503-03:00",
+  "level": "Info",
+  "thread": 14,
+  "memory": 0.0,
+  "message": "Validating Minecraft installation"
+},
+{
+  "timestamp": "2026-06-05T00:02:05.0705238-03:00",
+  "level": "Info",
+  "thread": 14,
+  "memory": 0.0,
+  "message": "/home/sukespinho/Documents/curseforge/minecraft/Install/minecraft-launcher found."
+},
+{
+  "timestamp": "2026-06-05T00:02:05.0735214-03:00",
+  "level": "Info",
+  "thread": 14,
+  "memory": 0.0,
+  "message": "Setting file watcher on instance directory /home/sukespinho/Documents/curseforge/minecraft/Instances"
+},
+{
+  "timestamp": "2026-06-05T00:02:05.3020722-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "[ModLoaderRepository] Completed download of cache",
+  "data": {
+    "name": "Minecraft Modloaders",
+    "elapsedTime": "102.00"
+  }
+},
+{
+  "timestamp": "2026-06-05T00:02:05.4329232-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "[MinecraftVersionDatabase] Completed download of cache",
+  "data": {
+    "name": "Minecraft Versions",
+    "elapsedTime": "18.00"
+  }
+},
+{
+  "timestamp": "2026-06-05T00:02:05.6951259-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Refreshing Minecraft instances list"
+},
+{
+  "timestamp": "2026-06-05T00:02:05.6954539-03:00",
+  "level": "Info",
+  "thread": 14,
+  "memory": 0.0,
+  "message": "Initializing tasks"
+},
+{
+  "timestamp": "2026-06-05T00:02:05.6960283-03:00",
+  "level": "Info",
+  "thread": 14,
+  "memory": 0.0,
+  "message": "Initializing Periodic Tasks"
+},
+{
+  "timestamp": "2026-06-05T00:02:05.6965466-03:00",
+  "level": "Info",
+  "thread": 12,
+  "memory": 0.0,
+  "message": "Resolving Minecraft instances list from /home/sukespinho/Documents/curseforge/minecraft/Instances"
+},
+{
+  "timestamp": "2026-06-05T00:02:05.7121478-03:00",
+  "level": "Info",
+  "thread": 12,
+  "memory": 0.0,
+  "message": "Skipping existing minecraft game instance at /home/sukespinho/Documents/curseforge/minecraft/Instances/Better MC [NEOFORGE] BMC5"
+},
+{
+  "timestamp": "2026-06-05T00:02:05.7121821-03:00",
+  "level": "Info",
+  "thread": 12,
+  "memory": 0.0,
+  "message": "Skipping existing minecraft game instance at /home/sukespinho/Documents/curseforge/minecraft/Instances/Cobblemon - Poke Legends Modpack"
+},
+{
+  "timestamp": "2026-06-05T00:02:05.7122032-03:00",
+  "level": "Info",
+  "thread": 12,
+  "memory": 0.0,
+  "message": "Skipping existing minecraft game instance at /home/sukespinho/Documents/curseforge/minecraft/Instances/COBBLEVERSE - Pokemon Adventure [Cobblemon]"
+},
+{
+  "timestamp": "2026-06-05T00:02:05.7122218-03:00",
+  "level": "Info",
+  "thread": 12,
+  "memory": 0.0,
+  "message": "Skipping existing minecraft game instance at /home/sukespinho/Documents/curseforge/minecraft/Instances/Desolate Planet - A Crash Landing Remake"
+},
+{
+  "timestamp": "2026-06-05T00:02:05.7122362-03:00",
+  "level": "Info",
+  "thread": 12,
+  "memory": 0.0,
+  "message": "Skipping existing minecraft game instance at /home/sukespinho/Documents/curseforge/minecraft/Instances/Cobblemon.gg - #1 Cobblemon Experience - Game of The Year"
+},
+{
+  "timestamp": "2026-06-05T00:02:05.9689865-03:00",
+  "level": "Info",
+  "thread": 16,
+  "memory": 0.0,
+  "message": "Validating Minecraft installation"
+},
+{
+  "timestamp": "2026-06-05T00:02:05.9690056-03:00",
+  "level": "Info",
+  "thread": 16,
+  "memory": 0.0,
+  "message": "/home/sukespinho/Documents/curseforge/minecraft/Install/minecraft-launcher found."
+},
+{
+  "timestamp": "2026-06-05T00:02:05.9707452-03:00",
+  "level": "Info",
+  "thread": 16,
+  "memory": 0.0,
+  "message": "Validating Minecraft installation"
+},
+{
+  "timestamp": "2026-06-05T00:02:05.9707611-03:00",
+  "level": "Info",
+  "thread": 16,
+  "memory": 0.0,
+  "message": "/home/sukespinho/Documents/curseforge/minecraft/Install/minecraft-launcher found."
+},
+{
+  "timestamp": "2026-06-05T00:02:06.5923608-03:00",
+  "level": "Info",
+  "thread": 17,
+  "memory": 0.0,
+  "message": "Validating Minecraft installation"
+},
+{
+  "timestamp": "2026-06-05T00:02:06.5923955-03:00",
+  "level": "Info",
+  "thread": 17,
+  "memory": 0.0,
+  "message": "/home/sukespinho/Documents/curseforge/minecraft/Install/minecraft-launcher found."
+},
+{
+  "timestamp": "2026-06-05T00:02:06.6294054-03:00",
+  "level": "Info",
+  "thread": 17,
+  "memory": 0.0,
+  "message": "Getting modpacks for game 432"
+},
+{
+  "timestamp": "2026-06-05T00:02:06.6519237-03:00",
+  "level": "Info",
+  "thread": 17,
+  "memory": 0.0,
+  "message": "Validating Minecraft installation"
+},
+{
+  "timestamp": "2026-06-05T00:02:06.6519479-03:00",
+  "level": "Info",
+  "thread": 17,
+  "memory": 0.0,
+  "message": "/home/sukespinho/Documents/curseforge/minecraft/Install/minecraft-launcher found."
+},
+{
+  "timestamp": "2026-06-05T00:02:08.3427805-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Network availability has changed. Checking connection"
+},
+{
+  "timestamp": "2026-06-05T00:02:08.3575541-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Network connected and internet available"
+},
+{
+  "timestamp": "2026-06-05T00:02:43.9753011-03:00",
+  "level": "Info",
+  "thread": 17,
+  "memory": 0.0,
+  "message": "Network availability has changed. Checking connection"
+},
+{
+  "timestamp": "2026-06-05T00:02:43.9887916-03:00",
+  "level": "Info",
+  "thread": 17,
+  "memory": 0.0,
+  "message": "Network connected and internet available"
+},
+{
+  "timestamp": "2026-06-05T00:02:53.6439618-03:00",
+  "level": "Info",
+  "thread": 17,
+  "memory": 0.0,
+  "message": "Getting modpacks for game 432"
+},
+{
+  "timestamp": "2026-06-05T00:03:20.0202411-03:00",
+  "level": "Info",
+  "thread": 17,
+  "memory": 0.0,
+  "message": "Network availability has changed. Checking connection"
+},
+{
+  "timestamp": "2026-06-05T00:03:20.0333367-03:00",
+  "level": "Info",
+  "thread": 17,
+  "memory": 0.0,
+  "message": "Network connected and internet available"
+},
+{
+  "timestamp": "2026-06-05T00:03:21.5372284-03:00",
+  "level": "Info",
+  "thread": 17,
+  "memory": 0.0,
+  "message": "Getting modpacks for game 432"
+}
+]}

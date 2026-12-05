@@ -1,0 +1,14 @@
+@page "/pai"
+
+<Filho OnClick="ReceberAviso" />
+<p>@message</p>
+
+@code
+{
+    private string message = "";
+
+    private void ReceberAviso()
+    {
+        message = "O filho clickou no botao";
+    }
+}

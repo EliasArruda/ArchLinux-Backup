@@ -1,0 +1,10 @@
+@page "/form"
+@rendermode InteractiveServer
+
+<input @bind="Text" @bind:event="oninput">
+<span>Texto: @Text</span>
+
+@code
+{
+    public string Text { get; set; } = string.Empty;
+}

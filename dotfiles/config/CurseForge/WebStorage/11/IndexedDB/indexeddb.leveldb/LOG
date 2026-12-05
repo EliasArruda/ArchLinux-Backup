@@ -1,0 +1,6 @@
+2025/10/21-17:51:39.091 14e3a Creating DB /home/sukespinho/.config/CurseForge/WebStorage/11/IndexedDB/indexeddb.leveldb since it was missing.
+2025/10/21-17:51:39.094 14e3a Reusing MANIFEST /home/sukespinho/.config/CurseForge/WebStorage/11/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2025/10/21-17:51:45.895 14e3a Level-0 table #5: started
+2025/10/21-17:51:45.897 14e3a Level-0 table #5: 480 bytes OK
+2025/10/21-17:51:45.898 14e3a Delete type=0 #3
+2025/10/21-17:51:45.899 14e3a Manual compaction at level-0 from (begin) .. (end); will stop at (end)

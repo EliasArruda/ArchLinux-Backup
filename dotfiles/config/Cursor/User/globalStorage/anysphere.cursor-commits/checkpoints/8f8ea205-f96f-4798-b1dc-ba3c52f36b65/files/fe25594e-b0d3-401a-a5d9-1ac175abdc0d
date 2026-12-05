@@ -1,0 +1,25 @@
+{
+	"name": "double-blaze",
+	"version": "1.0.0",
+	"description": "",
+	"main": "src/index.js",
+	"scripts": {
+		"start": "node .",
+		"backtest": "node src/backtest.js",
+		"backtest-local": "node src/backtestLocal.js",
+		"roi-local": "node src/roiBacktestLocal.js",
+		"collect": "ONLY_SIGNAL=1 MIN_SAMPLE=20 MIN_CONF=0.10 node .",
+		"download-history": "node src/downloadHistory.js",
+		"coach": "ONLY_SIGNAL=1 MIN_SAMPLE=40 MIN_CONF=0.20 IGNORE_WHITE=1 node .",
+		"panel": "PANEL=1 ONLY_SIGNAL=1 MIN_SAMPLE=40 MIN_CONF=0.20 IGNORE_WHITE=1 node ."
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"type": "module",
+	"dependencies": {
+		"chalk": "^5.3.0",
+		"openai": "^3.3.0",
+		"ws": "^8.13.0"
+	}
+}

@@ -1,0 +1,8 @@
+@page "/lambda"
+
+<p>Dobro de 50: @doubleValue(50) </p>
+
+@code {
+  private Func<decimal, decimal> doubleValue =
+    value => value * 2;
+}

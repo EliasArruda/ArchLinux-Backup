@@ -1,0 +1,207 @@
+{
+  "Namespace + Sealed Class": {
+    "prefix": "class",
+    "body": [
+      "namespace ${1:Namespace};",
+      "",
+      "public sealed class ${2:ClassName}",
+      "{",
+      "    $0",
+      "}"
+    ],
+    "description": "Sealed class com namespace"
+  },
+  "Namespace + Interface": {
+    "prefix": "interface",
+    "body": [
+      "namespace ${1:Namespace};",
+      "",
+      "public interface ${2:IClassName}",
+      "{",
+      "    $0",
+      "}"
+    ],
+    "description": "Interface com namespace"
+  },
+  "Namespace + Enum": {
+    "prefix": "enum",
+    "body": [
+      "namespace ${1:Namespace};",
+      "",
+      "public enum ${2:EnumName}",
+      "{",
+      "    $0",
+      "}"
+    ],
+    "description": "Enum com namespace"
+  },
+  "Namespace + Static Class": {
+    "prefix": "static",
+    "body": [
+      "namespace ${1:Namespace};",
+      "",
+      "public static class ${2:ClassName}",
+      "{",
+      "    $0",
+      "}"
+    ],
+    "description": "Static class para Extensions / Helpers / Utils / Constants"
+  },
+  "Namespace + Record": {
+    "prefix": "record",
+    "body": [
+      "namespace ${1:Namespace};",
+      "",
+      "public sealed record ${2:RecordName}(",
+      "    $0",
+      ");"
+    ],
+    "description": "Record para Dto / Command / Query / Event / Request / Response"
+  },
+  "Namespace + Exception": {
+    "prefix": "exception",
+    "body": [
+      "namespace ${1:Namespace};",
+      "",
+      "public sealed class ${2:ExceptionName} : Exception",
+      "{",
+      "    public ${2:ExceptionName}(string message) : base(message) { }",
+      "",
+      "    public ${2:ExceptionName}(string message, Exception inner) : base(message, inner) { }",
+      "    $0",
+      "}"
+    ],
+    "description": "Custom exception com namespace"
+  },
+  "ASP.NET Controller": {
+    "prefix": "controller",
+    "body": [
+      "using Microsoft.AspNetCore.Mvc;",
+      "",
+      "namespace ${1:Namespace};",
+      "",
+      "[ApiController]",
+      "[Route(\"api/[controller]\")]",
+      "public sealed class ${2:ControllerName}Controller : ControllerBase",
+      "{",
+      "    $0",
+      "}"
+    ],
+    "description": "API Controller com namespace"
+  },
+  "CQRS Handler": {
+    "prefix": "handler",
+    "body": [
+      "namespace ${1:Namespace};",
+      "",
+      "public sealed class ${2:HandlerName}Handler : IRequestHandler<${3:Request}>",
+      "{",
+      "    public async Task Handle(${3:Request} request, CancellationToken cancellationToken)",
+      "    {",
+      "        $0",
+      "    }",
+      "}"
+    ],
+    "description": "CQRS Handler com MediatR"
+  },
+  "xUnit Test Class": {
+    "prefix": "testclass",
+    "body": [
+      "using Xunit;",
+      "using FluentAssertions;",
+      "",
+      "namespace ${1:Namespace};",
+      "",
+      "public class ${2:ClassName}Tests",
+      "{",
+      "    [Fact]",
+      "    public void Should_${3:DoSomething}()",
+      "    {",
+      "        // Arrange",
+      "        ",
+      "        // Act",
+      "        ",
+      "        // Assert",
+      "        $0",
+      "    }",
+      "}"
+    ],
+    "description": "xUnit test class com FluentAssertions"
+  },
+  "xUnit Fact": {
+    "prefix": "fact",
+    "body": [
+      "[Fact]",
+      "public void Should_${1:DoSomething}()",
+      "{",
+      "    // Arrange",
+      "    ",
+      "    // Act",
+      "    ",
+      "    // Assert",
+      "    $0",
+      "}"
+    ],
+    "description": "xUnit Fact method"
+  },
+  "xUnit Theory": {
+    "prefix": "theory",
+    "body": [
+      "[Theory]",
+      "[InlineData($1)]",
+      "public void Should_${2:DoSomething}(${3:type} ${4:param})",
+      "{",
+      "    // Arrange",
+      "    ",
+      "    // Act",
+      "    ",
+      "    // Assert",
+      "    $0",
+      "}"
+    ],
+    "description": "xUnit Theory method"
+  },
+  "Global Usings": {
+    "prefix": "globalusings",
+    "body": [
+      "global using System;",
+      "global using System.Collections.Generic;",
+      "global using System.Linq;",
+      "global using System.Threading;",
+      "global using System.Threading.Tasks;",
+      "$0"
+    ],
+    "description": "Global usings padrão"
+  },
+  "Constructor": {
+    "prefix": "ctor",
+    "body": [
+      "public ${1:ClassName}(${2:params})",
+      "{",
+      "    $0",
+      "}"
+    ],
+    "description": "Constructor"
+  },
+  "Property": {
+    "prefix": "prop",
+    "body": [
+      "public ${1:Type} ${2:PropertyName} { get; set; }"
+    ],
+    "description": "Auto property"
+  },
+  "Property init-only": {
+    "prefix": "propi",
+    "body": [
+      "public ${1:Type} ${2:PropertyName} { get; init; }"
+    ],
+    "description": "Init-only property"
+  },
+  "Private readonly field": {
+    "prefix": "field",
+    "body": [
+      "private readonly ${1:Type} _${2:fieldName};"
+    ],
+    "description": "Private readonly field"
+  }
+}

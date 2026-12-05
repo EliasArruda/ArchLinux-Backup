@@ -1,0 +1,70 @@
+{
+    "editor.fontSize": 20, // Tamanho da letra (padrão é 14)
+    "editor.fontWeight": "400", // Grossura da letra (ex: "bold", "300", "500")
+    "editor.fontLigatures": true, // Ativa ligaduras (ex: torna != em ≠)
+    "editor.lineHeight": 24, // Espaçamento entre linhas (bom para o visual clean)
+    "extensions.experimental.affinity": {
+        "asvetliakov.vscode-neovim": 1,
+    },
+    "multiCommand.commands": [
+        {
+            "command": "multiCommand.openHoverAndCopy",
+            "sequence": ["editor.action.showHover", "copy-errors.copyAll"],
+        },
+    ],
+    "vscode_custom_css.imports": [
+        "file:///home/sukespinho/.vscode/extensions/30d98f9b2.neovide-cursor-1.0.1/neovide-cursor.js",
+        "file:///home/sukespinho/.vscode/extensions/brandonkirbyson.vscode-animations-2.0.7/dist/updateHandler.js",
+    ],
+    "window.titleBarStyle": "native",
+    "window.commandCenter": false,
+    "workbench.browser.showInTitleBar": false,
+    // --- UI Geral (Workbench) ---
+    "workbench.activityBar.location": "bottom", // Esconde a barra lateral de ícones
+    "workbench.sideBar.location": "left",
+    "workbench.statusBar.visible": false, // Esconde a barra de status inferior
+    "workbench.layoutControl.enabled": false, // Remove botões de layout no topo
+    "workbench.editor.showTabs": "multiple", // Esconde as abas (Tabs) no topo
+    "workbench.editor.editorActionsLocation": "hidden", // Esconde botões de play/split
+    "window.menuBarVisibility": "toggle", // Esconde o menu (Alt para mostrar no Win/Linux)
+    // --- Editor (Onde o código fica) ---
+    "editor.minimap.enabled": false, // Esconde o minimapa
+    "editor.scrollbar.vertical": "hidden", // Esconde barra de rolagem vertical
+    "editor.scrollbar.horizontal": "hidden", // Esconde barra de rolagem horizontal
+    "editor.overviewRulerBorder": false, // Remove bordas da régua
+    "editor.hideCursorInOverviewRuler": true,
+    "editor.guides.indentation": false, // Esconde guias de indentação (opcional)
+    "editor.renderLineHighlight": "none", // Remove o destaque da linha atual
+    "editor.occurrencesHighlight": "off",
+    "editor.selectionHighlight": false, // Esconde o caminho do arquivo
+    "editor.stickyScroll.enabled": false,
+    // --- Estética Extra ---
+    "workbench.colorCustomizations": {
+        "editor.lineHighlightBackground": "#00000000", // Torna o highlight transparente
+        "editor.lineHighlightBorder": "#00000000",
+        "editorCursor.foreground": "#FFC0CB",
+    },
+    "editor.lineNumbers": "relative",
+    "workbench.colorTheme": "Ayu Dark Purple",
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "workbench.view.showQuietly": {
+        "workbench.panel.output": true,
+    },
+    "editor.formatOnSave": true,
+    "editor.cursorBlinking": "smooth",
+    "terminal.integrated.cursorBlinking": true,
+    "editor.cursorSmoothCaretAnimation": "explicit",
+    "window.customTitleBarVisibility": "never",
+    "explorer.compactFolders": false,
+    "terminal.integrated.stickyScroll.enabled": false,
+    "explorer.confirmDelete": false,
+    "markdown-preview-enhanced.previewTheme": "atom-dark.css",
+    "excalidraw.theme": "dark",
+    "NugetGallery.credentialProviderFolder": "{user-profile}/.nuget/plugins/netcore/CredentialProvider.Microsoft",
+    "NugetGallery.skipRestore": "false",
+    "NugetGallery.sources": [
+        "{\"name\":\"nuget.org\",\"url\":\"https://api.nuget.org/v3/index.json\"}",
+    ],
+    "catppuccin-noctis-icons.hidesExplorerArrows": false,
+    "workbench.iconTheme": "catppuccin noctis icons",
+}

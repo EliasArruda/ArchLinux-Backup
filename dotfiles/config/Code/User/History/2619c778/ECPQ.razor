@@ -1,0 +1,39 @@
+@using AuryNotes.Web.Components.Shared.Card
+@using AuryNotes.Web.Components.Shared.Container
+@using AuryNotes.Web.Components.Shared.Img
+@using AuryNotes.Web.Components.Shared.Stack
+@using AuryNotes.Web.Components.Shared.Typography
+
+<Container FlexDirection="Container.Direction.Row" Class="h-screen">
+  <Stack Position="Stack.StackDirection.Center">
+    <Card Align="Card.CardAlign.Start" Direction="Card.FlexDirection.Row" Spacing="Card.CardSpacing.Medium"
+          Rounded="Card.CardRounded.Minimum" Class="min-w-8/12 min-h-7/12">
+
+      <Stack Direction="Stack.FlexDirection.Column"
+             Class="flex-1 justify-around p-12 rounded-tl-2xl rounded-bl-2xl bg-gradient-background w-full">
+        <Img Src="icons/favicon.svg">
+        <Typography Font="Typography.TypographyFont.Serif" Weight="Typography.TypographyWeight.Medium"
+                    Variant="Typography.TypographyVariant.Heading">AuryNotes
+        </Typography>
+      </Img>
+      <div class="flex justify-end h-full flex-col">
+        <span class="text-md text-primary uppercase">Encontre seu ritmo.</span>
+        <span class="text-md text-orange-300 uppercase">Domine seu tempo.</span>
+      </div>
+    </Stack>
+
+    <Stack Direction="Stack.FlexDirection.Column" Class="flex-1 p-6">
+      <article class="flex flex-col">
+        <Typography Variant="Typography.TypographyVariant.Title">
+          @Title
+        </Typography>
+        <Typography Variant="Typography.TypographyVariant.Subtitle">
+          @Subtitle
+        </Typography>
+      </article>
+
+      @ChildContent
+    </Stack>
+  </Card>
+</Stack>
+</Container>

@@ -1,0 +1,19 @@
+@using Microsoft.AspNetCore.Components.Rendering
+@code
+{
+    [Parameter]
+    public string As { get; set; } = "span";
+
+    [Parameter]
+    public RenderFragment? ChildContent { get; set; }
+
+    protected override void BuildRenderTree(RenderTreeBuilder builder)
+    {
+        builder.OpenElement(0, As);
+        builder.AddAttribute(1, "class", Css);
+        builder.AddContent(1, ChildContent);
+        builder.CloseComponent();
+    }
+
+    private string Css => $"";
+}

@@ -1,0 +1,131 @@
+@if (Href is not null)
+{
+  <NavLink href="@Href" class="@Css">
+    @if (Icon is not null && IconPosition == ButtonIconPosition.Left)
+    {
+      <Blazicon Svg="@Icon" class="@IconClass" />
+    }
+
+    @ChildContent
+
+    @if (Icon is not null && IconPosition == ButtonIconPosition.Right)
+    {
+      <Blazicon Svg="@Icon" class="@IconClass" />
+    }
+  </NavLink>
+}
+else
+{
+  <button type="@Type" class="@Css" disabled="@Disabled" @onclick="OnClick">
+
+    @if (Icon is not null && IconPosition == ButtonIconPosition.Left)
+    {
+      <Blazicon Svg="@Icon" class="@IconClass" />
+    }
+
+    @ChildContent
+
+    @if (Icon is not null && IconPosition == ButtonIconPosition.Right)
+    {
+      <Blazicon Svg="@Icon" class="@IconClass" />
+    }
+  </button>
+}
+
+@code {
+  [Parameter]
+  public RenderFragment? ChildContent { get; set; }
+
+  [Parameter]
+  public SvgIcon? Icon { get; set; }
+
+  [Parameter]
+  public ButtonIconPosition IconPosition { get; set; } = ButtonIconPosition.Left;
+
+  [Parameter]
+  public ButtonVariant Variant { get; set; } = ButtonVariant.Primary;
+
+  [Parameter]
+  public ButtonSize Size { get; set; } = ButtonSize.Medium;
+
+  [Parameter]
+  public string? Href { get; set; }
+
+  [Parameter]
+  public string Type { get; set; } = "button";
+
+  [Parameter]
+  public bool Disabled { get; set; }
+
+  [Parameter]
+  public EventCallback OnClick { get; set; }
+
+
+  private string VariantClass => Variant switch
+  {
+    ButtonVariant.Primary =>
+        "bg-primary text-white hover:bg-primary-hover",
+
+    ButtonVariant.Secondary =>
+        "bg-surface text-foreground border border-border hover:bg-surface-hover",
+
+    ButtonVariant.Outline =>
+        "border border-border text-foreground hover:bg-surface-hover",
+
+    ButtonVariant.Ghost =>
+        "text-muted hover:bg-surface-hover hover:text-foreground",
+
+    ButtonVariant.Danger =>
+        "bg-danger text-white hover:bg-danger/90",
+
+    _ => string.Empty
+  };
+
+  private string SizeClass => Size switch
+  {
+    ButtonSize.Small => "h-8 px-3 text-xs",
+    ButtonSize.Medium => "h-9 px-4 text-sm",
+    ButtonSize.Large => "h-10 px-5 text-sm",
+    _ => string.Empty
+  };
+
+  private string IconClass => Size switch
+  {
+    ButtonSize.Small => "size-3.5",
+    ButtonSize.Medium => "size-4",
+    ButtonSize.Large => "size-5",
+    _ => "size-4"
+  };
+
+  private const string BaseClass =
+      "inline-flex items-center justify-center gap-2 rounded-lg font-medium " +
+      "transition-colors cursor-pointer " +
+      "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 " +
+      "disabled:pointer-events-none disabled:opacity-50";
+
+  private string Css =>
+      $"{BaseClass} {VariantClass} {SizeClass}";
+
+
+  public enum ButtonVariant
+  {
+    Primary,
+    Secondary,
+    Outline,
+    Ghost,
+    Danger
+  }
+
+  public enum ButtonSize
+  {
+    Small,
+    Medium,
+    Large
+  }
+
+  public enum ButtonIconPosition
+  {
+    Left,
+    Right
+  }
+}

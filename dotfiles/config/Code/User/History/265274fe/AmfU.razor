@@ -1,0 +1,7 @@
+@page "/transaction"
+
+@code {
+  private readonly List<Transaction> transactions = [
+    new(){Id = 1, Description = "Salary", Amount = 2500m, Type = TransactionType.Income},
+  ];
+}

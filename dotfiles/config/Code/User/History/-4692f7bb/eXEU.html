@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+    </head>
+    <body>
+        <h1>Screen Share</h1>
+        <div id="preview"></div>
+        <button id="start">start</button>
+        <script>
+            let stream = null;
+            const video = document.getElementById("preview");
+            const startButton = document.getElementById("start");
+            const stopButton = document.getElementById("stop");
+
+            startButton.addEventListener("click", async () => {
+                try {
+                    stream = await navigator.mediaDevices.getDisplayMedia({
+                        video: true,
+                        audio: true,
+                    });
+
+                    video.srcObject = stream;
+                } catch {}
+            });
+        </script>
+    </body>
+</html>

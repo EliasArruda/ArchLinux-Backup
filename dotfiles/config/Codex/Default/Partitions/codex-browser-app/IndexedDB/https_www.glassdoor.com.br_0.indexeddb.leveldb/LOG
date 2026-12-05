@@ -1,0 +1,15 @@
+2026/10/15-13:54:05.204 24a12 Reusing MANIFEST /home/sukespinho/.config/Codex/Default/Partitions/codex-browser-app/IndexedDB/https_www.glassdoor.com.br_0.indexeddb.leveldb/MANIFEST-000001
+2026/10/15-13:54:05.205 24a12 Recovering log #4
+2026/10/15-13:54:05.205 24a12 Reusing old log /home/sukespinho/.config/Codex/Default/Partitions/codex-browser-app/IndexedDB/https_www.glassdoor.com.br_0.indexeddb.leveldb/000004.log 
+2026/10/15-13:54:08.116 24a14 Level-0 table #8: started
+2026/10/15-13:54:08.117 24a14 Level-0 table #8: 190 bytes OK
+2026/10/15-13:54:08.118 24a14 Delete type=0 #4
+2026/10/15-13:54:08.118 24a14 Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2026/10/15-13:54:08.118 24a14 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x00\x00\x00\x06' @ 349 : 1
+2026/10/15-13:54:08.118 24a14 Compacting 1@1 + 1@2 files
+2026/10/15-13:54:08.119 24a14 Generated table #9@1: 112 keys, 1643 bytes
+2026/10/15-13:54:08.119 24a14 Compacted 1@1 + 1@2 files => 1643 bytes
+2026/10/15-13:54:08.120 24a14 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/10/15-13:54:08.120 24a14 Delete type=2 #5
+2026/10/15-13:54:08.120 24a14 Delete type=2 #8
+2026/10/15-13:54:08.120 24a14 Manual compaction at level-1 from '\x00\x00\x00\x00\x06' @ 349 : 1 .. (end); will stop at (end)

@@ -1,0 +1,13 @@
+# Modificadores
+
+- **public**: Pode ser acessado por outras partes da aplicação
+
+```cs
+public class Transaction {}
+```
+
+- **private**: So pode ser acessado dentro da classe que a contém
+
+```cs
+private class TransactionSummary
+```

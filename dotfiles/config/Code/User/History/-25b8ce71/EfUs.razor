@@ -1,0 +1,17 @@
+@page "/onafter"
+@rendermode InteractiveServer
+
+<input @ref="focus" placeholder="Pesquisar....">
+
+@code
+{
+    private ElementReference focus { get; set; }
+
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (firstRender)
+        {
+            await focus.FocusAsync();
+        }
+    }
+}

@@ -1,0 +1,33 @@
+<div class="@Css">
+  @ChildContent
+</div>
+
+@code {
+  [Parameter]
+  public RenderFragment? ChildContent { get; set; }
+
+  [Parameter]
+  public BadgeColor Variant { get; set; } = BadgeColor.Primary;
+
+
+  private string? ColorClass => Variant switch
+  {
+    BadgeColor.Primary => "",
+    BadgeColor.Error => "",
+    BadgeColor.Success => "",
+    BadgeColor.Warning => "",
+    _ => string.Empty
+  };
+
+
+  public enum BadgeColor
+  {
+    Primary,
+    Error,
+    Success,
+    Warning
+  }
+
+  private const string BaseClass = "flex items-center justify-center";
+  private string Css => $"{BaseClass} {ColorClass}";
+}

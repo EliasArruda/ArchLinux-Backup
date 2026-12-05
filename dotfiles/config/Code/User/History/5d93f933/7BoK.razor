@@ -1,0 +1,9 @@
+@namespace Voxen
+<Router AppAssembly="@typeof(Program).Assembly" Found="@Found" NotFound="@NotFound" />
+
+@code
+{
+    private RenderFragment<RouteData> Found => routeData => @<RouteView RouteData="@routeData" />;
+
+    private RenderFragment NotFound => @<h1>404</h1>;
+}

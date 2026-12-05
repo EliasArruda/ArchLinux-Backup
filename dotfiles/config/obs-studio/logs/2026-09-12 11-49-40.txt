@@ -1,0 +1,376 @@
+11:49:40.032: Platform: Wayland
+11:49:40.032: CPU Name: 12th Gen Intel(R) Core(TM) i3-12100F
+11:49:40.032: CPU Speed: 4100.000MHz
+11:49:40.032: Physical Cores: 4, Logical Cores: 8
+11:49:40.032: Physical Memory: 31925MB Total, 14876MB Free
+11:49:40.032: Kernel Version: Linux 7.2.4-arch1-2
+11:49:40.032: Distribution: "Arch Linux" Unknown
+11:49:40.032: Session Type: wayland
+11:49:40.034: Current Date/Time: 2026-09-12, 11:49:40 AM
+11:49:40.034: Browser Hardware Acceleration: true
+11:49:40.034: Qt Version: 6.11.2 (runtime), 6.11.1 (compiled)
+11:49:40.034: Portable mode: false
+11:49:40.137: OBS 32.2.2 (linux)
+11:49:40.137: ---------------------------------
+11:49:40.140: ---------------------------------
+11:49:40.141: audio settings reset:
+11:49:40.141: 	samples per sec: 48000
+11:49:40.141: 	speakers:        2
+11:49:40.141: 	max buffering:   960 milliseconds
+11:49:40.141: 	buffering type:  dynamically increasing
+11:49:40.144: ---------------------------------
+11:49:40.144: Initializing OpenGL...
+11:49:40.144: Using EGL/Wayland
+11:49:40.170: Initialized EGL 1.5
+11:49:40.181: Loading up OpenGL on adapter AMD AMD Radeon RX 550 / 550 Series (radeonsi, polaris12, ACO, DRM 3.64, 7.2.4-arch1-2)
+11:49:40.181: OpenGL loaded successfully, version 4.6 (Core Profile) Mesa 26.2.2-arch1.1, shading language 4.60
+11:49:40.276: ---------------------------------
+11:49:40.276: video settings reset:
+11:49:40.276: 	base resolution:   1600x900
+11:49:40.276: 	output resolution: 1280x720
+11:49:40.276: 	downscale filter:  Bicubic
+11:49:40.276: 	fps:               60/1
+11:49:40.276: 	format:            NV12
+11:49:40.276: 	YUV mode:          Rec. 709/Partial
+11:49:40.276: NV12 texture support enabled
+11:49:40.276: P010 texture support not available
+11:49:40.278: Audio monitoring device:
+11:49:40.278: 	name: Default
+11:49:40.278: 	id: default
+11:49:40.301: ---------------------------------
+11:49:40.303: Failed to load 'en-US' text for module: 'decklink-captions.so'
+11:49:40.306: Failed to load 'en-US' text for module: 'decklink-output-ui.so'
+11:49:40.308: A DeckLink iterator could not be created.  The DeckLink drivers may not be installed
+11:49:40.308: Failed to initialize module 'decklink.so'
+11:49:40.436: [pipewire] Available capture sources:
+11:49:40.436: [pipewire]     - Monitor source
+11:49:40.436: [pipewire]     - Window source
+11:49:40.457: v4l2loopback not installed, virtual camera not registered
+11:49:40.560: VAAPI: API version 1.24
+11:49:40.560: FFmpeg VAAPI H264 encoding supported
+11:49:40.563: FFmpeg VAAPI AV1 encoding not supported
+11:49:40.566: FFmpeg VAAPI HEVC encoding supported
+11:49:40.586: os_dlopen(libnvidia-encode.so.1->libnvidia-encode.so.1): libnvidia-encode.so.1: cannot open shared object file: No such file or directory
+11:49:40.586: 
+11:49:40.586: NVENC not supported
+11:49:40.586: Failed to initialize module 'obs-nvenc.so'
+11:49:40.634: [obs-websocket] [obs_module_load] you can haz websockets (Version: 5.7.4 | RPC Version: 1)
+11:49:40.634: [obs-websocket] [obs_module_load] Qt version (compile-time): 6.11.1 | Qt version (run-time): 6.11.2
+11:49:40.634: [obs-websocket] [obs_module_load] Linked ASIO Version: 103802
+11:49:40.646: [obs-websocket] [obs_module_load] Module loaded.
+11:49:40.676: ---------------------------------
+11:49:40.676:   Loaded Modules:
+11:49:40.676:     text-freetype2.so
+11:49:40.676:     rtmp-services.so
+11:49:40.676:     obs-x264.so
+11:49:40.676:     obs-websocket.so
+11:49:40.676:     obs-webrtc.so
+11:49:40.676:     obs-vst.so
+11:49:40.676:     obs-transitions.so
+11:49:40.676:     obs-qsv11.so
+11:49:40.676:     obs-outputs.so
+11:49:40.676:     obs-libfdk.so
+11:49:40.676:     obs-filters.so
+11:49:40.676:     obs-ffmpeg.so
+11:49:40.676:     linux-v4l2.so
+11:49:40.676:     linux-pulseaudio.so
+11:49:40.676:     linux-pipewire.so
+11:49:40.676:     linux-jack.so
+11:49:40.676:     linux-capture.so
+11:49:40.676:     linux-alsa.so
+11:49:40.676:     image-source.so
+11:49:40.676:     frontend-tools.so
+11:49:40.676:     decklink-output-ui.so
+11:49:40.676:     decklink-captions.so
+11:49:40.676: ---------------------------------
+11:49:40.677: ---------------------------------
+11:49:40.677: Available Encoders:
+11:49:40.677:   Video Encoders:
+11:49:40.677: 	- ffmpeg_svt_av1 (SVT-AV1)
+11:49:40.677: 	- ffmpeg_aom_av1 (AOM AV1)
+11:49:40.677: 	- ffmpeg_vaapi_tex (FFmpeg VAAPI H.264)
+11:49:40.677: 	- hevc_ffmpeg_vaapi_tex (FFmpeg VAAPI HEVC)
+11:49:40.677: 	- obs_x264 (x264)
+11:49:40.677:   Audio Encoders:
+11:49:40.677: 	- ffmpeg_aac (FFmpeg AAC)
+11:49:40.677: 	- ffmpeg_opus (FFmpeg Opus)
+11:49:40.677: 	- ffmpeg_pcm_s16le (FFmpeg PCM (16-bit))
+11:49:40.677: 	- ffmpeg_pcm_s24le (FFmpeg PCM (24-bit))
+11:49:40.677: 	- ffmpeg_pcm_f32le (FFmpeg PCM (32-bit float))
+11:49:40.677: 	- ffmpeg_alac (FFmpeg ALAC (24-bit))
+11:49:40.677: 	- ffmpeg_flac (FFmpeg FLAC (16-bit))
+11:49:40.677: 	- libfdk_aac (libfdk AAC)
+11:49:40.677: ==== Startup complete ===============================================
+11:49:40.718: All scene data cleared
+11:49:40.718: ------------------------------------------------
+11:49:40.723: pulse-input: Server name: 'PulseAudio (on PipeWire 1.6.8) 15.0.0'
+11:49:40.723: pulse-input: Audio format: s32le, 48000 Hz, 2 channels
+11:49:40.723: pulse-input: Started recording from 'alsa_output.pci-0000_00_1f.3.analog-stereo.monitor'
+11:49:40.723: [Loaded global audio device]: 'Desktop Audio'
+11:49:40.723: pulse-input: Server name: 'PulseAudio (on PipeWire 1.6.8) 15.0.0'
+11:49:40.724: pulse-input: Audio format: s24le, 48000 Hz, 1 channels
+11:49:40.724: pulse-input: Sample format s24le not supported by OBS,using float32le instead for recording
+11:49:40.724: pulse-input: Started recording from 'alsa_input.usb-3142_fifine_Headset-00.mono-fallback' (default)
+11:49:40.724: [Loaded global audio device]: 'Mic/Aux'
+11:49:40.724: PipeWire initialized
+11:49:40.728: alsa-input: PCM 'front:CARD=Microphone,DEV=0' rate set to 48000
+11:49:40.728: alsa-input: PCM 'front:CARD=Microphone,DEV=0' channels set to 1
+11:49:40.730: Switched to scene 'Scene'
+11:49:40.730: ------------------------------------------------
+11:49:40.730: Loaded scenes:
+11:49:40.730: - scene 'Scene':
+11:49:40.730:     - source: 'Screen Capture (PipeWire)' (pipewire-screen-capture-source)
+11:49:40.730:     - source: 'Audio Capture Device (ALSA)' (alsa_input_capture)
+11:49:40.730: ------------------------------------------------
+11:49:40.773: [pipewire] Screencast session created
+11:49:40.800: [pipewire] Asking for monitor and window
+11:49:40.913: [pipewire] source selected, setting up screencast
+11:49:40.917: [pipewire] Server version: 1.6.8
+11:49:40.917: [pipewire] Library version: 1.6.8
+11:49:40.917: [pipewire] Header version: 1.6.8
+11:49:40.917: [pipewire] Created stream 0x560d68cd7260
+11:49:40.917: [pipewire] Stream 0x560d68cd7260 state: "connecting" (error: none)
+11:49:40.917: [pipewire] Playing stream 0x560d68cd7260
+11:49:40.918: [pipewire] Stream 0x560d68cd7260 state: "paused" (error: none)
+11:49:40.931: [pipewire] Negotiated format:
+11:49:40.931: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+11:49:40.931: [pipewire]     Modifier: 0x0
+11:49:40.931: [pipewire]     Size: 1600x900
+11:49:40.931: [pipewire]     Framerate: 0/1
+11:49:40.931: [pipewire] Negotiated format:
+11:49:40.931: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+11:49:40.931: [pipewire]     Modifier: 0xffffffffffffff
+11:49:40.931: [pipewire]     Size: 1600x900
+11:49:40.931: [pipewire]     Framerate: 0/1
+11:49:40.941: [pipewire] Stream 0x560d68cd7260 state: "streaming" (error: none)
+11:49:41.463: adding 42 milliseconds of audio buffering, total audio buffering is now 42 milliseconds (source: Desktop Audio)
+11:49:41.463: 
+11:49:41.715: [rtmp-services plugin] Successfully updated file 'services.json' (version 288)
+11:49:41.715: [rtmp-services plugin] Successfully updated package (version 288)
+11:51:25.753: Starting recording due to hotkey
+11:51:25.755: ---------------------------------
+11:51:25.755: [x264 encoder: 'simple_video_stream'] preset: veryfast
+11:51:25.765: [x264 encoder: 'simple_video_stream'] settings:
+11:51:25.765: 	rate_control: CBR
+11:51:25.765: 	bitrate:      6000
+11:51:25.765: 	buffer size:  6000
+11:51:25.765: 	crf:          23
+11:51:25.765: 	fps_num:      60
+11:51:25.765: 	fps_den:      1
+11:51:25.765: 	width:        1280
+11:51:25.765: 	height:       720
+11:51:25.765: 	keyint:       250
+11:51:25.765: 
+11:51:25.795: libfdk_aac encoder created
+11:51:25.795: libfdk_aac bitrate: 160, channels: 2
+11:51:25.802: ==== Recording Start ===============================================
+11:51:25.802: [mp4 output: 'simple_file_output'] Writing Hybrid MP4/MOV file '/home/sukespinho/Pictures/2026-09-12 11-51-25.mp4'...
+11:51:27.216: Stopping recording due to hotkey
+11:51:27.661: [mp4 muxer: 'simple_file_output'] Flushing final fragment...
+11:51:27.662: [mp4 muxer: 'simple_file_output'] Number of fragments: 1
+11:51:27.662: [mp4 muxer: 'simple_file_output'] Full moov size: 2 KiB
+11:51:27.662: [mp4 muxer: 'simple_file_output'] Final mdat size: 982 KiB
+11:51:27.662: Output 'simple_file_output': stopping
+11:51:27.662: Output 'simple_file_output': Total frames output: 86
+11:51:27.662: Output 'simple_file_output': Total drawn frames: 112
+11:51:27.662: [mp4 output: 'simple_file_output'] Waiting for file writer to finish...
+11:51:27.662: [mp4 output: 'simple_file_output'] File output complete. Finalization took 0 ms.
+11:51:27.662: ==== Recording Stop ================================================
+11:51:27.671: libfdk_aac encoder destroyed
+11:51:46.239: Starting recording due to hotkey
+11:51:46.240: ---------------------------------
+11:51:46.240: [x264 encoder: 'simple_video_stream'] preset: veryfast
+11:51:46.240: [x264 encoder: 'simple_video_stream'] settings:
+11:51:46.240: 	rate_control: CBR
+11:51:46.240: 	bitrate:      6000
+11:51:46.240: 	buffer size:  6000
+11:51:46.240: 	crf:          23
+11:51:46.240: 	fps_num:      60
+11:51:46.240: 	fps_den:      1
+11:51:46.240: 	width:        1280
+11:51:46.240: 	height:       720
+11:51:46.240: 	keyint:       250
+11:51:46.240: 
+11:51:46.244: libfdk_aac encoder created
+11:51:46.245: libfdk_aac bitrate: 160, channels: 2
+11:51:46.245: ==== Recording Start ===============================================
+11:51:46.245: [mp4 output: 'simple_file_output'] Writing Hybrid MP4/MOV file '/home/sukespinho/Pictures/2026-09-12 11-51-46.mp4'...
+11:52:41.944: [mp4 muxer: 'simple_file_output'] Flushing final fragment...
+11:52:41.944: [mp4 muxer: 'simple_file_output'] Number of fragments: 21
+11:52:41.944: [mp4 muxer: 'simple_file_output'] Full moov size: 50 KiB
+11:52:41.944: [mp4 muxer: 'simple_file_output'] Final mdat size: 41491 KiB
+11:52:41.944: Output 'simple_file_output': stopping
+11:52:41.944: Output 'simple_file_output': Total frames output: 3315
+11:52:41.945: Output 'simple_file_output': Total drawn frames: 3342
+11:52:41.945: [mp4 output: 'simple_file_output'] Waiting for file writer to finish...
+11:52:41.945: [mp4 output: 'simple_file_output'] File output complete. Finalization took 0 ms.
+11:52:41.945: ==== Recording Stop ================================================
+11:52:41.952: libfdk_aac encoder destroyed
+11:53:59.841: ---------------------------------
+11:53:59.841: [x264 encoder: 'simple_video_stream'] preset: veryfast
+11:53:59.841: [x264 encoder: 'simple_video_stream'] settings:
+11:53:59.841: 	rate_control: CBR
+11:53:59.841: 	bitrate:      6000
+11:53:59.841: 	buffer size:  6000
+11:53:59.841: 	crf:          23
+11:53:59.841: 	fps_num:      60
+11:53:59.841: 	fps_den:      1
+11:53:59.841: 	width:        1280
+11:53:59.841: 	height:       720
+11:53:59.841: 	keyint:       250
+11:53:59.841: 
+11:53:59.844: libfdk_aac encoder created
+11:53:59.844: libfdk_aac bitrate: 160, channels: 2
+11:53:59.845: ==== Recording Start ===============================================
+11:53:59.845: [mp4 output: 'simple_file_output'] Writing Hybrid MP4/MOV file '/home/sukespinho/Pictures/2026-09-12 11-53-59.mp4'...
+11:54:04.645: [mp4 muxer: 'simple_file_output'] Flushing final fragment...
+11:54:04.645: [mp4 muxer: 'simple_file_output'] Number of fragments: 3
+11:54:04.645: [mp4 muxer: 'simple_file_output'] Full moov size: 5 KiB
+11:54:04.645: [mp4 muxer: 'simple_file_output'] Final mdat size: 3178 KiB
+11:54:04.645: Output 'simple_file_output': stopping
+11:54:04.645: Output 'simple_file_output': Total frames output: 261
+11:54:04.645: Output 'simple_file_output': Total drawn frames: 288
+11:54:04.645: [mp4 output: 'simple_file_output'] Waiting for file writer to finish...
+11:54:04.645: [mp4 output: 'simple_file_output'] File output complete. Finalization took 0 ms.
+11:54:04.645: ==== Recording Stop ================================================
+11:54:04.652: libfdk_aac encoder destroyed
+11:54:12.950: ---------------------------------
+11:54:12.950: [x264 encoder: 'simple_video_stream'] preset: veryfast
+11:54:12.950: [x264 encoder: 'simple_video_stream'] settings:
+11:54:12.950: 	rate_control: CBR
+11:54:12.950: 	bitrate:      6000
+11:54:12.950: 	buffer size:  6000
+11:54:12.950: 	crf:          23
+11:54:12.950: 	fps_num:      60
+11:54:12.950: 	fps_den:      1
+11:54:12.950: 	width:        1280
+11:54:12.950: 	height:       720
+11:54:12.950: 	keyint:       250
+11:54:12.950: 
+11:54:12.952: libfdk_aac encoder created
+11:54:12.952: libfdk_aac bitrate: 160, channels: 2
+11:54:12.952: ==== Recording Start ===============================================
+11:54:12.952: [mp4 output: 'simple_file_output'] Writing Hybrid MP4/MOV file '/home/sukespinho/Pictures/2026-09-12 11-54-12.mp4'...
+11:55:35.528: [mp4 muxer: 'simple_file_output'] Flushing final fragment...
+11:55:35.528: [mp4 muxer: 'simple_file_output'] Number of fragments: 34
+11:55:35.529: [mp4 muxer: 'simple_file_output'] Full moov size: 74 KiB
+11:55:35.529: [mp4 muxer: 'simple_file_output'] Final mdat size: 61727 KiB
+11:55:35.529: Output 'simple_file_output': stopping
+11:55:35.529: Output 'simple_file_output': Total frames output: 4928
+11:55:35.529: Output 'simple_file_output': Total drawn frames: 4955
+11:55:35.529: [mp4 output: 'simple_file_output'] Waiting for file writer to finish...
+11:55:35.529: [mp4 output: 'simple_file_output'] File output complete. Finalization took 0 ms.
+11:55:35.529: ==== Recording Stop ================================================
+11:55:35.534: libfdk_aac encoder destroyed
+12:05:20.928: ---------------------------------
+12:05:20.928: [x264 encoder: 'simple_video_stream'] preset: veryfast
+12:05:20.928: [x264 encoder: 'simple_video_stream'] settings:
+12:05:20.928: 	rate_control: CBR
+12:05:20.928: 	bitrate:      6000
+12:05:20.928: 	buffer size:  6000
+12:05:20.928: 	crf:          23
+12:05:20.928: 	fps_num:      60
+12:05:20.928: 	fps_den:      1
+12:05:20.928: 	width:        1280
+12:05:20.928: 	height:       720
+12:05:20.928: 	keyint:       250
+12:05:20.928: 
+12:05:20.931: libfdk_aac encoder created
+12:05:20.931: libfdk_aac bitrate: 160, channels: 2
+12:05:20.932: ==== Recording Start ===============================================
+12:05:20.932: [mp4 output: 'simple_file_output'] Writing Hybrid MP4/MOV file '/home/sukespinho/Pictures/2026-09-12 12-05-20.mp4'...
+12:05:27.341: [mp4 muxer: 'simple_file_output'] Flushing final fragment...
+12:05:27.341: [mp4 muxer: 'simple_file_output'] Number of fragments: 3
+12:05:27.341: [mp4 muxer: 'simple_file_output'] Full moov size: 6 KiB
+12:05:27.341: [mp4 muxer: 'simple_file_output'] Final mdat size: 4395 KiB
+12:05:27.341: Output 'simple_file_output': stopping
+12:05:27.341: Output 'simple_file_output': Total frames output: 358
+12:05:27.341: Output 'simple_file_output': Total drawn frames: 384
+12:05:27.341: [mp4 output: 'simple_file_output'] Waiting for file writer to finish...
+12:05:27.341: [mp4 output: 'simple_file_output'] File output complete. Finalization took 0 ms.
+12:05:27.342: ==== Recording Stop ================================================
+12:05:27.346: libfdk_aac encoder destroyed
+12:06:01.830: ---------------------------------
+12:06:01.830: [x264 encoder: 'simple_video_stream'] preset: veryfast
+12:06:01.830: [x264 encoder: 'simple_video_stream'] settings:
+12:06:01.830: 	rate_control: CBR
+12:06:01.830: 	bitrate:      6000
+12:06:01.830: 	buffer size:  6000
+12:06:01.830: 	crf:          23
+12:06:01.830: 	fps_num:      60
+12:06:01.830: 	fps_den:      1
+12:06:01.830: 	width:        1280
+12:06:01.830: 	height:       720
+12:06:01.830: 	keyint:       250
+12:06:01.830: 
+12:06:01.832: libfdk_aac encoder created
+12:06:01.832: libfdk_aac bitrate: 160, channels: 2
+12:06:01.833: ==== Recording Start ===============================================
+12:06:01.833: [mp4 output: 'simple_file_output'] Writing Hybrid MP4/MOV file '/home/sukespinho/Pictures/2026-09-12 12-06-01.mp4'...
+12:06:07.195: [mp4 muxer: 'simple_file_output'] Flushing final fragment...
+12:06:07.195: [mp4 muxer: 'simple_file_output'] Number of fragments: 4
+12:06:07.195: [mp4 muxer: 'simple_file_output'] Full moov size: 5 KiB
+12:06:07.195: [mp4 muxer: 'simple_file_output'] Final mdat size: 3605 KiB
+12:06:07.195: Output 'simple_file_output': stopping
+12:06:07.195: Output 'simple_file_output': Total frames output: 295
+12:06:07.195: Output 'simple_file_output': Total drawn frames: 322
+12:06:07.195: [mp4 output: 'simple_file_output'] Waiting for file writer to finish...
+12:06:07.195: [mp4 output: 'simple_file_output'] File output complete. Finalization took 0 ms.
+12:06:07.195: ==== Recording Stop ================================================
+12:06:07.200: libfdk_aac encoder destroyed
+12:06:09.246: ---------------------------------
+12:06:09.246: [x264 encoder: 'simple_video_stream'] preset: veryfast
+12:06:09.246: [x264 encoder: 'simple_video_stream'] settings:
+12:06:09.246: 	rate_control: CBR
+12:06:09.246: 	bitrate:      6000
+12:06:09.246: 	buffer size:  6000
+12:06:09.246: 	crf:          23
+12:06:09.246: 	fps_num:      60
+12:06:09.246: 	fps_den:      1
+12:06:09.246: 	width:        1280
+12:06:09.246: 	height:       720
+12:06:09.246: 	keyint:       250
+12:06:09.246: 
+12:06:09.249: libfdk_aac encoder created
+12:06:09.249: libfdk_aac bitrate: 160, channels: 2
+12:06:09.250: ==== Recording Start ===============================================
+12:06:09.250: [mp4 output: 'simple_file_output'] Writing Hybrid MP4/MOV file '/home/sukespinho/Pictures/2026-09-12 12-06-09.mp4'...
+12:06:40.002: [mp4 muxer: 'simple_file_output'] Flushing final fragment...
+12:06:40.003: [mp4 muxer: 'simple_file_output'] Number of fragments: 14
+12:06:40.003: [mp4 muxer: 'simple_file_output'] Full moov size: 28 KiB
+12:06:40.003: [mp4 muxer: 'simple_file_output'] Final mdat size: 22724 KiB
+12:06:40.003: Output 'simple_file_output': stopping
+12:06:40.003: Output 'simple_file_output': Total frames output: 1819
+12:06:40.003: Output 'simple_file_output': Total drawn frames: 1845
+12:06:40.003: [mp4 output: 'simple_file_output'] Waiting for file writer to finish...
+12:06:40.004: [mp4 output: 'simple_file_output'] File output complete. Finalization took 1 ms.
+12:06:40.004: ==== Recording Stop ================================================
+12:06:40.011: libfdk_aac encoder destroyed
+12:07:05.183: ---------------------------------
+12:07:05.183: [x264 encoder: 'simple_video_stream'] preset: veryfast
+12:07:05.183: [x264 encoder: 'simple_video_stream'] settings:
+12:07:05.183: 	rate_control: CBR
+12:07:05.183: 	bitrate:      6000
+12:07:05.183: 	buffer size:  6000
+12:07:05.183: 	crf:          23
+12:07:05.183: 	fps_num:      60
+12:07:05.183: 	fps_den:      1
+12:07:05.183: 	width:        1280
+12:07:05.183: 	height:       720
+12:07:05.183: 	keyint:       250
+12:07:05.183: 
+12:07:05.185: libfdk_aac encoder created
+12:07:05.185: libfdk_aac bitrate: 160, channels: 2
+12:07:05.185: ==== Recording Start ===============================================
+12:07:05.185: [mp4 output: 'simple_file_output'] Writing Hybrid MP4/MOV file '/home/sukespinho/Pictures/2026-09-12 12-07-05.mp4'...
+12:08:05.933: [mp4 muxer: 'simple_file_output'] Flushing final fragment...
+12:08:05.933: [mp4 muxer: 'simple_file_output'] Number of fragments: 23
+12:08:05.934: [mp4 muxer: 'simple_file_output'] Full moov size: 55 KiB
+12:08:05.934: [mp4 muxer: 'simple_file_output'] Final mdat size: 45304 KiB
+12:08:05.934: Output 'simple_file_output': stopping
+12:08:05.934: Output 'simple_file_output': Total frames output: 3619
+12:08:05.934: Output 'simple_file_output': Total drawn frames: 3645
+12:08:05.934: [mp4 output: 'simple_file_output'] Waiting for file writer to finish...
+12:08:05.934: [mp4 output: 'simple_file_output'] File output complete. Finalization took 0 ms.
+12:08:05.934: ==== Recording Stop ================================================
+12:08:05.939: libfdk_aac encoder destroyed

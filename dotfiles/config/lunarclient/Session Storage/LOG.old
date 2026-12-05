@@ -1,0 +1,14 @@
+2026/03/05-21:20:13.655 3370f Reusing MANIFEST /home/sukespinho/.config/lunarclient/Session Storage/MANIFEST-000001
+2026/03/05-21:20:13.656 3370f Recovering log #131
+2026/03/05-21:20:13.659 3370f Level-0 table #134: started
+2026/03/05-21:20:13.661 3370f Level-0 table #134: 11403 bytes OK
+2026/03/05-21:20:13.663 3370f Delete type=0 #131
+2026/03/05-21:20:13.663 33710 Compacting 4@0 + 1@1 files
+2026/03/05-21:20:13.687 33710 Generated table #136@0: 9565 keys, 224567 bytes
+2026/03/05-21:20:13.687 33710 Compacted 4@0 + 1@1 files => 224567 bytes
+2026/03/05-21:20:13.690 33710 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/03/05-21:20:13.690 33710 Delete type=2 #123
+2026/03/05-21:20:13.691 33710 Delete type=2 #132
+2026/03/05-21:20:13.691 33710 Delete type=2 #129
+2026/03/05-21:20:13.691 33710 Delete type=2 #134
+2026/03/05-21:20:13.691 33710 Delete type=2 #126

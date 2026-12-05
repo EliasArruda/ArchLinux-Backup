@@ -1,0 +1,8 @@
+using Microsoft.AspNetCore.Components;
+
+namespace Flowly.Shared.Components.Alert;
+
+public partial class Alert
+{
+    [Parameter]
+}

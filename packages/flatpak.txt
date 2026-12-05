@@ -1,0 +1,2 @@
+com.github.polymeilex.neothesia
+com.hypixel.HytaleLauncher

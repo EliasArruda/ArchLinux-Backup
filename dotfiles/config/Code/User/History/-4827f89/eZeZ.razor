@@ -1,0 +1,59 @@
+@using System.Linq.Expressions
+@typeparam TDValue
+@implements IDisposable
+
+
+@if (DataAnnotations is true)
+{
+    @foreach (string message in EditContext.GetValidationMessages(_fieldIdentifier))
+    {
+
+        <div class="@Class" @attributes="AdditionalAttributes">
+            @message
+        </div>
+    }
+}
+else
+{
+    <div class="@Class" @attributes="AdditionalAttributes">
+        @Message
+    </div>
+}
+
+
+
+@code {
+    [CascadingParameter]
+    private EditContext EditContext { get; set; } = default!;
+
+    [Parameter]
+    public Expression<Func<TDValue>> For { get; set; } = default!;
+
+    [Parameter]
+    public string Class { get; set; } = default!;
+
+    [Parameter]
+    public bool DataAnnotations { get; set; } = false;
+    
+    [Parameter]
+    public string Message { get; set; } = string.Empty;
+
+    [Parameter(CaptureUnmatchedValues = true)]
+    public Dictionary<string, object>? AdditionalAttributes { get; set; }
+
+    private FieldIdentifier _fieldIdentifier;
+
+    protected override void OnInitialized()
+    {
+        _fieldIdentifier = FieldIdentifier.Create(For);
+        EditContext.OnValidationStateChanged += HandleValidationStateChanged!;
+    }
+    
+    private void HandleValidationStateChanged(object o, ValidationStateChangedEventArgs args) => StateHasChanged();
+    
+    public void Dispose()
+    {
+        EditContext.OnValidationStateChanged -= HandleValidationStateChanged!;
+    }
+
+}

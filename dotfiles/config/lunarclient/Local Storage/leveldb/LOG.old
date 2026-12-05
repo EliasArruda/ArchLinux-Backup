@@ -1,0 +1,9 @@
+2026/03/05-21:17:59.505 3374c Reusing MANIFEST /home/sukespinho/.config/lunarclient/Local Storage/leveldb/MANIFEST-000001
+2026/03/05-21:17:59.573 3374c Recovering log #424
+2026/03/05-21:17:59.575 3374c Reusing old log /home/sukespinho/.config/lunarclient/Local Storage/leveldb/000424.log 
+2026/03/05-21:20:24.082 3370f Level-0 table #428: started
+2026/03/05-21:20:24.086 3370f Level-0 table #428: 35424 bytes OK
+2026/03/05-21:20:24.087 3370f Delete type=0 #424
+2026/03/05-21:34:13.658 33710 Level-0 table #430: started
+2026/03/05-21:34:13.661 33710 Level-0 table #430: 16249 bytes OK
+2026/03/05-21:34:13.662 33710 Delete type=0 #427

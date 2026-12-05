@@ -1,0 +1,13 @@
+@page "/contador"
+
+<Contador @ref="contador" />
+
+@code
+{
+    private Contador? contador;
+
+    public void Zerar()
+    {
+        contador!.Zerar();
+    }
+}

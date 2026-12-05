@@ -1,0 +1,14 @@
+@using Microsoft.AspNetCore.Components.Routing
+
+@if (!string.IsNullOrWhiteSpace(Href))
+{
+    <button class="@Css">
+        @(
+            Icon is not null
+        )
+    </button>
+}
+else
+{
+    <NavLink href="@Href" Match="NavLinkMatch.All" class="@Css">@ChildContent</NavLink>
+}

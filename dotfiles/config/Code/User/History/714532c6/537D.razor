@@ -1,0 +1,31 @@
+@page "/login"
+@using BlazorAprende.Services
+@using Microsoft.AspNetCore.Components.Authorization
+
+@inject IAuthService _service
+@inject NavigationManager _nav
+@inject AuthenticationStateProvider _provider
+
+
+<EditForm Model="userInputs" OnValidSubmit="OnValidSubmitHandler" FormName="form_register" Enhance>
+    <InputText @bind-Value="@userInputs.Email" />
+    <InputText @bind-Value="@userInputs.Password" />
+    <button type="submit">Submit</button>
+</EditForm>
+
+@code {
+
+    public class ApplicationUser
+    {
+        public string Email { get; set; } = string.Empty;
+        public string Password { get; set; } = string.Empty;
+    }
+
+    [SupplyParameterFromForm]
+    public ApplicationUser userInputs { get; set; } = new();
+    async Task OnValidSubmitHandler()
+    {
+        var result = await _service.LoginUser(userInputs.Email, userInputs.Password);
+        if (result is true) _nav.NavigateTo("/Authorize");
+    }
+}

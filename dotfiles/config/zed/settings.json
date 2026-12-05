@@ -1,0 +1,524 @@
+{
+  "cli_default_open_behavior": "new_window",
+  "base_keymap": "VSCode",
+  "vim_mode": true,
+  "tab_size": 2,
+  "hard_tabs": false,
+  "soft_wrap": "none",
+  "format_on_save": "on",
+  "show_whitespaces": "selection",
+  "remove_trailing_whitespace_on_save": true,
+  "ensure_final_newline_on_save": true,
+  "use_autoclose": true,
+  "use_auto_surround": true,
+  "show_completions_on_input": true,
+  "show_completion_documentation": true,
+  "auto_signature_help": false,
+  "code_lens": "on",
+  "inlay_hints": {
+    "enabled": true,
+    "show_type_hints": true,
+    "show_parameter_hints": true,
+    "show_other_hints": true
+  },
+  "buffer_line_height": "standard",
+  "buffer_font_weight": 400.0,
+  "cursor_blink": true,
+  "current_line_highlight": "all",
+  "vertical_scroll_margin": 4,
+  "scroll_beyond_last_line": "one_page",
+  "hide_mouse": "on_typing_and_action",
+  "ui_font_family": "JetBrainsMono Nerd Font",
+  "ui_font_size": 18,
+  "buffer_font_family": "JetBrainsMono Nerd Font",
+  "buffer_font_size": 21.33,
+  "relative_line_numbers": "enabled",
+  "diagnostics": {
+    "inline": {
+      "enabled": true
+    }
+  },
+  "theme": {
+    "mode": "dark",
+    "dark": "Midnight Neovim",
+    "light": "Midnight Neovim"
+  },
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Symbols Icon Theme",
+    "dark": "Symbols Icon Theme"
+  },
+  "project_panel": {
+    "dock": "left",
+    "auto_fold_dirs": false,
+    "default_width": 400
+  },
+  "terminal": {
+    "dock": "bottom",
+    "font_family": "JetBrainsMono Nerd Font",
+    "blinking": "on",
+    "font_size": 21.33
+  },
+  "debugger": {
+    "dock": "bottom",
+    "save_breakpoints": true,
+    "button": true,
+    "timeout": 3000
+  },
+  "scrollbar": {
+    "show": "never"
+  },
+  "gutter": {
+    "line_numbers": false,
+    "runnables": false,
+    "breakpoints": true,
+    "folds": false
+  },
+  "status_bar": {
+    "experimental.show": true
+  },
+  "title_bar": {
+    "show_menus": false,
+    "show_branch_name": false,
+    "show_user_menu": false,
+    "show_onboarding_banner": false,
+    "show_branch_status_icon": true,
+    "show_project_items": false,
+    "show_sign_in": false,
+    "show_user_picture": false
+  },
+  "toolbar": {
+    "breadcrumbs": false,
+    "quick_actions": false
+  },
+  "tab_bar": {
+    "show_nav_history_buttons": false,
+    "show_pinned_tabs_in_separate_row": false,
+    "show_tab_bar_buttons": false
+  },
+  "tabs": {
+    "file_icons": true
+  },
+  "session": {
+    "trust_all_worktrees": true
+  },
+  "auto_install_extensions": {
+    "postgres-language-server": true,
+    "lua": true,
+    "xml": true,
+    "ruby": true,
+    "csharp": true,
+    "vue": true,
+    "symbols": true
+  },
+  "file_types": {
+    "HTML": [
+      "razor",
+      "cshtml"
+    ]
+  },
+  "languages": {
+    "Markdown": {
+      "format_on_save": "on",
+      "soft_wrap": "editor_width",
+      "show_wrap_guides": false,
+      "formatter": {
+        "external": {
+          "command": "/home/sukespinho/.config/zed/bin/nvim-format",
+          "arguments": [
+            "web",
+            "{buffer_path}"
+          ]
+        }
+      }
+    },
+    "SQL": {
+      "enable_language_server": true,
+      "language_servers": [
+        "postgres-language-server",
+        "..."
+      ],
+      "format_on_save": "off"
+    },
+    "Lua": {
+      "formatter": {
+        "external": {
+          "command": "/home/sukespinho/.config/zed/bin/nvim-format",
+          "arguments": [
+            "lua",
+            "{buffer_path}"
+          ]
+        }
+      }
+    },
+    "Shell Script": {
+      "formatter": {
+        "external": {
+          "command": "/home/sukespinho/.config/zed/bin/nvim-format",
+          "arguments": [
+            "sh",
+            "{buffer_path}"
+          ]
+        }
+      }
+    },
+    "JavaScript": {
+      "formatter": {
+        "external": {
+          "command": "/home/sukespinho/.config/zed/bin/nvim-format",
+          "arguments": [
+            "web",
+            "{buffer_path}"
+          ]
+        }
+      }
+    },
+    "TypeScript": {
+      "formatter": {
+        "external": {
+          "command": "/home/sukespinho/.config/zed/bin/nvim-format",
+          "arguments": [
+            "web",
+            "{buffer_path}"
+          ]
+        }
+      }
+    },
+    "TSX": {
+      "formatter": {
+        "external": {
+          "command": "/home/sukespinho/.config/zed/bin/nvim-format",
+          "arguments": [
+            "web",
+            "{buffer_path}"
+          ]
+        }
+      }
+    },
+    "Vue.js": {
+      "formatter": {
+        "external": {
+          "command": "/home/sukespinho/.config/zed/bin/nvim-format",
+          "arguments": [
+            "web",
+            "{buffer_path}"
+          ]
+        }
+      },
+      "inlay_hints": {
+        "enabled": false
+      }
+    },
+    "HTML": {
+      "formatter": {
+        "external": {
+          "command": "/home/sukespinho/.config/zed/bin/nvim-format",
+          "arguments": [
+            "web",
+            "{buffer_path}"
+          ]
+        }
+      }
+    },
+    "CSS": {
+      "formatter": {
+        "external": {
+          "command": "/home/sukespinho/.config/zed/bin/nvim-format",
+          "arguments": [
+            "web",
+            "{buffer_path}"
+          ]
+        }
+      }
+    },
+    "Go": {
+      "formatter": {
+        "external": {
+          "command": "/home/sukespinho/.config/zed/bin/nvim-format",
+          "arguments": [
+            "go",
+            "{buffer_path}"
+          ]
+        }
+      },
+      "hard_tabs": true,
+      "tab_size": 8
+    },
+    "Rust": {
+      "formatter": "language_server",
+      "tab_size": 4
+    },
+    "CSharp": {
+      "tab_size": 4,
+      "formatter": {
+        "external": {
+          "command": "/home/sukespinho/.config/zed/bin/nvim-format",
+          "arguments": [
+            "cs",
+            "{buffer_path}"
+          ]
+        }
+      },
+      "language_servers": [
+        "roslyn",
+        "!csharp-ls",
+        "!omnisharp",
+        "..."
+      ]
+    },
+    "XML": {
+      "tab_size": 2,
+      "formatter": {
+        "external": {
+          "command": "/home/sukespinho/.config/zed/bin/nvim-format",
+          "arguments": [
+            "xml",
+            "{buffer_path}"
+          ]
+        }
+      }
+    },
+    "JSON": {
+      "formatter": {
+        "external": {
+          "command": "/home/sukespinho/.config/zed/bin/nvim-format",
+          "arguments": [
+            "web",
+            "{buffer_path}"
+          ]
+        }
+      }
+    },
+    "JSONC": {
+      "formatter": {
+        "external": {
+          "command": "/home/sukespinho/.config/zed/bin/nvim-format",
+          "arguments": [
+            "web",
+            "{buffer_path}"
+          ]
+        }
+      }
+    },
+    "GraphQL": {
+      "formatter": {
+        "external": {
+          "command": "/home/sukespinho/.config/zed/bin/nvim-format",
+          "arguments": [
+            "web",
+            "{buffer_path}"
+          ]
+        }
+      }
+    },
+    "MDX": {
+      "formatter": {
+        "external": {
+          "command": "/home/sukespinho/.config/zed/bin/nvim-format",
+          "arguments": [
+            "web",
+            "{buffer_path}"
+          ]
+        }
+      }
+    },
+    "Ruby": {
+      "formatter": "language_server"
+    },
+    "C# Project File": {
+      "tab_size": 2,
+      "formatter": {
+        "external": {
+          "command": "/home/sukespinho/.config/zed/bin/nvim-format",
+          "arguments": [
+            "xml",
+            "{buffer_path}"
+          ]
+        }
+      }
+    },
+    "MSBuild File": {
+      "tab_size": 2,
+      "formatter": {
+        "external": {
+          "command": "/home/sukespinho/.config/zed/bin/nvim-format",
+          "arguments": [
+            "xml",
+            "{buffer_path}"
+          ]
+        }
+      }
+    },
+    "C# Solution File": {
+      "tab_size": 2,
+      "formatter": {
+        "external": {
+          "command": "/home/sukespinho/.config/zed/bin/nvim-format",
+          "arguments": [
+            "xml",
+            "{buffer_path}"
+          ]
+        }
+      }
+    }
+  },
+  "lsp": {
+    "rust-analyzer": {
+      "initialization_options": {
+        "check": {
+          "command": "clippy"
+        },
+        "cargo": {
+          "allFeatures": true
+        },
+        "procMacro": {
+          "enable": true
+        }
+      }
+    },
+    "gopls": {
+      "initialization_options": {
+        "buildFlags": [
+          "-tags=integration"
+        ],
+        "analyses": {
+          "unusedparams": true,
+          "nilness": true,
+          "unusedwrite": true
+        },
+        "staticcheck": true,
+        "gofumpt": true,
+        "usePlaceholders": true,
+        "hints": {
+          "assignVariableTypes": true,
+          "compositeLiteralFields": true,
+          "compositeLiteralTypes": true,
+          "constantValues": true,
+          "functionTypeParameters": true,
+          "parameterNames": true,
+          "rangeVariableTypes": true
+        }
+      }
+    },
+    "roslyn": {
+      "settings": {
+        "csharp|background_analysis": {
+          "dotnet_analyzer_diagnostics_scope": "fullSolution",
+          "dotnet_compiler_diagnostics_scope": "fullSolution"
+        },
+        "csharp|formatting": {
+          "dotnet_organize_imports_on_format": true
+        },
+        "csharp|code_style.formatting.indentation_and_spacing": {
+          "tab_width": 4,
+          "indent_size": 4,
+          "indent_style": "space"
+        }
+      }
+    },
+    "pyright": {
+      "settings": {
+        "python": {
+          "analysis": {
+            "typeCheckingMode": "basic",
+            "autoSearchPaths": true,
+            "useLibraryCodeForTypes": true,
+            "diagnosticMode": "openFilesOnly"
+          }
+        }
+      }
+    },
+    "yaml-language-server": {
+      "settings": {
+        "yaml": {
+          "validate": true,
+          "schemas": {
+            "https://raw.githubusercontent.com/SchemaStore/schemastore/master/src/schemas/json/sqlc-2.0.json": [
+              "sqlc.yml",
+              "sqlc.yaml",
+              "*.sqlc.yml",
+              "*.sqlc.yaml"
+            ]
+          }
+        }
+      }
+    },
+    "tailwindcss-language-server": {
+      "settings": {
+        "tailwindCSS": {
+          "validate": true,
+          "includeLanguages": {
+            "vue": "html",
+            "templ": "html"
+          },
+          "classAttributes": [
+            "class",
+            "className",
+            "class:list",
+            "classList",
+            "ngClass"
+          ]
+        }
+      }
+    }
+  },
+  "agent_servers": {
+    "qwen-code": {
+      "type": "registry"
+    },
+    "kimi": {
+      "type": "registry"
+    },
+    "glm-acp-agent": {
+      "type": "registry"
+    },
+    "gemini": {
+      "type": "registry"
+    },
+    "OpenCode": {
+      "type": "custom",
+      "command": "/home/sukespinho/.bun/bin/opencode",
+      "args": [
+        "acp"
+      ]
+    }
+  },
+  "agent": {
+    "dock": "right",
+    "default_model": {
+      "provider": "google",
+      "model": "gemini-2.5-flash",
+      "enable_thinking": true
+    },
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "show_edit_predictions": false,
+  "use_smartcase_search": true,
+  "preview_tabs": {
+    "enabled": false
+  },
+  "which_key": {
+    "enabled": true,
+    "delay_ms": 300
+  },
+  "vim": {
+    "default_mode": "normal",
+    "use_system_clipboard": "always",
+    "use_regex_search": true,
+    "toggle_relative_line_numbers": false,
+    "highlight_on_yank_duration": 200,
+    "cursor_shape": {
+      "normal": "block",
+      "visual": "block",
+      "insert": "bar",
+      "replace": "underline"
+    }
+  },
+  "search": {
+    "case_sensitive": false,
+    "regex": true,
+    "whole_word": false,
+    "include_ignored": false
+  }
+}

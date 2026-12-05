@@ -1,0 +1,32 @@
+@page "/room/{RoomId}"
+@inject IJSRuntime JS
+
+<div class="w-full h-full p-4">
+  <div class="w-full h-full border border-border">
+    <video @ref="_videoElement" autoplay muted playsinline class="w-full h-full object-contain">
+    </video>
+  </div>
+
+  <button @onclick="StartScreenShare">
+    Compartilhar tela
+  </button>
+</div>
+
+@code {
+  [Parameter]
+  public string RoomId { get; set; } = string.Empty;
+
+  private ElementReference _videoElement;
+
+  private async Task StartScreenShare()
+  {
+    await JS.InvokeVoidAsync(
+        "startScreenShare",
+        _videoElement,
+        1920,
+        1080,
+        60,
+        true
+    );
+  }
+}

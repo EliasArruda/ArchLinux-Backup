@@ -1,0 +1,18 @@
+{
+  "name": "CareerOS",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "tw": "tailwindcss -i ./CareerOS/Styles/tailwind.css -o ./CareerOS/wwwroot/css/app.css",
+    "tw:watch": "tailwindcss -i ./CareerOS/Styles/tailwind.css -o ./CareerOS/wwwroot/css/app.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "tailwindcss": "^4.3.3"
+  }
+}

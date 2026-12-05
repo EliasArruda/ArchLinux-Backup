@@ -1,0 +1,14 @@
+@page "/transaction"
+
+@foreach (var transaction in transactions)
+{
+  <div></div>
+}
+
+@code {
+  private readonly List<Transaction> transactions = [
+    new(){Id = 1, Description = "Salario", Amount = 2500m, Type = TransactionType.Income},
+    new(){Id = 2, Description = "Mercado", Amount = 4500m, Type = TransactionType.Expense},
+    new(){Id = 1, Description = "Internet", Amount = 6500m, Type = TransactionType.Income},
+  ];
+}

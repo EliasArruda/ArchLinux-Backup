@@ -1,0 +1,6 @@
+#flashcards
+
+Camada API;;; É a camada de apresentação (Controllers, Middleware)
+Camada APPLICATION;;; É a camada da applicação ( Logica de negocios, DTOs, Services.... )
+Camada Domain;;; É a camada de dominio ( Entidades, regras puras, sem interação com banco de dados )
+Camada Infrastructure;;; É a camada que cuida do banco (  )

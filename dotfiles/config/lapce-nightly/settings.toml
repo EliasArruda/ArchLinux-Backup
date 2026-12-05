@@ -1,0 +1,10 @@
+[core]
+modal = true
+color-theme = "Catppuccin Mocha"
+icon-theme = "Material Icons"
+
+[lapce-python]
+serverPath = "/home/sukespinho/.local/bin/pylsp"
+
+[editor]
+font-size = 16

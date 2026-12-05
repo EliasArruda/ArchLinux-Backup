@@ -1,0 +1,155 @@
+@inject NavigationManager Navigation
+@using Blazicons
+@using Flowly.Shared.Components.Button
+@using Flowly.Shared.Components.Container
+@using Flowly.Shared.Components.Divider
+@using Flowly.Shared.Components.Logo
+@using Flowly.Shared.Components.Stack
+@using Flowly.Shared.Components.Text
+<Container Size="Container.ContainerSize.Full" Align="Container.ContainerAlign.CenterPage"
+           Direction="Container.ContainerDirection.Row" Class="px-64">
+    <Stack Direction="Stack.StackDirection.Row" Size="Stack.StackSize.Full" Class="border border-primary rounded-lg">
+        <Stack Direction="Stack.StackDirection.Column" Size="Stack.StackSize.Full" Gap="Stack.StackGap.Large"
+               Class="flex-1 p-8 bg-white shadow rounded-lg">
+            <Stack Direction="Stack.StackDirection.Row" Align="Stack.StackAlign.Center" Size="Stack.StackSize.Full"
+                   Justify="Stack.StackJustify.Between">
+                <Logo Size="Logo.LogoSize.Medium" />
+
+                <Button Href="/" TextWeight="Button.ButtonTextWeight.Medium" FontSize="Button.ButtonFontSize.Small"
+                        TextColor="Button.ButtonColor.Muted" Icon="Lucide.ArrowLeft"
+                        IconPosition="Button.ButtonIconPosition.Left" Gap="Button.ButtonGap.Small">
+                    Back to home
+                </Button>
+            </Stack>
+
+            <Stack Direction="Stack.StackDirection.Column">
+                <Text Variant="Text.TextVariant.Heading" Weight="Text.TextWeight.SemiBold" Font="Text.TextFont.Serif">
+                    Join Flowly.
+                </Text>
+
+                <Text Variant="Text.TextVariant.BodySmall" Tracking="Text.TextTracking.Wide"
+                      Weight="Text.TextWeight.Medium" Font="Text.TextFont.Serif" Class="text-muted-foreground/70">
+                    Build your technology feed around the topics you
+                    care about.
+                </Text>
+            </Stack>
+
+            <Stack Direction="Stack.StackDirection.Column" Gap="Stack.StackGap.Small">
+                <Button Class="bg-black text-white rounded-md font-mono tracking-wider" Icon="BootstrapIcon.Github"
+                        Gap="Button.ButtonGap.Medium" Size="Button.ButtonSize.Large"
+                        TextWeight="Button.ButtonTextWeight.Medium" FontSize="Button.ButtonFontSize.Medium"
+                        IconPosition="Button.ButtonIconPosition.Left">
+                    Continue with GitHub
+                </Button>
+
+                <Button Class="border border-border bg-white text-muted rounded-md font-mono tracking-wider"
+                        Icon="DeviconOriginal.Google" Gap="Button.ButtonGap.Medium" Size="Button.ButtonSize.Large"
+                        TextWeight="Button.ButtonTextWeight.Medium" FontSize="Button.ButtonFontSize.Medium"
+                        TextColor="Button.ButtonColor.Muted" IconPosition="Button.ButtonIconPosition.Left">
+                    Continue with Google
+                </Button>
+            </Stack>
+
+            <Divider Text="OR REGISTER WITH WORK OR PERSONAL EMAIL" UpperCase />
+            @ChildContent
+            <Divider />
+            <Stack Direction="Stack.StackDirection.Row" Gap="Stack.StackGap.Small">
+                <Text As="span" Variant="Text.TextVariant.Label" Color="Text.TextColor.Muted"
+                      Font="Text.TextFont.Serif">
+                    @(Type is TypeForm.Register ?
+
+                        "Already have an account?"
+                                    :
+                        "Don't have an account?"
+                    )
+                </Text>
+                <Button Href="@(Type is TypeForm.Register ? "/login" : "/register")">
+                    <Text As="span" Variant="Text.TextVariant.Label" Color="Text.TextColor.Primary"
+                          Font="Text.TextFont.Serif" Weight="Text.TextWeight.SemiBold">
+                        @(Type is TypeForm.Register ?
+                            "Sign in"
+                                    :
+                            "Create an account"
+                        )
+                    </Text>
+                </Button>
+            </Stack>
+        </Stack>
+
+        <Stack Direction="Stack.StackDirection.Column" Justify="Stack.StackJustify.Between" Size="Stack.StackSize.Full"
+               Class="relative flex-1 overflow-hidden bg-primary p-10">
+
+            <Stack Direction="Stack.StackDirection.Row" Align="Stack.StackAlign.Center"
+                   Justify="Stack.StackJustify.Between">
+
+                <Text As="span" Variant="Text.TextVariant.Label" Font="Text.TextFont.Mono"
+                      Weight="Text.TextWeight.Medium" Class="text-primary-foreground/60 tracking-widest uppercase">
+                    Flowly Journal
+                </Text>
+
+                <Text As="span" Variant="Text.TextVariant.Label" Font="Text.TextFont.Mono"
+                      Class="text-primary-foreground/40">
+                    2026
+                </Text>
+
+            </Stack>
+
+            <Stack Direction="Stack.StackDirection.Column" Gap="Stack.StackGap.Large" Class="max-w-lg">
+
+                <Text As="span" Variant="Text.TextVariant.Label" Font="Text.TextFont.Mono"
+                      Weight="Text.TextWeight.Medium" Class="text-primary-foreground/50 tracking-widest uppercase">
+                    Read · Learn · Build
+                </Text>
+
+                <Text Variant="Text.TextVariant.Heading" Font="Text.TextFont.Serif" Weight="Text.TextWeight.Medium"
+                      Class="text-primary-foreground !text-5xl !leading-[1.05] tracking-tight">
+                    Ideas worth
+                    <br />
+                    keeping around.
+                </Text>
+
+                <Text Variant="Text.TextVariant.BodySmall" Font="Text.TextFont.Serif"
+                      Class="max-w-sm text-primary-foreground/60 leading-6">
+                    A quiet place for developers to discover technology,
+                    share what they learn, and keep moving forward.
+                </Text>
+
+            </Stack>
+
+            <Stack Direction="Stack.StackDirection.Row" Align="Stack.StackAlign.Center"
+                   Justify="Stack.StackJustify.Between">
+
+                <Stack Direction="Stack.StackDirection.Row" Align="Stack.StackAlign.Center" Gap="Stack.StackGap.Small">
+
+                    <span class="size-2 rounded-full bg-primary-foreground/70"></span>
+
+                    <Text As="span" Variant="Text.TextVariant.Label" Font="Text.TextFont.Mono"
+                          Class="text-primary-foreground/50">
+                        Built for curious developers
+                    </Text>
+
+                </Stack>
+
+                <Blazicon Icon="Lucide.ArrowUpRight" class="text-primary-foreground/50" />
+
+            </Stack>
+
+        </Stack>
+
+    </Stack>
+</Container>
+
+@code
+{
+    [Parameter]
+    public RenderFragment? ChildContent { get; set; }
+
+    [Parameter]
+    public TypeForm Type { get; set; }
+
+    public enum TypeForm
+    {
+        Register,
+        Login
+    }
+}

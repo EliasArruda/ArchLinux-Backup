@@ -1,0 +1,15 @@
+using Microsoft.AspNetCore.Identity;
+using Npgsql.Replication;
+using Subscrify.Infrastructure.Identity.Entities;
+
+namespace Subscrify.Infrastructure.Identity.Extensions;
+
+public class UserRoleExtension(
+    UserManager<ApplicationUser> _user
+)
+{
+    public static async Task EnsureRoleAsync(
+        this UserManager<ApplicationUser>
+    )
+    { }
+}

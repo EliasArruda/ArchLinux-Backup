@@ -1,0 +1,16 @@
+@page "/contador"
+@rendermode InteractiveServer
+
+<Contador @ref="contador" />
+
+<button @onclick="Zerar">Zerar</button>
+
+@code
+{
+    private Contador? contador;
+
+    public void Zerar()
+    {
+        contador?.Zerar();
+    }
+}

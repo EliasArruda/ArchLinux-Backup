@@ -1,0 +1,123 @@
+{
+  "split": {
+    "children": [
+      {
+        "EditorTab": {
+          "active": 1,
+          "is_focus": true,
+          "children": [
+            {
+              "Editor": {
+                "content": {
+                  "File": {
+                    "path": "/home/sukespinho/Documents/pythonstudy/main.py",
+                    "read_only": false
+                  }
+                },
+                "unsaved": null,
+                "offset": 271,
+                "scroll_offset": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "Editor": {
+                "content": {
+                  "File": {
+                    "path": "/home/sukespinho/.config/lapce-nightly/keymaps.toml",
+                    "read_only": false
+                  }
+                },
+                "unsaved": null,
+                "offset": 75,
+                "scroll_offset": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Settings"
+          ]
+        }
+      }
+    ],
+    "direction": "Horizontal"
+  },
+  "panel": {
+    "panels": {
+      "LeftTop": [
+        "FileExplorer",
+        "Plugin",
+        "SourceControl",
+        "Debug"
+      ],
+      "BottomLeft": [
+        "Terminal",
+        "Search",
+        "Problem",
+        "CallHierarchy",
+        "References",
+        "Implementation"
+      ],
+      "RightTop": [
+        "DocumentSymbol"
+      ]
+    },
+    "styles": {
+      "RightBottom": {
+        "active": 0,
+        "shown": false,
+        "maximized": false
+      },
+      "RightTop": {
+        "active": 0,
+        "shown": false,
+        "maximized": false
+      },
+      "BottomRight": {
+        "active": 0,
+        "shown": false,
+        "maximized": false
+      },
+      "LeftTop": {
+        "active": 1,
+        "shown": true,
+        "maximized": false
+      },
+      "BottomLeft": {
+        "active": 0,
+        "shown": false,
+        "maximized": false
+      },
+      "LeftBottom": {
+        "active": 0,
+        "shown": true,
+        "maximized": false
+      }
+    },
+    "size": {
+      "left": 250.0,
+      "left_split": 0.5,
+      "bottom": 300.0,
+      "bottom_split": 0.5,
+      "right": 250.0,
+      "right_split": 0.5
+    },
+    "sections": {
+      "OpenEditor": true,
+      "Process": true,
+      "Changes": true,
+      "StackFrame": true,
+      "Error": true,
+      "Available": true,
+      "FileExplorer": true,
+      "Installed": true,
+      "Variable": true,
+      "Breakpoint": true,
+      "Warn": true
+    }
+  },
+  "breakpoints": {}
+}

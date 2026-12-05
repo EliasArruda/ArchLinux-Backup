@@ -1,0 +1,16 @@
+{
+  "JwtSettings": {
+    "SecretKey": "SUA_CHAVE_SECRETA_AQUI_MINIMO_32_CARACTERES_PARA_HMAC256",
+    "Issuer": "https://minha-api.com",
+    "Audience": "meus-clientes",
+    "ExpiresInMinutes": 60,
+    "RefreshTokenExpiresInDays": 7
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*"
+}

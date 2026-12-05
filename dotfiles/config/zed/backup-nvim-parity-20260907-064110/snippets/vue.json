@@ -1,0 +1,7 @@
+{
+  "Vue component": {
+    "prefix": "vue",
+    "body": ["<template>", "  $0", "</template>"],
+    "description": "Componente Vue equivalente ao template automático do Neovim"
+  }
+}

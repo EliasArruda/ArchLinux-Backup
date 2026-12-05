@@ -1,0 +1,10 @@
+@page "/Jobs"
+@using CareerOS.Infrastructure.Jobs
+@inject JobCollector JobCollector
+
+@code {
+  private async Task Test()
+  {
+    var html = await JobCollector.CollectAsync("")
+  }
+}

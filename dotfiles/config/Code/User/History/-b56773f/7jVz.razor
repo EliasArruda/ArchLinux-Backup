@@ -1,0 +1,18 @@
+@page "/vue-page"
+@inject IJSRuntime JS
+
+<h3>Esta página é Blazor, mas a parte de baixo é Vue!</h3>
+
+<!-- O Vue será montado aqui dentro -->
+<div id="vue-container"></div>
+
+@code {
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (firstRender)
+        {
+            // O nome da função ("initVueApp") e o ID ("vue-container") devem bater
+            await JS.InvokeVoidAsync("initVueApp", "vue-container");
+        }
+    }
+}

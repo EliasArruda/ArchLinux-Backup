@@ -1,0 +1,3 @@
+## Estruturais x Comportamentais
+
+- **Estruturais**

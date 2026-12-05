@@ -1,0 +1,7 @@
+2026/10/14-12:46:14.304 648c Reusing MANIFEST /home/sukespinho/.config/Codex/Default/Partitions/codex-browser-app/IndexedDB/https_vimeo.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/10/14-12:46:14.304 648c Recovering log #14
+2026/10/14-12:46:14.304 648c Reusing old log /home/sukespinho/.config/Codex/Default/Partitions/codex-browser-app/IndexedDB/https_vimeo.com_0.indexeddb.leveldb/000014.log 
+2026/10/14-12:46:15.692 6494 Level-0 table #19: started
+2026/10/14-12:46:15.734 6494 Level-0 table #19: 17221 bytes OK
+2026/10/14-12:46:15.810 6494 Delete type=0 #14
+2026/10/14-12:46:15.810 648c Manual compaction at level-0 from '\x00\x07\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x08\x00\x00\x00' @ 0 : 0; will stop at (end)

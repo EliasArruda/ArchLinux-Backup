@@ -1,0 +1,15 @@
+@page "/form"
+@rendermode InteractiveServer
+
+<EditForm Model="form" FormName="create-transaction">
+    <InputText @bind-Value="form.Description" />
+    <InputNumber @bind-Value="form.Amount" />
+    <button type="submit">Submit</button>
+</EditForm>
+
+@code
+{
+
+    private readonly TransactionForm form = new();
+    public string Text { get; set; } = string.Empty;
+}

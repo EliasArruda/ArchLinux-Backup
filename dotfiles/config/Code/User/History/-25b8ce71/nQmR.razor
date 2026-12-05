@@ -1,0 +1,13 @@
+@page "/onafter"
+
+<input type="text">
+
+@code
+{
+    private ElementReference focus { get; set; }
+
+    protected override Task OnAfterRenderAsync(bool firstRender)
+    {
+        return base.OnAfterRenderAsync(firstRender);
+    }
+}

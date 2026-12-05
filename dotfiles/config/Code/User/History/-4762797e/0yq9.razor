@@ -1,0 +1,27 @@
+<div class="@FieldCss">
+    @if (!string.IsNullOrWhiteSpace(Label))
+    {
+        <label class="@LabelCss">
+        @Label
+        </label>
+    }
+    <div class="@WrapperCss">
+        @if (StartIcon is not null)
+        {
+            <span class="@StartIconCss">
+            @StartIcon
+            </span>
+        }
+        <input
+            value="@CurrentValueAsString"
+            @onchange="HandleChange"
+            class="@Css"
+            @attributes="AdditionalAttributes" />
+        @if (EndIcon is not null)
+        {
+            <span class="@EndIconCss">
+            @EndIcon
+            </span>
+        }
+    </div>
+</div>

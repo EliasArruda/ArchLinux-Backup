@@ -1,0 +1,10 @@
+@using Flowly.Features.Auth.DTOs
+@using Flowly.Shared.Components.Input
+<EditForm Model="Dto">
+    <Input Label="Full Name" placeholder="Enter " />
+</EditForm>
+
+@code
+{
+    private CreateRequestDto Dto { get; set; } = new();
+}

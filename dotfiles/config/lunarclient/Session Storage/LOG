@@ -1,0 +1,6 @@
+2026/03/06-20:30:08.641 1143 Reusing MANIFEST /home/sukespinho/.config/lunarclient/Session Storage/MANIFEST-000001
+2026/03/06-20:30:08.642 1143 Recovering log #135
+2026/03/06-20:30:08.650 1143 Reusing old log /home/sukespinho/.config/lunarclient/Session Storage/000135.log 
+2026/03/06-20:33:24.127 1144 Level-0 table #139: started
+2026/03/06-20:33:24.183 1144 Level-0 table #139: 11118 bytes OK
+2026/03/06-20:33:24.230 1144 Delete type=0 #135

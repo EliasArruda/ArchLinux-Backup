@@ -1,0 +1,24 @@
+﻿@page "/"
+@using System.ComponentModel.DataAnnotations
+
+<EditForm Model="@usuario" OnValidSubmit="HandleValidInput" OnInvalidSubmit="HandleInvalidInput" Enhance>
+    <InputText @bind-Value="@usuario.Name" />
+    <InputText @bind-Value="@usuario.Email" />
+    <InputText @bind-Value="@usuario.Password" />
+</EditForm>
+
+@code {
+    public class Usuario
+    {
+        [Required]
+        [StringLength(2, ErrorMessage = "")]
+        public string Name { get; set; } = string.Empty;
+        public string Email { get; set; } = string.Empty;
+        public string Password { get; set; } = string.Empty;
+    }
+    
+    public Usuario usuario { get; set; } = new();
+    
+    public void HandleValidInput() { }
+    public void HandleInvalidInput() { }
+}

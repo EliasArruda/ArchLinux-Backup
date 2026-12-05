@@ -1,0 +1,21 @@
+@page "/form"
+@rendermode InteractiveServer
+
+<EditForm Model="form" OnInvalidSubmit="Save" FormName="create-transaction">
+    <InputText @bind-Value="form.Description" />
+    <InputNumber @bind-Value="form.Amount" />
+    <button type="submit">Submit</button>
+</EditForm>
+
+<p>Message: @Message</p>
+
+@code
+{
+    private TransactionForm form = new();
+    private string Message { get; set; } = string.Empty;
+
+    private void Save()
+    {
+        Message = $"Salvo {form.Description} com sucesso";
+    }
+}

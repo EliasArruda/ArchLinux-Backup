@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <title>Veyra — Screen Share</title>
+
+        <style>
+            * {
+                box-sizing: border-box;
+            }
+
+            body {
+                margin: 0;
+                min-height: 100vh;
+
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                background: #090b0f;
+                color: #f5f7fa;
+
+                font-family: Inter, system-ui, sans-serif;
+            }
+
+            .container {
+                width: min(1000px, 92vw);
+            }
+
+            .header {
+                margin-bottom: 24px;
+            }
+
+            .header h1 {
+                margin: 0;
+                font-size: 24px;
+            }
+
+            .header p {
+                margin: 6px 0 0;
+                color: #717b8a;
+            }
+
+            .card {
+                background: #111419;
+
+                border: 1px solid #262c36;
+                border-radius: 14px;
+
+                padding: 24px;
+            }
+
+            .settings {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+
+                gap: 16px;
+
+                margin-bottom: 24px;
+            }
+
+            .field {
+                display: flex;
+                flex-direction: column;
+                gap: 8px;
+            }
+
+            label {
+                font-size: 13px;
+                color: #9aa4b2;
+            }
+
+            select {
+                width: 100%;
+
+                padding: 10px 12px;
+
+                background: #171b22;
+                color: #f5f7fa;
+
+                border: 1px solid #262c36;
+                border-radius: 8px;
+
+                outline: none;
+            }
+
+            select:focus {
+                border-color: #7c5cff;
+            }
+
+            .audio-field {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+
+                height: 42px;
+
+                padding: 0 12px;
+
+                background: #171b22;
+
+                border: 1px solid #262c36;
+                border-radius: 8px;
+            }
+
+            .audio-field label {
+                cursor: pointer;
+            }
+
+            .preview-container {
+                position: relative;
+
+                width: 100%;
+                aspect-ratio: 16 / 9;
+
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                overflow: hidden;
+
+                background: #050607;
+
+                border: 1px solid #262c36;
+                border-radius: 10px;
+            }
+
+            video {
+                width: 100%;
+                height: 100%;
+
+                object-fit: contain;
+
+                display: none;
+            }
+
+            .empty-state {
+                text-align: center;
+                color: #717b8a;
+            }
+
+            .empty-icon {
+                font-size: 40px;
+                margin-bottom: 12px;
+            }
+
+            .live-badge {
+                position: absolute;
+
+                top: 14px;
+                right: 14px;
+
+                display: none;
+
+                padding: 5px 9px;
+
+                background: #ff4d5e;
+                color: white;
+
+                border-radius: 6px;
+
+                font-size: 11px;
+                font-weight: 700;
+            }
+
+            .info {
+                display: none;
+
+                grid-template-columns: repeat(4, 1fr);
+
+                gap: 10px;
+
+                margin-top: 16px;
+            }
+
+            .info-item {
+                padding: 12px;
+
+                background: #171b22;
+
+                border: 1px solid #262c36;
+                border-radius: 8px;
+            }
+
+            .info-label {
+                display: block;
+
+                margin-bottom: 4px;
+
+                color: #717b8a;
+
+                font-size: 11px;
+                text-transform: uppercase;
+            }
+
+            .info-value {
+                font-family: monospace;
+                font-size: 13px;
+            }
+
+            .actions {
+                display: flex;
+                justify-content: flex-end;
+
+                gap: 10px;
+
+                margin-top: 20px;
+            }
+
+            button {
+                padding: 10px 16px;
+
+                border: 0;
+                border-radius: 8px;
+
+                cursor: pointer;
+
+                font-weight: 600;
+            }
+
+            .primary {
+                background: #7c5cff;
+                color: white;
+            }
+
+            .primary:hover {
+                background: #8b70ff;
+            }
+
+            .secondary {
+                background: #171b22;
+                color: #f5f7fa;
+
+                border: 1px solid #262c36;
+            }
+
+            .danger {
+                background: transparent;
+                color: #ff5d6c;
+
+                border: 1px solid #ff5d6c;
+            }
+
+            #changeButton,
+            #startBroadcastButton,
+            #stopButton {
+                display: none;
+            }
+
+            @media (max-width: 700px) {
+                .settings,
+                .info {
+                    grid-template-columns: 1fr;
+                }
+
+                .actions {
+                    flex-direction: column;
+                }
+
+                button {
+                    width: 100%;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="container">
+            <div class="header">
+                <h1>Veyra</h1>
+
+                <p>Share your screen. Nothing else.</p>
+            </div>
+
+            <div class="card">
+                <!-- SETTINGS -->
+
+                <div class="settings">
+                    <div class="field">
+                        <label for="quality"> Quality </label>
+
+                        <select id="quality">
+                            <option value="720">720p</option>
+
+                            <option value="1080" selected>1080p</option>
+
+                            <option value="1440">1440p</option>
+
+                            <option value="2160">4K</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="fps"> Frame rate </label>
+
+                        <select id="fps">
+                            <option value="30">30 FPS</option>
+
+                            <option value="60" selected>60 FPS</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label> Audio </label>
+
+                        <div class="audio-field">
+                            <input id="audio" type="checkbox" checked />
+
+                            <label for="audio"> Share system audio </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PREVIEW -->
+
+                <div class="preview-container">
+                    <video id="preview" autoplay muted playsinline></video>
+
+                    <div id="emptyState" class="empty-state">
+                        <div class="empty-icon">▣</div>
+
+                        <div>No screen selected</div>
+                    </div>
+
+                    <div id="liveBadge" class="live-badge">PREVIEW</div>
+                </div>
+
+                <!-- STREAM INFORMATION -->
+
+                <div id="streamInfo" class="info">
+                    <div class="info-item">
+                        <span class="info-label"> Resolution </span>
+
+                        <span id="resolution" class="info-value"> — </span>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-label"> FPS </span>
+
+                        <span id="realFps" class="info-value"> — </span>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-label"> Source </span>
+
+                        <span id="source" class="info-value"> — </span>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-label"> Audio </span>
+
+                        <span id="audioStatus" class="info-value"> — </span>
+                    </div>
+                </div>
+
+                <!-- ACTIONS -->
+
+                <div class="actions">
+                    <button id="stopButton" class="danger">Cancel</button>
+
+                    <button id="changeButton" class="secondary">Change source</button>
+
+                    <button id="selectButton" class="primary">Select screen</button>
+
+                    <button id="startBroadcastButton" class="primary">Start broadcast</button>
+                </div>
+            </div>
+        </div>
+
+        <script>
+            let stream = null;
+
+            const preview = document.getElementById("preview");
+
+            const emptyState = document.getElementById("emptyState");
+
+            const liveBadge = document.getElementById("liveBadge");
+
+            const streamInfo = document.getElementById("streamInfo");
+
+            const selectButton = document.getElementById("selectButton");
+
+            const changeButton = document.getElementById("changeButton");
+
+            const startBroadcastButton = document.getElementById("startBroadcastButton");
+
+            const stopButton = document.getElementById("stopButton");
+
+            const quality = document.getElementById("quality");
+
+            const fps = document.getElementById("fps");
+
+            const audio = document.getElementById("audio");
+
+            const resolution = document.getElementById("resolution");
+
+            const realFps = document.getElementById("realFps");
+
+            const source = document.getElementById("source");
+
+            const audioStatus = document.getElementById("audioStatus");
+
+            /*
+             * Select screen
+             */
+
+            async function selectScreen() {
+                try {
+                    // Se já existe stream, encerra antes
+                    // de selecionar uma nova fonte.
+
+                    stopStream();
+
+                    const selectedHeight = Number(quality.value);
+
+                    const selectedFps = Number(fps.value);
+
+                    stream = await navigator.mediaDevices.getDisplayMedia({
+                        video: {
+                            height: {
+                                ideal: selectedHeight,
+                            },
+
+                            frameRate: {
+                                ideal: selectedFps,
+                            },
+                        },
+
+                        audio: audio.checked,
+                    });
+
+                    /*
+                     * Mostra preview
+                     */
+
+                    preview.srcObject = stream;
+
+                    await preview.play();
+
+                    preview.style.display = "block";
+
+                    emptyState.style.display = "none";
+
+                    liveBadge.style.display = "block";
+
+                    streamInfo.style.display = "grid";
+
+                    /*
+                     * Buttons
+                     */
+
+                    selectButton.style.display = "none";
+
+                    changeButton.style.display = "inline-block";
+
+                    startBroadcastButton.style.display = "inline-block";
+
+                    stopButton.style.display = "inline-block";
+
+                    /*
+                     * Informações reais da captura
+                     */
+
+                    updateStreamInformation();
+
+                    /*
+                     * Detecta quando o usuário usa
+                     * o botão "Stop sharing"
+                     * do próprio navegador.
+                     */
+
+                    const videoTrack = stream.getVideoTracks()[0];
+
+                    videoTrack.addEventListener("ended", () => {
+                        console.log("Screen sharing ended by browser.");
+
+                        resetPreview();
+                    });
+
+                    console.log("MediaStream:", stream);
+
+                    console.log("Video tracks:", stream.getVideoTracks());
+
+                    console.log("Audio tracks:", stream.getAudioTracks());
+
+                    if (videoTrack) {
+                        console.log("Settings:", videoTrack.getSettings());
+
+                        console.log("Capabilities:", videoTrack.getCapabilities());
+                    }
+                } catch (error) {
+                    console.error("Could not start screen capture:", error);
+                }
+            }
+
+            /*
+             * Informações reais entregues pelo navegador
+             */
+
+            function updateStreamInformation() {
+                if (!stream) return;
+
+                const videoTrack = stream.getVideoTracks()[0];
+
+                if (!videoTrack) return;
+
+                const settings = videoTrack.getSettings();
+
+                resolution.textContent = `${settings.width ?? "?"} × ${settings.height ?? "?"}`;
+
+                realFps.textContent = settings.frameRate ? `${settings.frameRate} FPS` : "Unknown";
+
+                source.textContent = settings.displaySurface ?? "Unknown";
+
+                audioStatus.textContent =
+                    stream.getAudioTracks().length > 0 ? "Enabled" : "Disabled";
+            }
+
+            /*
+             * Para somente as tracks.
+             */
+
+            function stopStream() {
+                if (!stream) return;
+
+                stream.getTracks().forEach((track) => {
+                    track.stop();
+                });
+
+                stream = null;
+            }
+
+            /*
+             * Limpa a interface.
+             */
+
+            function resetPreview() {
+                stopStream();
+
+                preview.srcObject = null;
+
+                preview.style.display = "none";
+
+                emptyState.style.display = "block";
+
+                liveBadge.style.display = "none";
+
+                streamInfo.style.display = "none";
+
+                selectButton.style.display = "inline-block";
+
+                changeButton.style.display = "none";
+
+                startBroadcastButton.style.display = "none";
+
+                stopButton.style.display = "none";
+            }
+
+            /*
+             * Eventos
+             */
+
+            selectButton.addEventListener("click", selectScreen);
+
+            changeButton.addEventListener("click", selectScreen);
+
+            stopButton.addEventListener("click", resetPreview);
+
+            startBroadcastButton.addEventListener("click", () => {
+                if (!stream) return;
+
+                /*
+                 * Aqui futuramente entra:
+                 *
+                 * RTCPeerConnection
+                 *
+                 * stream.getTracks()
+                 *       .forEach(track =>
+                 *           peerConnection.addTrack(
+                 *               track,
+                 *               stream
+                 *           )
+                 *       );
+                 */
+
+                console.log("Broadcast confirmed!", stream);
+
+                liveBadge.textContent = "LIVE";
+
+                alert("Broadcast iniciado! (teste)");
+            });
+        </script>
+    </body>
+</html>

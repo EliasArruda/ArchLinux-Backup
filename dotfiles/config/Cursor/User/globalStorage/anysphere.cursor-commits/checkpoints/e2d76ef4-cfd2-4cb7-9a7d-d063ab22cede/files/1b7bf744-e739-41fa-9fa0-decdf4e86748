@@ -1,0 +1,67 @@
+import { getHistoryBlaze } from './blazeApi.js';
+import { getAllSequences } from './db.js';
+import emitter from './websocket.js';
+import c from 'chalk';
+import { MarkovPredictor } from './predictor.js';
+
+const rounds = {};
+
+const colorsNumbered = {
+  ['0']: 'white',
+  ['1']: 'red',
+  ['2']: 'black',
+};
+
+const colorsNumberedInverted = {
+  white: '0',
+  red: '1',
+  black: '2',
+};
+
+function fmtPct(x) {
+  return `${(x * 100).toFixed(1)}%`;
+}
+
+emitter.on('newRoll', async (data) => {
+  const history = await getHistoryBlaze();
+  const last = history.slice(-4);
+
+  const predictor = new MarkovPredictor({ order: 4, laplace: 1 });
+  predictor.ingestHistory(history);
+
+  // Optional: seed with curated repeated 5-length patterns
+  const saved = getAllSequences();
+  predictor.ingestSequences(saved);
+
+  const prediction = predictor.predictBest(last, { minSampleSize: 30 });
+
+  // Only signal when we have enough samples and a clear margin.
+  if (prediction.shouldBet && prediction.confidence >= 0.15) {
+    const parsedLast = last.map((color) => colorsNumbered[color]);
+    console.log(
+      `ULTIMAS 4 JOGADAS: ${c.cyan(parsedLast.join(' '))}  (n=${prediction.sampleSize})`
+    );
+    console.log(
+      `PROXIMA (top): ${c.green(colorsNumbered[prediction.bestColor])}  ` +
+        `p=${c.cyan(fmtPct(prediction.bestProb))}  ` +
+        `margem=${c.cyan(fmtPct(prediction.confidence))}`
+    );
+
+    rounds[data.id] = prediction.bestColor;
+  }
+});
+
+emitter.on('rollComplete', (data) => {
+  const match = rounds[data.id];
+  if (!match) return;
+
+  const colorNumber = colorsNumberedInverted[data.color];
+
+  if (colorNumber === match) {
+    console.log(`${c.green('DEU BOM:')} ${c.cyan(data.color)}\n`);
+  } else if (match) {
+    console.log(`${c.red('DEU RUIM:')} ${c.cyan(data.color)}\n`);
+  }
+
+  delete rounds[data.id];
+});

@@ -1,0 +1,29 @@
+@page "/room/{RoomId}"
+
+@inject IJSRuntime JS
+@inject RoomManager RoomManager
+@inject NavigationManager Navigation
+
+@code {
+  [Parameter]
+  public string RoomId { get; set; } = string.Empty;
+
+  private RoomModel? _room;
+  private ElementReference videoElement;
+
+  protected override Task OnAfterRenderAsync(bool firstRender)
+  {
+    return base.OnAfterRenderAsync(firstRender);
+  }
+
+  protected override void OnParametersSet()
+  {
+    _room = RoomManager.GetRoom(RoomId);
+
+    if (_room is null)
+    {
+      Navigation.NavigateTo("/");
+      return;
+    }
+  }
+}

@@ -1,0 +1,29 @@
+@rendermode InteractiveAuto
+<EditForm
+    Model="Dto"
+    FormName="FormName"
+    OnValidSubmit="ValidSubmit"
+    class="flex flex-col gap-4">
+    <DataAnnotationsValidator />
+</EditForm>
+
+@code
+{
+    [Parameter]
+    public EventCallback<EditContext> ValidSubmit { get; set; }
+
+    [Parameter]
+    public object? Dto { get; set; }
+
+    [Parameter]
+    public string FormName { get; set; } = string.Empty;
+
+    [Parameter]
+    public TypeForm Type { get; set; } = TypeForm.Register;
+
+    public enum TypeForm
+    {
+        Register,
+        Login
+    }
+}

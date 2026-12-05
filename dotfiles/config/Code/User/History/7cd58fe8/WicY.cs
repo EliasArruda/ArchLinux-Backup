@@ -1,0 +1,66 @@
+using Microsoft.AspNetCore.Components;
+
+namespace AuryNotes.Web.Components.Shared.Stack;
+
+public partial class Stack
+{
+    [Parameter]
+    public RenderFragment? ChildContent { get; set; }
+
+    [Parameter(CaptureUnmatchedValues = true)]
+    public IReadOnlyDictionary<string, object>? AdditionalAttributes { get; set; }
+
+    [Parameter]
+    public string? Class { get; set; }
+
+    [Parameter]
+    public string? Gap { get; set; }
+
+    [Parameter]
+    public FlexDirection Direction { get; set; } = FlexDirection.Column;
+
+    [Parameter]
+    public StackDirection Position { get; set; } = StackDirection.Start;
+
+
+    private string? Css => CnHelper.Cn(
+        "w-full h-full flex",
+        "gap-" + Gap,
+        Class,
+
+        Direction switch
+        {
+            FlexDirection.Column => "flex-col",
+            FlexDirection.Row => "flex-row",
+            _ => null
+        },
+
+        Position switch
+        {
+            StackDirection.Start => "justify-start items-start",
+            StackDirection.Center => "justify-center items-center",
+            StackDirection.End => "justify-end items-end",
+            _ => null
+        }
+    );
+
+    public enum FlexDirection
+    {
+        Column,
+        Row
+    }
+
+    public enum StackDirection
+    {
+        Start,
+        Center,
+        End
+    }
+
+    public enum StackSpacing
+    {
+        Low,
+        Medium,
+        High
+    }
+}

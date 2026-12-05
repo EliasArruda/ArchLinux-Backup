@@ -1,0 +1,65 @@
+@page "/register"
+@inject IAuthService AuthService
+@layout AuthLayout
+@rendermode InteractiveServer
+@using Flowly.Features.Auth.Components.Form
+@using Flowly.Features.Auth.Components.Template
+@using Flowly.Features.Auth.DTOs
+@using Flowly.Shared.Components.Alert
+@using Flowly.Shared.Components.Button
+@using Flowly.Shared.Components.Stack
+<AuthTemplate>
+    @if (DisplayAlert)
+    {
+        <Alert OnClose="CloseAlert" Text="@MessageAuth" Type="AlertType" />
+    }
+
+    <FormComponent Dto="RequestDto" FormName="RegisterForm" ValidSubmit="CreateAccount">
+        <Stack Direction="Stack.StackDirection.Row" Justify="Stack.StackJustify.Between">
+            <InputTemplate Type="text" Label="First Name" @bind-Value="@RequestDto.FirstName" Placeholder="John" />
+            <InputTemplate Type="text" Label="Last Name" @bind-Value="@RequestDto.LastName" Placeholder="Doe" />
+        </Stack>
+
+        <InputTemplate Type="email" Label="Email" @bind-Value="@RequestDto.Email" Placeholder="name@gmail.com" />
+
+        <InputTemplate Type="password" Label="Password" @bind-Value="@RequestDto.Password" Placeholder="*******" />
+
+        <Button type="submit" TextWeight="Button.ButtonTextWeight.Bold" Variant="Button.ButtonVariant.Primary"
+                Size="Button.ButtonSize.Large" Icon="Lucide.ArrowRight" IconPosition="Button.ButtonIconPosition.Right"
+                Gap="Button.ButtonGap.Small" Class="font-serif tracking-wide rounded-sm hover:cursor-pointer">
+            Create Account
+        </Button>
+    </FormComponent>
+</AuthTemplate>
+
+@code
+{
+    private CreateRequestDto RequestDto { get; set; } = new();
+
+    private bool DisplayAlert { get; set; }
+    private string? MessageAuth { get; set; }
+    private Alert.AlertType AlertType { get; set; }
+
+    private async Task CreateAccount()
+    {
+        DisplayAlert = false;
+        var result = await AuthService.CreateUserAsync(RequestDto);
+        if (!result.Succeeded)
+        {
+            AlertType = Alert.AlertType.Error;
+            MessageAuth = string.Join("", result.Errors);
+            DisplayAlert = false;
+            return;
+        }
+
+        AlertType = Alert.AlertType.Success;
+        MessageAuth = "Account created successfully";
+        DisplayAlert = true;
+        RequestDto = new();
+    }
+
+    private async Task CloseAlert()
+    {
+        DisplayAlert = false;
+    }
+}

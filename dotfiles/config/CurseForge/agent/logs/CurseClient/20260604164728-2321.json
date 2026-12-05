@@ -1,0 +1,1134 @@
+{
+  "Name": "CurseClient",
+  "Process": "Curse.Agent.Host",
+  "PID": 8993,
+  "Arguments": [
+    "/tmp/.mount_cursefDSBMCe/resources/app.asar.unpacked/plugins/curse/linux/Curse.Agent.Host",
+    "--port=56601",
+    "--to-port=56621",
+    "--pid=8798",
+    "--appDataPath=/home/sukespinho/.config/CurseForge",
+    "--api-key=4b11126d-ac5f-48b1-b794-4963a6d7418e",
+    "--clientId=Overwolf"
+  ],
+  "ProcessStart": "2026-06-04T19:47:28.084131Z",
+  "Version": "1.306.1.34456",
+  "BuildDate": "2000-01-02T21:08:32Z",
+  "Start": "2026-06-04T16:47:28.6248457-03:00",
+  "Log": [
+{
+  "timestamp": "2026-06-04T16:47:28.6175025-03:00",
+  "level": "Warn",
+  "thread": 1,
+  "memory": 0.0,
+  "message": "Failed to modified BuiltInConverters: Cannot set initonly static field 'BuiltInConverters' after type 'Newtonsoft.Json.Serialization.DefaultContractResolver' is initialized."
+},
+{
+  "timestamp": "2026-06-04T16:47:28.6216157-03:00",
+  "level": "Info",
+  "thread": 1,
+  "memory": 0.0,
+  "message": "Startup Name: CurseForge, Version: 1.306.1.34456"
+},
+{
+  "timestamp": "2026-06-04T16:47:28.6246221-03:00",
+  "level": "Info",
+  "thread": 1,
+  "memory": 0.0,
+  "message": "Running Mods Agent with args: --port=56601,--to-port=56621,--pid=8798,--appDataPath=/home/sukespinho/.config/CurseForge,--clientId=Overwolf"
+},
+{
+  "timestamp": "2026-06-04T16:47:28.6248622-03:00",
+  "level": "Info",
+  "thread": 1,
+  "memory": 0.0,
+  "message": "start monitor process: 8798"
+},
+{
+  "timestamp": "2026-06-04T16:47:29.4572636-03:00",
+  "level": "Info",
+  "thread": 1,
+  "memory": 0.0,
+  "message": "Unable to load game instances from disk. No file was found at: /home/sukespinho/.config/CurseForge/agent/GameInstances/ModpackGameInstances.json"
+},
+{
+  "timestamp": "2026-06-04T16:47:29.5708623-03:00",
+  "level": "Info",
+  "thread": 1,
+  "memory": 0.0,
+  "message": "Mods Agent server started on port 56601"
+},
+{
+  "timestamp": "2026-06-04T16:47:29.6099642-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Web Socket session connected"
+},
+{
+  "timestamp": "2026-06-04T16:47:29.7380526-03:00",
+  "level": "Info",
+  "thread": 6,
+  "memory": 0.0,
+  "message": "Update simultaneous downloads '1' => '3'"
+},
+{
+  "timestamp": "2026-06-04T16:47:29.7404923-03:00",
+  "level": "Info",
+  "thread": 6,
+  "memory": 0.0,
+  "message": "UpdateOverrideLauncher"
+},
+{
+  "timestamp": "2026-06-04T16:47:29.7424516-03:00",
+  "level": "Info",
+  "thread": 6,
+  "memory": 0.0,
+  "message": "Initializing Curse Mods Agent"
+},
+{
+  "timestamp": "2026-06-04T16:47:29.7455346-03:00",
+  "level": "Info",
+  "thread": 6,
+  "memory": 0.0,
+  "message": "update client Info ''..."
+},
+{
+  "timestamp": "2026-06-04T16:47:29.7841021-03:00",
+  "level": "Info",
+  "thread": 6,
+  "memory": 0.0,
+  "message": "Network connected and internet available"
+},
+{
+  "timestamp": "2026-06-04T16:47:29.80107-03:00",
+  "level": "Info",
+  "thread": 6,
+  "memory": 0.0,
+  "message": "AddonServiceClient - CfCore Url: https://api.curseforge.com"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.1359157-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Attempt #1 of 2 on GameDatabase -> GetRemoteItems"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.1365777-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Getting Games from server"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.1938829-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Loaded 27 games from the server"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.194047-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Saving games to local cache at /home/sukespinho/.config/CurseForge/agent/gamesCache.json"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.2149124-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "[GameRepository] Completed download of cache",
+  "data": {
+    "name": "Games",
+    "elapsedTime": "74.00"
+  }
+},
+{
+  "timestamp": "2026-06-04T16:47:30.231586-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Initializing local databases..."
+},
+{
+  "timestamp": "2026-06-04T16:47:30.2330159-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Initializing SQLite database..."
+},
+{
+  "timestamp": "2026-06-04T16:47:30.2413829-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Running migrations on: /home/sukespinho/.config/CurseForge/agent/database/app.db"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.2792468-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "WAL mode enabled."
+},
+{
+  "timestamp": "2026-06-04T16:47:30.2863793-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Beginning database upgrade"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.2891009-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Checking whether journal table exists"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.2906198-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Fetching list of already executed scripts."
+},
+{
+  "timestamp": "2026-06-04T16:47:30.2947871-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "No new scripts need to be executed - completing."
+},
+{
+  "timestamp": "2026-06-04T16:47:30.2949416-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Migrations completed successfully."
+},
+{
+  "timestamp": "2026-06-04T16:47:30.2987917-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "SQLite initialized: version=3.46.1, supports_upsert=true"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.2995287-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "SQLite database initialized at: /home/sukespinho/.config/CurseForge/agent/database/app.db"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.3001725-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Recovering stale project operations..."
+},
+{
+  "timestamp": "2026-06-04T16:47:30.3439181-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "No stale project operations found."
+},
+{
+  "timestamp": "2026-06-04T16:47:30.3443627-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Initializing game instances."
+},
+{
+  "timestamp": "2026-06-04T16:47:30.3612589-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Found RegisterType on Type: 'Curse.Radium.Addons.AddonGameInstance'"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.3616837-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Found RegisterType on Type: 'Curse.Games.Minecraft.MinecraftGameInstance'"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.3620466-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Initializing game instance of type Curse.Radium.Addons.AddonGameInstance"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.3822701-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "[AddonGameInstance] LoadInstancesFromDisk loaded 0 instances"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.3823774-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Initializing game instance of type Curse.Games.Minecraft.MinecraftGameInstance"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.751982-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "[MinecraftGameInstance] LoadInstancesFromDisk loaded 5 instances"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.7627488-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Game Minecraft (Id: 432) was detected at /home/sukespinho/Documents/curseforge/minecraft/Instances/Cobblemon.gg - #1 Cobblemon Experience - Game of The Year/"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.7754083-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Initialized game Cobblemon.gg - #1 Cobblemon Experience - Game of The Year instance"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.7754502-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Game Minecraft (Id: 432) was detected at /home/sukespinho/Documents/curseforge/minecraft/Instances/Desolate Planet - A Crash Landing Remake/"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.7784987-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Initialized game Desolate Planet - A Crash Landing Remake instance"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.7785207-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Game Minecraft (Id: 432) was detected at /home/sukespinho/Documents/curseforge/minecraft/Instances/Better MC [NEOFORGE] BMC5/"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.7821687-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Initialized game Better MC [NEOFORGE] BMC5 instance"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.7821966-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Game Minecraft (Id: 432) was detected at /home/sukespinho/Documents/curseforge/minecraft/Instances/COBBLEVERSE - Pokemon Adventure [Cobblemon]/"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.7857197-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Initialized game COBBLEVERSE - Pokemon Adventure [Cobblemon] instance"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.7857357-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Game Minecraft (Id: 432) was detected at /home/sukespinho/Documents/curseforge/minecraft/Instances/Cobblemon - Poke Legends Modpack/"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.7877431-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Initialized game Cobblemon - Poke Legends Modpack instance"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.7908903-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Game instances initialization completed. Operation took 446 ms"
+},
+{
+  "timestamp": "2026-06-04T16:47:30.7914804-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Initializing Modpack instances."
+},
+{
+  "timestamp": "2026-06-04T16:47:30.7941665-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Attempt #1 of 3 on InstalledAddonDatabase -> GetAddons"
+},
+{
+  "timestamp": "2026-06-04T16:47:31.1813653-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Running startup game detection"
+},
+{
+  "timestamp": "2026-06-04T16:47:31.1831761-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Performing quick game detection for 27 games..."
+},
+{
+  "timestamp": "2026-06-04T16:47:31.1909298-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Completed startup game detection. We have a total of 5 detected game instances. Operation took 9 ms"
+},
+{
+  "timestamp": "2026-06-04T16:47:31.1920684-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Validating Minecraft installation"
+},
+{
+  "timestamp": "2026-06-04T16:47:31.1944271-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "/home/sukespinho/Documents/curseforge/minecraft/Install/minecraft-launcher found."
+},
+{
+  "timestamp": "2026-06-04T16:47:31.1968767-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Setting file watcher on instance directory /home/sukespinho/Documents/curseforge/minecraft/Instances"
+},
+{
+  "timestamp": "2026-06-04T16:47:31.4840715-03:00",
+  "level": "Info",
+  "thread": 6,
+  "memory": 0.0,
+  "message": "[ModLoaderRepository] Completed download of cache",
+  "data": {
+    "name": "Minecraft Modloaders",
+    "elapsedTime": "165.00"
+  }
+},
+{
+  "timestamp": "2026-06-04T16:47:31.5409202-03:00",
+  "level": "Info",
+  "thread": 6,
+  "memory": 0.0,
+  "message": "[MinecraftVersionDatabase] Completed download of cache",
+  "data": {
+    "name": "Minecraft Versions",
+    "elapsedTime": "20.00"
+  }
+},
+{
+  "timestamp": "2026-06-04T16:47:31.8029255-03:00",
+  "level": "Info",
+  "thread": 6,
+  "memory": 0.0,
+  "message": "Refreshing Minecraft instances list"
+},
+{
+  "timestamp": "2026-06-04T16:47:31.8033494-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Initializing tasks"
+},
+{
+  "timestamp": "2026-06-04T16:47:31.8038748-03:00",
+  "level": "Info",
+  "thread": 12,
+  "memory": 0.0,
+  "message": "Resolving Minecraft instances list from /home/sukespinho/Documents/curseforge/minecraft/Instances"
+},
+{
+  "timestamp": "2026-06-04T16:47:31.8039594-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Initializing Periodic Tasks"
+},
+{
+  "timestamp": "2026-06-04T16:47:31.804495-03:00",
+  "level": "Info",
+  "thread": 12,
+  "memory": 0.0,
+  "message": "Skipping existing minecraft game instance at /home/sukespinho/Documents/curseforge/minecraft/Instances/Better MC [NEOFORGE] BMC5"
+},
+{
+  "timestamp": "2026-06-04T16:47:31.804529-03:00",
+  "level": "Info",
+  "thread": 12,
+  "memory": 0.0,
+  "message": "Skipping existing minecraft game instance at /home/sukespinho/Documents/curseforge/minecraft/Instances/Cobblemon - Poke Legends Modpack"
+},
+{
+  "timestamp": "2026-06-04T16:47:31.8045519-03:00",
+  "level": "Info",
+  "thread": 12,
+  "memory": 0.0,
+  "message": "Skipping existing minecraft game instance at /home/sukespinho/Documents/curseforge/minecraft/Instances/COBBLEVERSE - Pokemon Adventure [Cobblemon]"
+},
+{
+  "timestamp": "2026-06-04T16:47:31.804571-03:00",
+  "level": "Info",
+  "thread": 12,
+  "memory": 0.0,
+  "message": "Skipping existing minecraft game instance at /home/sukespinho/Documents/curseforge/minecraft/Instances/Desolate Planet - A Crash Landing Remake"
+},
+{
+  "timestamp": "2026-06-04T16:47:31.8045913-03:00",
+  "level": "Info",
+  "thread": 12,
+  "memory": 0.0,
+  "message": "Skipping existing minecraft game instance at /home/sukespinho/Documents/curseforge/minecraft/Instances/Cobblemon.gg - #1 Cobblemon Experience - Game of The Year"
+},
+{
+  "timestamp": "2026-06-04T16:47:31.9478704-03:00",
+  "level": "Info",
+  "thread": 14,
+  "memory": 0.0,
+  "message": "Validating Minecraft installation"
+},
+{
+  "timestamp": "2026-06-04T16:47:31.9478979-03:00",
+  "level": "Info",
+  "thread": 14,
+  "memory": 0.0,
+  "message": "/home/sukespinho/Documents/curseforge/minecraft/Install/minecraft-launcher found."
+},
+{
+  "timestamp": "2026-06-04T16:47:31.9491298-03:00",
+  "level": "Info",
+  "thread": 14,
+  "memory": 0.0,
+  "message": "Validating Minecraft installation"
+},
+{
+  "timestamp": "2026-06-04T16:47:31.9491485-03:00",
+  "level": "Info",
+  "thread": 14,
+  "memory": 0.0,
+  "message": "/home/sukespinho/Documents/curseforge/minecraft/Install/minecraft-launcher found."
+},
+{
+  "timestamp": "2026-06-04T16:47:32.5656686-03:00",
+  "level": "Info",
+  "thread": 12,
+  "memory": 0.0,
+  "message": "Validating Minecraft installation"
+},
+{
+  "timestamp": "2026-06-04T16:47:32.5656991-03:00",
+  "level": "Info",
+  "thread": 12,
+  "memory": 0.0,
+  "message": "/home/sukespinho/Documents/curseforge/minecraft/Install/minecraft-launcher found."
+},
+{
+  "timestamp": "2026-06-04T16:47:32.601632-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Getting modpacks for game 432"
+},
+{
+  "timestamp": "2026-06-04T16:47:32.6217207-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Validating Minecraft installation"
+},
+{
+  "timestamp": "2026-06-04T16:47:32.621739-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "/home/sukespinho/Documents/curseforge/minecraft/Install/minecraft-launcher found."
+},
+{
+  "timestamp": "2026-06-04T16:47:35.6779983-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Network availability has changed. Checking connection"
+},
+{
+  "timestamp": "2026-06-04T16:47:35.6918301-03:00",
+  "level": "Info",
+  "thread": 10,
+  "memory": 0.0,
+  "message": "Network connected and internet available"
+},
+{
+  "timestamp": "2026-06-04T16:48:06.498114-03:00",
+  "level": "Error",
+  "thread": 18,
+  "memory": 0.0,
+  "error": {
+    "message": "Could not find file '/home/sukespinho/Documents/curseforge/minecraft/Instances/COBBLEVERSE - Pokemon Adventure [Cobblemon]/config/xaero/lib/profiles/cobbleverse.cfg.backup0'.",
+    "type": "System.IO.FileNotFoundException",
+    "stack": [
+      "System.IO.FileSystem.GetAttributes(String)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher.DetermineChangeFileContext(String,String)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher+<>c__DisplayClass19_0.<OnInstanceFileRenamed>b__0()",
+      "Curse.Common.Threading.SerialQueue+<>c__DisplayClass3_0.<Enqueue>b__0()",
+      "Curse.Common.Threading.SerialQueue+<>c__DisplayClass4_0`1.<Enqueue>b__0(Task)",
+      "System.Threading.Tasks.ContinuationResultTaskFromTask`1.InnerInvoke()",
+      "System.Threading.ExecutionContext.RunInternal(ExecutionContext,ContextCallback,Object)",
+      "System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task&,Thread)",
+      "System.Threading.Tasks.TaskContinuation.InlineIfPossibleOrElseQueue(Task,Boolean)",
+      "System.Threading.Tasks.Task.ContinueWithCore(Task,TaskScheduler,CancellationToken,TaskContinuationOptions)",
+      "System.Threading.Tasks.Task.ContinueWith[TResult](Func`2,TaskScheduler,CancellationToken,TaskContinuationOptions)",
+      "System.Threading.Tasks.Task.ContinueWith[TResult](Func`2,TaskContinuationOptions)",
+      "Curse.Common.Threading.SerialQueue.Enqueue[T](Func`1)",
+      "Curse.Common.Threading.SerialQueue.Enqueue(Action)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher+<OnInstanceFileRenamed>d__19.MoveNext()",
+      "System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine&)",
+      "System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start[TStateMachine](TStateMachine&)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher.OnInstanceFileRenamed(Object,RenamedEventArgs)",
+      "System.IO.FileSystemWatcher.OnRenamed(RenamedEventArgs)",
+      "System.IO.FileSystemWatcher.NotifyRenameEventArgs(WatcherChangeTypes,ReadOnlySpan`1,ReadOnlySpan`1)",
+      "System.IO.FileSystemWatcher+RunningInstance.ProcessEvent(NotifyEvent,ReadOnlySpan`1&,WatchedDirectory&,UInt32&)",
+      "System.IO.FileSystemWatcher+RunningInstance.ProcessEvents()",
+      "System.IO.FileSystemWatcher+RunningInstance+<>c.<Start>b__14_0(Object)",
+      "System.Threading.Thread+StartHelper.RunWorker()",
+      "System.Threading.Thread+StartHelper.Callback(Object)",
+      "System.Threading.ExecutionContext.RunInternal(ExecutionContext,ContextCallback,Object)",
+      "System.Threading.Thread+StartHelper.Run()",
+      "System.Threading.Thread.StartCallback()"
+    ]
+  }
+},
+{
+  "timestamp": "2026-06-04T16:48:07.6044902-03:00",
+  "level": "Error",
+  "thread": 18,
+  "memory": 0.0,
+  "error": {
+    "message": "Could not find file '/home/sukespinho/Documents/curseforge/minecraft/Instances/COBBLEVERSE - Pokemon Adventure [Cobblemon]/config/xaero/world-map/server_profiles/cobbleverse.cfg.backup0'.",
+    "type": "System.IO.FileNotFoundException",
+    "stack": [
+      "System.IO.FileSystem.GetAttributes(String)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher.DetermineChangeFileContext(String,String)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher+<>c__DisplayClass19_0.<OnInstanceFileRenamed>b__0()",
+      "Curse.Common.Threading.SerialQueue+<>c__DisplayClass3_0.<Enqueue>b__0()",
+      "Curse.Common.Threading.SerialQueue+<>c__DisplayClass4_0`1.<Enqueue>b__0(Task)",
+      "System.Threading.Tasks.ContinuationResultTaskFromTask`1.InnerInvoke()",
+      "System.Threading.ExecutionContext.RunInternal(ExecutionContext,ContextCallback,Object)",
+      "System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task&,Thread)",
+      "System.Threading.Tasks.TaskContinuation.InlineIfPossibleOrElseQueue(Task,Boolean)",
+      "System.Threading.Tasks.Task.ContinueWithCore(Task,TaskScheduler,CancellationToken,TaskContinuationOptions)",
+      "System.Threading.Tasks.Task.ContinueWith[TResult](Func`2,TaskScheduler,CancellationToken,TaskContinuationOptions)",
+      "System.Threading.Tasks.Task.ContinueWith[TResult](Func`2,TaskContinuationOptions)",
+      "Curse.Common.Threading.SerialQueue.Enqueue[T](Func`1)",
+      "Curse.Common.Threading.SerialQueue.Enqueue(Action)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher+<OnInstanceFileRenamed>d__19.MoveNext()",
+      "System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine&)",
+      "System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start[TStateMachine](TStateMachine&)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher.OnInstanceFileRenamed(Object,RenamedEventArgs)",
+      "System.IO.FileSystemWatcher.OnRenamed(RenamedEventArgs)",
+      "System.IO.FileSystemWatcher.NotifyRenameEventArgs(WatcherChangeTypes,ReadOnlySpan`1,ReadOnlySpan`1)",
+      "System.IO.FileSystemWatcher+RunningInstance.ProcessEvent(NotifyEvent,ReadOnlySpan`1&,WatchedDirectory&,UInt32&)",
+      "System.IO.FileSystemWatcher+RunningInstance.ProcessEvents()",
+      "System.IO.FileSystemWatcher+RunningInstance+<>c.<Start>b__14_0(Object)",
+      "System.Threading.Thread+StartHelper.RunWorker()",
+      "System.Threading.Thread+StartHelper.Callback(Object)",
+      "System.Threading.ExecutionContext.RunInternal(ExecutionContext,ContextCallback,Object)",
+      "System.Threading.Thread+StartHelper.Run()",
+      "System.Threading.Thread.StartCallback()"
+    ]
+  }
+},
+{
+  "timestamp": "2026-06-04T16:48:07.6050309-03:00",
+  "level": "Error",
+  "thread": 18,
+  "memory": 0.0,
+  "error": {
+    "message": "Could not find file '/home/sukespinho/Documents/curseforge/minecraft/Instances/COBBLEVERSE - Pokemon Adventure [Cobblemon]/config/xaero/world-map/client.cfg.backup0'.",
+    "type": "System.IO.FileNotFoundException",
+    "stack": [
+      "System.IO.FileSystem.GetAttributes(String)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher.DetermineChangeFileContext(String,String)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher+<>c__DisplayClass19_0.<OnInstanceFileRenamed>b__0()",
+      "Curse.Common.Threading.SerialQueue+<>c__DisplayClass3_0.<Enqueue>b__0()",
+      "Curse.Common.Threading.SerialQueue+<>c__DisplayClass4_0`1.<Enqueue>b__0(Task)",
+      "System.Threading.Tasks.ContinuationResultTaskFromTask`1.InnerInvoke()",
+      "System.Threading.ExecutionContext.RunInternal(ExecutionContext,ContextCallback,Object)",
+      "System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task&,Thread)",
+      "System.Threading.Tasks.TaskContinuation.InlineIfPossibleOrElseQueue(Task,Boolean)",
+      "System.Threading.Tasks.Task.ContinueWithCore(Task,TaskScheduler,CancellationToken,TaskContinuationOptions)",
+      "System.Threading.Tasks.Task.ContinueWith[TResult](Func`2,TaskScheduler,CancellationToken,TaskContinuationOptions)",
+      "System.Threading.Tasks.Task.ContinueWith[TResult](Func`2,TaskContinuationOptions)",
+      "Curse.Common.Threading.SerialQueue.Enqueue[T](Func`1)",
+      "Curse.Common.Threading.SerialQueue.Enqueue(Action)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher+<OnInstanceFileRenamed>d__19.MoveNext()",
+      "System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine&)",
+      "System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start[TStateMachine](TStateMachine&)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher.OnInstanceFileRenamed(Object,RenamedEventArgs)",
+      "System.IO.FileSystemWatcher.OnRenamed(RenamedEventArgs)",
+      "System.IO.FileSystemWatcher.NotifyRenameEventArgs(WatcherChangeTypes,ReadOnlySpan`1,ReadOnlySpan`1)",
+      "System.IO.FileSystemWatcher+RunningInstance.ProcessEvent(NotifyEvent,ReadOnlySpan`1&,WatchedDirectory&,UInt32&)",
+      "System.IO.FileSystemWatcher+RunningInstance.ProcessEvents()",
+      "System.IO.FileSystemWatcher+RunningInstance+<>c.<Start>b__14_0(Object)",
+      "System.Threading.Thread+StartHelper.RunWorker()",
+      "System.Threading.Thread+StartHelper.Callback(Object)",
+      "System.Threading.ExecutionContext.RunInternal(ExecutionContext,ContextCallback,Object)",
+      "System.Threading.Thread+StartHelper.Run()",
+      "System.Threading.Thread.StartCallback()"
+    ]
+  }
+},
+{
+  "timestamp": "2026-06-04T16:48:07.6054851-03:00",
+  "level": "Error",
+  "thread": 18,
+  "memory": 0.0,
+  "error": {
+    "message": "Could not find file '/home/sukespinho/Documents/curseforge/minecraft/Instances/COBBLEVERSE - Pokemon Adventure [Cobblemon]/config/xaero/world-map/profiles/cobbleverse.cfg.backup0'.",
+    "type": "System.IO.FileNotFoundException",
+    "stack": [
+      "System.IO.FileSystem.GetAttributes(String)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher.DetermineChangeFileContext(String,String)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher+<>c__DisplayClass19_0.<OnInstanceFileRenamed>b__0()",
+      "Curse.Common.Threading.SerialQueue+<>c__DisplayClass3_0.<Enqueue>b__0()",
+      "Curse.Common.Threading.SerialQueue+<>c__DisplayClass4_0`1.<Enqueue>b__0(Task)",
+      "System.Threading.Tasks.ContinuationResultTaskFromTask`1.InnerInvoke()",
+      "System.Threading.ExecutionContext.RunInternal(ExecutionContext,ContextCallback,Object)",
+      "System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task&,Thread)",
+      "System.Threading.Tasks.TaskContinuation.InlineIfPossibleOrElseQueue(Task,Boolean)",
+      "System.Threading.Tasks.Task.ContinueWithCore(Task,TaskScheduler,CancellationToken,TaskContinuationOptions)",
+      "System.Threading.Tasks.Task.ContinueWith[TResult](Func`2,TaskScheduler,CancellationToken,TaskContinuationOptions)",
+      "System.Threading.Tasks.Task.ContinueWith[TResult](Func`2,TaskContinuationOptions)",
+      "Curse.Common.Threading.SerialQueue.Enqueue[T](Func`1)",
+      "Curse.Common.Threading.SerialQueue.Enqueue(Action)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher+<OnInstanceFileRenamed>d__19.MoveNext()",
+      "System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine&)",
+      "System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start[TStateMachine](TStateMachine&)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher.OnInstanceFileRenamed(Object,RenamedEventArgs)",
+      "System.IO.FileSystemWatcher.OnRenamed(RenamedEventArgs)",
+      "System.IO.FileSystemWatcher.NotifyRenameEventArgs(WatcherChangeTypes,ReadOnlySpan`1,ReadOnlySpan`1)",
+      "System.IO.FileSystemWatcher+RunningInstance.ProcessEvent(NotifyEvent,ReadOnlySpan`1&,WatchedDirectory&,UInt32&)",
+      "System.IO.FileSystemWatcher+RunningInstance.ProcessEvents()",
+      "System.IO.FileSystemWatcher+RunningInstance+<>c.<Start>b__14_0(Object)",
+      "System.Threading.Thread+StartHelper.RunWorker()",
+      "System.Threading.Thread+StartHelper.Callback(Object)",
+      "System.Threading.ExecutionContext.RunInternal(ExecutionContext,ContextCallback,Object)",
+      "System.Threading.Thread+StartHelper.Run()",
+      "System.Threading.Thread.StartCallback()"
+    ]
+  }
+},
+{
+  "timestamp": "2026-06-04T16:48:07.8887375-03:00",
+  "level": "Info",
+  "thread": 19,
+  "memory": 0.0,
+  "message": "[MinecraftGameInstance] GameInstance.SaveInstancesToDisk: Saving MinecraftGameInstance DB with 5 items"
+},
+{
+  "timestamp": "2026-06-04T16:48:09.4252961-03:00",
+  "level": "Info",
+  "thread": 19,
+  "memory": 0.0,
+  "message": "[MinecraftGameInstance] GameInstance.SaveInstancesToDisk: Saved MinecraftGameInstance DB, which took 1536ms"
+},
+{
+  "timestamp": "2026-06-04T16:48:11.7145472-03:00",
+  "level": "Info",
+  "thread": 17,
+  "memory": 0.0,
+  "message": "Network availability has changed. Checking connection"
+},
+{
+  "timestamp": "2026-06-04T16:48:11.7290651-03:00",
+  "level": "Info",
+  "thread": 17,
+  "memory": 0.0,
+  "message": "Network connected and internet available"
+},
+{
+  "timestamp": "2026-06-04T16:48:45.00923-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "[MinecraftGameInstance] GameInstance.SaveInstancesToDisk: Saving MinecraftGameInstance DB with 5 items"
+},
+{
+  "timestamp": "2026-06-04T16:48:46.8148412-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "[MinecraftGameInstance] GameInstance.SaveInstancesToDisk: Saved MinecraftGameInstance DB, which took 1805ms"
+},
+{
+  "timestamp": "2026-06-04T16:48:47.3525081-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Network availability has changed. Checking connection"
+},
+{
+  "timestamp": "2026-06-04T16:48:47.367506-03:00",
+  "level": "Info",
+  "thread": 8,
+  "memory": 0.0,
+  "message": "Network connected and internet available"
+},
+{
+  "timestamp": "2026-06-04T16:49:03.778892-03:00",
+  "level": "Info",
+  "thread": 16,
+  "memory": 0.0,
+  "message": "[MinecraftGameInstance] GameInstance.SaveInstancesToDisk: Saving MinecraftGameInstance DB with 5 items"
+},
+{
+  "timestamp": "2026-06-04T16:49:05.5327719-03:00",
+  "level": "Info",
+  "thread": 16,
+  "memory": 0.0,
+  "message": "[MinecraftGameInstance] GameInstance.SaveInstancesToDisk: Saved MinecraftGameInstance DB, which took 1753ms"
+},
+{
+  "timestamp": "2026-06-04T16:49:22.9873722-03:00",
+  "level": "Info",
+  "thread": 16,
+  "memory": 0.0,
+  "message": "Network availability has changed. Checking connection"
+},
+{
+  "timestamp": "2026-06-04T16:49:23.0024801-03:00",
+  "level": "Info",
+  "thread": 16,
+  "memory": 0.0,
+  "message": "Network connected and internet available"
+},
+{
+  "timestamp": "2026-06-04T16:49:44.4338462-03:00",
+  "level": "Error",
+  "thread": 18,
+  "memory": 0.0,
+  "error": {
+    "message": "Could not find file '/home/sukespinho/Documents/curseforge/minecraft/Instances/Cobblemon - Poke Legends Modpack/xaero/minimap/Multiplayer_mc.poke-legends.com/dim%minecraft$resource/mw$default_1.txt.backup0'.",
+    "type": "System.IO.FileNotFoundException",
+    "stack": [
+      "System.IO.FileSystem.GetAttributes(String)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher.DetermineChangeFileContext(String,String)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher+<>c__DisplayClass19_0.<OnInstanceFileRenamed>b__0()",
+      "Curse.Common.Threading.SerialQueue+<>c__DisplayClass3_0.<Enqueue>b__0()",
+      "Curse.Common.Threading.SerialQueue+<>c__DisplayClass4_0`1.<Enqueue>b__0(Task)",
+      "System.Threading.Tasks.ContinuationResultTaskFromTask`1.InnerInvoke()",
+      "System.Threading.ExecutionContext.RunInternal(ExecutionContext,ContextCallback,Object)",
+      "System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task&,Thread)",
+      "System.Threading.Tasks.TaskContinuation.InlineIfPossibleOrElseQueue(Task,Boolean)",
+      "System.Threading.Tasks.Task.ContinueWith[TResult](Func`2,TaskContinuationOptions)",
+      "Curse.Common.Threading.SerialQueue.Enqueue[T](Func`1)",
+      "Curse.Common.Threading.SerialQueue.Enqueue(Action)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher+<OnInstanceFileRenamed>d__19.MoveNext()",
+      "System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine&)",
+      "System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start[TStateMachine](TStateMachine&)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher.OnInstanceFileRenamed(Object,RenamedEventArgs)",
+      "System.IO.FileSystemWatcher.OnRenamed(RenamedEventArgs)",
+      "System.IO.FileSystemWatcher.NotifyRenameEventArgs(WatcherChangeTypes,ReadOnlySpan`1,ReadOnlySpan`1)",
+      "System.IO.FileSystemWatcher+RunningInstance.ProcessEvent(NotifyEvent,ReadOnlySpan`1&,WatchedDirectory&,UInt32&)",
+      "System.IO.FileSystemWatcher+RunningInstance.ProcessEvents()",
+      "System.IO.FileSystemWatcher+RunningInstance+<>c.<Start>b__14_0(Object)",
+      "System.Threading.Thread+StartHelper.RunWorker()",
+      "System.Threading.Thread+StartHelper.Callback(Object)",
+      "System.Threading.ExecutionContext.RunInternal(ExecutionContext,ContextCallback,Object)",
+      "System.Threading.Thread+StartHelper.Run()",
+      "System.Threading.Thread.StartCallback()"
+    ]
+  }
+},
+{
+  "timestamp": "2026-06-04T16:49:44.4343187-03:00",
+  "level": "Error",
+  "thread": 18,
+  "memory": 0.0,
+  "error": {
+    "message": "Could not find file '/home/sukespinho/Documents/curseforge/minecraft/Instances/Cobblemon - Poke Legends Modpack/xaero/minimap/Multiplayer_mc.poke-legends.com/dim%-1/mw$default_1.txt.backup0'.",
+    "type": "System.IO.FileNotFoundException",
+    "stack": [
+      "System.IO.FileSystem.GetAttributes(String)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher.DetermineChangeFileContext(String,String)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher+<>c__DisplayClass19_0.<OnInstanceFileRenamed>b__0()",
+      "Curse.Common.Threading.SerialQueue+<>c__DisplayClass3_0.<Enqueue>b__0()",
+      "Curse.Common.Threading.SerialQueue+<>c__DisplayClass4_0`1.<Enqueue>b__0(Task)",
+      "System.Threading.Tasks.ContinuationResultTaskFromTask`1.InnerInvoke()",
+      "System.Threading.ExecutionContext.RunInternal(ExecutionContext,ContextCallback,Object)",
+      "System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task&,Thread)",
+      "System.Threading.Tasks.TaskContinuation.InlineIfPossibleOrElseQueue(Task,Boolean)",
+      "System.Threading.Tasks.Task.ContinueWith[TResult](Func`2,TaskContinuationOptions)",
+      "Curse.Common.Threading.SerialQueue.Enqueue[T](Func`1)",
+      "Curse.Common.Threading.SerialQueue.Enqueue(Action)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher+<OnInstanceFileRenamed>d__19.MoveNext()",
+      "System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine&)",
+      "System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start[TStateMachine](TStateMachine&)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher.OnInstanceFileRenamed(Object,RenamedEventArgs)",
+      "System.IO.FileSystemWatcher.OnRenamed(RenamedEventArgs)",
+      "System.IO.FileSystemWatcher.NotifyRenameEventArgs(WatcherChangeTypes,ReadOnlySpan`1,ReadOnlySpan`1)",
+      "System.IO.FileSystemWatcher+RunningInstance.ProcessEvent(NotifyEvent,ReadOnlySpan`1&,WatchedDirectory&,UInt32&)",
+      "System.IO.FileSystemWatcher+RunningInstance.ProcessEvents()",
+      "System.IO.FileSystemWatcher+RunningInstance+<>c.<Start>b__14_0(Object)",
+      "System.Threading.Thread+StartHelper.RunWorker()",
+      "System.Threading.Thread+StartHelper.Callback(Object)",
+      "System.Threading.ExecutionContext.RunInternal(ExecutionContext,ContextCallback,Object)",
+      "System.Threading.Thread+StartHelper.Run()",
+      "System.Threading.Thread.StartCallback()"
+    ]
+  }
+},
+{
+  "timestamp": "2026-06-04T16:49:47.1722878-03:00",
+  "level": "Error",
+  "thread": 18,
+  "memory": 0.0,
+  "error": {
+    "message": "Could not find file '/home/sukespinho/Documents/curseforge/minecraft/Instances/Cobblemon - Poke Legends Modpack/xaero/world-map/Multiplayer_mc.poke-legends.com/null/mw$default/0_0.zip.backup0'.",
+    "type": "System.IO.FileNotFoundException",
+    "stack": [
+      "System.IO.FileSystem.GetAttributes(String)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher.DetermineChangeFileContext(String,String)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher+<>c__DisplayClass19_0.<OnInstanceFileRenamed>b__0()",
+      "Curse.Common.Threading.SerialQueue+<>c__DisplayClass3_0.<Enqueue>b__0()",
+      "Curse.Common.Threading.SerialQueue+<>c__DisplayClass4_0`1.<Enqueue>b__0(Task)",
+      "System.Threading.Tasks.ContinuationResultTaskFromTask`1.InnerInvoke()",
+      "System.Threading.ExecutionContext.RunInternal(ExecutionContext,ContextCallback,Object)",
+      "System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task&,Thread)",
+      "System.Threading.Tasks.TaskContinuation.InlineIfPossibleOrElseQueue(Task,Boolean)",
+      "System.Threading.Tasks.Task.ContinueWith[TResult](Func`2,TaskContinuationOptions)",
+      "Curse.Common.Threading.SerialQueue.Enqueue[T](Func`1)",
+      "Curse.Common.Threading.SerialQueue.Enqueue(Action)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher+<OnInstanceFileRenamed>d__19.MoveNext()",
+      "System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[TStateMachine](TStateMachine&)",
+      "System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start[TStateMachine](TStateMachine&)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher.OnInstanceFileRenamed(Object,RenamedEventArgs)",
+      "System.IO.FileSystemWatcher.OnRenamed(RenamedEventArgs)",
+      "System.IO.FileSystemWatcher.NotifyRenameEventArgs(WatcherChangeTypes,ReadOnlySpan`1,ReadOnlySpan`1)",
+      "System.IO.FileSystemWatcher+RunningInstance.ProcessEvent(NotifyEvent,ReadOnlySpan`1&,WatchedDirectory&,UInt32&)",
+      "System.IO.FileSystemWatcher+RunningInstance.ProcessEvents()",
+      "System.IO.FileSystemWatcher+RunningInstance+<>c.<Start>b__14_0(Object)",
+      "System.Threading.Thread+StartHelper.RunWorker()",
+      "System.Threading.Thread+StartHelper.Callback(Object)",
+      "System.Threading.ExecutionContext.RunInternal(ExecutionContext,ContextCallback,Object)",
+      "System.Threading.Thread+StartHelper.Run()",
+      "System.Threading.Thread.StartCallback()"
+    ]
+  }
+},
+{
+  "timestamp": "2026-06-04T16:49:58.6212447-03:00",
+  "level": "Info",
+  "thread": 13,
+  "memory": 0.0,
+  "message": "Network availability has changed. Checking connection"
+},
+{
+  "timestamp": "2026-06-04T16:49:58.6354467-03:00",
+  "level": "Info",
+  "thread": 13,
+  "memory": 0.0,
+  "message": "Network connected and internet available"
+},
+{
+  "timestamp": "2026-06-04T16:50:00.8379587-03:00",
+  "level": "Error",
+  "thread": 18,
+  "memory": 0.0,
+  "error": {
+    "message": "Could not find file '/home/sukespinho/Documents/curseforge/minecraft/Instances/Cobblemon - Poke Legends Modpack/xaero/minimap/Multiplayer_mc.poke-legends.com/dim%0/mw$default_1.txt.backup0'.",
+    "type": "System.IO.FileNotFoundException",
+    "stack": [
+      "System.IO.FileSystem.GetAttributes(String)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher.DetermineChangeFileContext(String,String)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher+<>c__DisplayClass19_0.<OnInstanceFileRenamed>b__0()",
+      "Curse.Common.Threading.SerialQueue+<>c__DisplayClass3_0.<Enqueue>b__0()",
+      "Curse.Common.Threading.SerialQueue+<>c__DisplayClass4_0`1.<Enqueue>b__0(Task)",
+      "System.Threading.Tasks.ContinuationResultTaskFromTask`1.InnerInvoke()",
+      "System.Threading.ExecutionContext.RunInternal(ExecutionContext,ContextCallback,Object)",
+      "System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task&,Thread)",
+      "System.Threading.Tasks.TaskContinuation.InlineIfPossibleOrElseQueue(Task,Boolean)",
+      "System.Threading.Tasks.Task.ContinueWith[TResult](Func`2,TaskContinuationOptions)",
+      "Curse.Common.Threading.SerialQueue.Enqueue[T](Func`1)",
+      "Curse.Common.Threading.SerialQueue.Enqueue(Action)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher+<OnInstanceFileRenamed>d__19.MoveNext()",
+      "System.IO.FileSystemWatcher.NotifyRenameEventArgs(WatcherChangeTypes,ReadOnlySpan`1,ReadOnlySpan`1)",
+      "System.IO.FileSystemWatcher+RunningInstance.ProcessEvent(NotifyEvent,ReadOnlySpan`1&,WatchedDirectory&,UInt32&)",
+      "System.IO.FileSystemWatcher+RunningInstance.ProcessEvents()",
+      "System.IO.FileSystemWatcher+RunningInstance+<>c.<Start>b__14_0(Object)",
+      "System.Threading.Thread+StartHelper.RunWorker()",
+      "System.Threading.Thread+StartHelper.Callback(Object)",
+      "System.Threading.ExecutionContext.RunInternal(ExecutionContext,ContextCallback,Object)",
+      "System.Threading.Thread+StartHelper.Run()",
+      "System.Threading.Thread.StartCallback()"
+    ]
+  }
+},
+{
+  "timestamp": "2026-06-04T16:50:00.83839-03:00",
+  "level": "Error",
+  "thread": 18,
+  "memory": 0.0,
+  "error": {
+    "message": "Could not find file '/home/sukespinho/Documents/curseforge/minecraft/Instances/Cobblemon - Poke Legends Modpack/xaero/minimap/Multiplayer_mc.poke-legends.com/dim%minecraft$resource/mw$default_1.txt.backup0'.",
+    "type": "System.IO.FileNotFoundException",
+    "stack": [
+      "System.IO.FileSystem.GetAttributes(String)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher.DetermineChangeFileContext(String,String)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher+<>c__DisplayClass19_0.<OnInstanceFileRenamed>b__0()",
+      "Curse.Common.Threading.SerialQueue+<>c__DisplayClass3_0.<Enqueue>b__0()",
+      "Curse.Common.Threading.SerialQueue+<>c__DisplayClass4_0`1.<Enqueue>b__0(Task)",
+      "System.Threading.Tasks.ContinuationResultTaskFromTask`1.InnerInvoke()",
+      "System.Threading.ExecutionContext.RunInternal(ExecutionContext,ContextCallback,Object)",
+      "System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task&,Thread)",
+      "System.Threading.Tasks.TaskContinuation.InlineIfPossibleOrElseQueue(Task,Boolean)",
+      "System.Threading.Tasks.Task.ContinueWith[TResult](Func`2,TaskContinuationOptions)",
+      "Curse.Common.Threading.SerialQueue.Enqueue[T](Func`1)",
+      "Curse.Common.Threading.SerialQueue.Enqueue(Action)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher+<OnInstanceFileRenamed>d__19.MoveNext()",
+      "System.IO.FileSystemWatcher.NotifyRenameEventArgs(WatcherChangeTypes,ReadOnlySpan`1,ReadOnlySpan`1)",
+      "System.IO.FileSystemWatcher+RunningInstance.ProcessEvent(NotifyEvent,ReadOnlySpan`1&,WatchedDirectory&,UInt32&)",
+      "System.IO.FileSystemWatcher+RunningInstance.ProcessEvents()",
+      "System.IO.FileSystemWatcher+RunningInstance+<>c.<Start>b__14_0(Object)",
+      "System.Threading.Thread+StartHelper.RunWorker()",
+      "System.Threading.Thread+StartHelper.Callback(Object)",
+      "System.Threading.ExecutionContext.RunInternal(ExecutionContext,ContextCallback,Object)",
+      "System.Threading.Thread+StartHelper.Run()",
+      "System.Threading.Thread.StartCallback()"
+    ]
+  }
+},
+{
+  "timestamp": "2026-06-04T16:50:00.8386984-03:00",
+  "level": "Error",
+  "thread": 18,
+  "memory": 0.0,
+  "error": {
+    "message": "Could not find file '/home/sukespinho/Documents/curseforge/minecraft/Instances/Cobblemon - Poke Legends Modpack/xaero/minimap/Multiplayer_mc.poke-legends.com/dim%-1/mw$default_1.txt.backup0'.",
+    "type": "System.IO.FileNotFoundException",
+    "stack": [
+      "System.IO.FileSystem.GetAttributes(String)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher.DetermineChangeFileContext(String,String)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher+<>c__DisplayClass19_0.<OnInstanceFileRenamed>b__0()",
+      "Curse.Common.Threading.SerialQueue+<>c__DisplayClass3_0.<Enqueue>b__0()",
+      "Curse.Common.Threading.SerialQueue+<>c__DisplayClass4_0`1.<Enqueue>b__0(Task)",
+      "System.Threading.Tasks.ContinuationResultTaskFromTask`1.InnerInvoke()",
+      "System.Threading.ExecutionContext.RunInternal(ExecutionContext,ContextCallback,Object)",
+      "System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task&,Thread)",
+      "System.Threading.Tasks.TaskContinuation.InlineIfPossibleOrElseQueue(Task,Boolean)",
+      "System.Threading.Tasks.Task.ContinueWith[TResult](Func`2,TaskContinuationOptions)",
+      "Curse.Common.Threading.SerialQueue.Enqueue[T](Func`1)",
+      "Curse.Common.Threading.SerialQueue.Enqueue(Action)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher+<OnInstanceFileRenamed>d__19.MoveNext()",
+      "System.IO.FileSystemWatcher.NotifyRenameEventArgs(WatcherChangeTypes,ReadOnlySpan`1,ReadOnlySpan`1)",
+      "System.IO.FileSystemWatcher+RunningInstance.ProcessEvent(NotifyEvent,ReadOnlySpan`1&,WatchedDirectory&,UInt32&)",
+      "System.IO.FileSystemWatcher+RunningInstance.ProcessEvents()",
+      "System.IO.FileSystemWatcher+RunningInstance+<>c.<Start>b__14_0(Object)",
+      "System.Threading.Thread+StartHelper.RunWorker()",
+      "System.Threading.Thread+StartHelper.Callback(Object)",
+      "System.Threading.ExecutionContext.RunInternal(ExecutionContext,ContextCallback,Object)",
+      "System.Threading.Thread+StartHelper.Run()",
+      "System.Threading.Thread.StartCallback()"
+    ]
+  }
+},
+{
+  "timestamp": "2026-06-04T16:50:34.2522133-03:00",
+  "level": "Info",
+  "thread": 13,
+  "memory": 0.0,
+  "message": "Network availability has changed. Checking connection"
+},
+{
+  "timestamp": "2026-06-04T16:50:34.2657776-03:00",
+  "level": "Info",
+  "thread": 13,
+  "memory": 0.0,
+  "message": "Network connected and internet available"
+},
+{
+  "timestamp": "2026-06-04T16:51:06.1401102-03:00",
+  "level": "Error",
+  "thread": 18,
+  "memory": 0.0,
+  "error": {
+    "message": "Could not find file '/home/sukespinho/Documents/curseforge/minecraft/Instances/Cobblemon - Poke Legends Modpack/xaero/world-map/Multiplayer_mc.poke-legends.com/null/mw$default/-13_-14.zip.backup0'.",
+    "type": "System.IO.FileNotFoundException",
+    "stack": [
+      "System.IO.FileSystem.GetAttributes(String)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher.DetermineChangeFileContext(String,String)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher+<>c__DisplayClass19_0.<OnInstanceFileRenamed>b__0()",
+      "Curse.Common.Threading.SerialQueue+<>c__DisplayClass3_0.<Enqueue>b__0()",
+      "Curse.Common.Threading.SerialQueue+<>c__DisplayClass4_0`1.<Enqueue>b__0(Task)",
+      "System.Threading.Tasks.ContinuationResultTaskFromTask`1.InnerInvoke()",
+      "System.Threading.ExecutionContext.RunInternal(ExecutionContext,ContextCallback,Object)",
+      "System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task&,Thread)",
+      "System.Threading.Tasks.TaskContinuation.InlineIfPossibleOrElseQueue(Task,Boolean)",
+      "System.Threading.Tasks.Task.ContinueWith[TResult](Func`2,TaskContinuationOptions)",
+      "Curse.Common.Threading.SerialQueue.Enqueue[T](Func`1)",
+      "Curse.Common.Threading.SerialQueue.Enqueue(Action)",
+      "Curse.Games.Minecraft.MinecraftContentWatcher+<OnInstanceFileRenamed>d__19.MoveNext()",
+      "System.IO.FileSystemWatcher.NotifyRenameEventArgs(WatcherChangeTypes,ReadOnlySpan`1,ReadOnlySpan`1)",
+      "System.IO.FileSystemWatcher+RunningInstance.ProcessEvent(NotifyEvent,ReadOnlySpan`1&,WatchedDirectory&,UInt32&)",
+      "System.IO.FileSystemWatcher+RunningInstance.ProcessEvents()",
+      "System.IO.FileSystemWatcher+RunningInstance+<>c.<Start>b__14_0(Object)",
+      "System.Threading.Thread+StartHelper.RunWorker()",
+      "System.Threading.Thread+StartHelper.Callback(Object)",
+      "System.Threading.ExecutionContext.RunInternal(ExecutionContext,ContextCallback,Object)",
+      "System.Threading.Thread+StartHelper.Run()",
+      "System.Threading.Thread.StartCallback()"
+    ]
+  }
+},
+{
+  "timestamp": "2026-06-04T16:51:09.8907689-03:00",
+  "level": "Info",
+  "thread": 16,
+  "memory": 0.0,
+  "message": "Network availability has changed. Checking connection"
+},
+{
+  "timestamp": "2026-06-04T16:51:09.9040644-03:00",
+  "level": "Info",
+  "thread": 16,
+  "memory": 0.0,
+  "message": "Network connected and internet available"
+},
+{
+  "timestamp": "2026-06-04T16:51:19.9629545-03:00",
+  "level": "Info",
+  "thread": 6,
+  "memory": 0.0,
+  "message": "[MinecraftGameInstance] GameInstance.SaveInstancesToDisk: Saving MinecraftGameInstance DB with 5 items"
+},
+{
+  "timestamp": "2026-06-04T16:51:21.1862422-03:00",
+  "level": "Info",
+  "thread": 6,
+  "memory": 0.0,
+  "message": "[MinecraftGameInstance] GameInstance.SaveInstancesToDisk: Saved MinecraftGameInstance DB, which took 1223ms"
+}
+]}

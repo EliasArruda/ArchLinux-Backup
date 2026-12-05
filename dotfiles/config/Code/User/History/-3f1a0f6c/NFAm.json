@@ -1,0 +1,381 @@
+{
+  // ─────────────────────────────────────────────
+  // Editor
+  // ─────────────────────────────────────────────
+
+  "editor.fontSize": 19.5,
+  "editor.fontWeight": "400",
+  "editor.fontLigatures": true,
+  "editor.lineHeight": 0,
+
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.autoClosingQuotes": "always",
+  "editor.formatOnSave": true,
+
+  "editor.lineNumbers": "off",
+  "editor.glyphMargin": false,
+  "editor.folding": false,
+  "editor.minimap.enabled": false,
+
+  "editor.renderWhitespace": "selection",
+  "editor.renderLineHighlight": "all",
+
+  "editor.scrollbar.vertical": "hidden",
+  "editor.scrollbar.horizontal": "hidden",
+  "editor.overviewRulerBorder": false,
+  "editor.hideCursorInOverviewRuler": true,
+
+  "editor.guides.indentation": false,
+  "editor.stickyScroll.enabled": false,
+
+  "editor.inlayHints.enabled": "on",
+  "editor.codeLens": true,
+  "editor.suggest.showWords": true,
+  "editor.hover.enabled": "on",
+
+  "editor.wordWrap": "off",
+  "editor.bracketPairColorization.enabled": true,
+
+  // ─────────────────────────────────────────────
+  // Cursor & Scrolling
+  // ─────────────────────────────────────────────
+
+  "editor.cursorBlinking": "smooth",
+  "editor.cursorSmoothCaretAnimation": "off",
+  "editor.smoothScrolling": true,
+  "editor.scrollBeyondLastLine": true,
+  "editor.cursorSurroundingLines": 4,
+
+  // ─────────────────────────────────────────────
+  // Files
+  // ─────────────────────────────────────────────
+
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "files.trimFinalNewlines": true,
+  "files.autoSave": "off",
+
+  "files.associations": {
+    "*.razor": "aspnetcorerazor"
+  },
+
+  // ─────────────────────────────────────────────
+  // Explorer
+  // ─────────────────────────────────────────────
+
+  "explorer.compactFolders": false,
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+
+  // ─────────────────────────────────────────────
+  // Workbench
+  // ─────────────────────────────────────────────
+
+  "workbench.activityBar.location": "bottom",
+  "workbench.sideBar.location": "left",
+  "workbench.statusBar.visible": false,
+  "workbench.layoutControl.enabled": false,
+
+  "workbench.editor.showTabs": "multiple",
+  "workbench.editor.tabSizing": "fit",
+  "workbench.editor.wrapTabs": false,
+  "workbench.editor.tabActionCloseVisibility": false,
+  "workbench.editor.highlightModifiedTabs": true,
+  "workbench.editor.editorActionsLocation": "hidden",
+
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+
+  "workbench.iconTheme": "symbols",
+  "workbench.colorTheme": "Ayu Dark Purple",
+
+  "workbench.notifications.showInTitleBar": false,
+
+  // ─────────────────────────────────────────────
+  // Window
+  // ─────────────────────────────────────────────
+
+  "window.menuBarVisibility": "toggle",
+  "window.zoomLevel": 0.5,
+  "window.commandCenter": false,
+  "window.titleBarStyle": "native",
+
+  // ─────────────────────────────────────────────
+  // Chat
+  // ─────────────────────────────────────────────
+
+  "chat.titleBar.signIn.enabled": false,
+  "chat.titleBar.openInAgentsWindow.enabled": false,
+
+  // ─────────────────────────────────────────────
+  // Colors
+  // ─────────────────────────────────────────────
+
+  "workbench.colorCustomizations": {
+    "editor.lineHighlightBackground": "#00000000",
+    "editor.lineHighlightBorder": "#00000000",
+    "editorCursor.foreground": "#FFC0CB",
+    "tab.activeForeground": "#FFA500",
+    "tab.activeBorderTop": "#ff5555"
+  },
+
+  // ─────────────────────────────────────────────
+  // Integrated Terminal
+  // ─────────────────────────────────────────────
+
+  "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font",
+  "terminal.integrated.cursorBlinking": true,
+  "terminal.integrated.stickyScroll.enabled": false,
+
+  "terminal.integrated.commandsToSkipShell": [
+    "workbench.view.explorer",
+    "workbench.action.toggleSidebarVisibility",
+    "workbench.action.chat.toggle",
+    "workbench.action.navigateLeft",
+    "workbench.action.navigateDown",
+    "workbench.action.navigateUp",
+    "workbench.action.navigateRight",
+    "workbench.action.terminal.focus"
+  ],
+
+  // ─────────────────────────────────────────────
+  // VSCode Neovim
+  // ─────────────────────────────────────────────
+
+  "extensions.experimental.affinity": {
+    "asvetliakov.vscode-neovim": 1
+  },
+
+  "vscode-neovim.neovimInitVimPaths.linux": "/home/sukespinho/.config/nvim/init.lua",
+
+  "vscode-neovim.compositeKeys": {
+    "jk": {
+      "command": "vscode-neovim.escape"
+    }
+  },
+
+  // ─────────────────────────────────────────────
+  // Multi Command
+  // ─────────────────────────────────────────────
+
+  "multiCommand.commands": [
+    {
+      "command": "multiCommand.openHoverAndCopy",
+      "sequence": [
+        "editor.action.showHover",
+        "copy-errors.copyAll"
+      ]
+    }
+  ],
+
+  // ─────────────────────────────────────────────
+  // C#
+  // ─────────────────────────────────────────────
+
+  "[csharp]": {
+    "editor.defaultFormatter": "ms-dotnettools.csharp",
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.formatOnSave": true,
+    "editor.formatOnSaveMode": "file",
+
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit"
+    }
+  },
+
+  // ─────────────────────────────────────────────
+  // Blazor / Razor
+  // ─────────────────────────────────────────────
+
+  "[aspnetcorerazor]": {
+    "editor.defaultFormatter": "blazorlore.blazor-formatter",
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.formatOnSave": true,
+    "editor.formatOnSaveMode": "file"
+  },
+
+  "blazorFormatter.executablePath": "/home/sukespinho/.vscode/tools/blazorfmt/run.sh",
+  "blazorFormatter.indentSize": 4,
+  "blazorFormatter.attributeBreakThreshold": 3,
+  "blazorFormatter.contentBreakThreshold": 2,
+  "blazorFormatter.breakContentWithManyAttributes": true,
+  "blazorFormatter.formatOnSave": false,
+
+  "razor.format.codeBlockBraceOnNextLine": true,
+  "razor.format.attributeIndentStyle": "indentByOne",
+
+  // ─────────────────────────────────────────────
+  // .NET
+  // ─────────────────────────────────────────────
+
+  "dotnet.formatting.organizeImportsOnFormat": true,
+
+  "dotnet.server.useOmnisharp": false,
+  "dotnet.server.useOmnisharpWithMono": false,
+
+  "dotnet.backgroundAnalysis.analyzerDiagnosticsScope": "fullSolution",
+  "dotnet.backgroundAnalysis.compilerDiagnosticsScope": "fullSolution",
+
+  "dotnet.inlayHints.enableInlayHintsForImplicitObjectCreation": true,
+  "dotnet.inlayHints.enableInlayHintsForImplicitVariableTypes": true,
+  "dotnet.inlayHints.enableInlayHintsForLambdaParameterTypes": true,
+  "dotnet.inlayHints.enableInlayHintsForTypes": true,
+
+  // ─────────────────────────────────────────────
+  // Go
+  // ─────────────────────────────────────────────
+
+  "[go]": {
+    "editor.defaultFormatter": "golang.go",
+    "editor.formatOnSave": true,
+
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit"
+    }
+  },
+
+  "go.useLanguageServer": true,
+  "go.formatTool": "gofumpt",
+  "go.lintOnSave": "off",
+
+  "go.inlayHints.assignVariableTypes": true,
+  "go.inlayHints.compositeLiteralFields": true,
+  "go.inlayHints.compositeLiteralTypes": true,
+  "go.inlayHints.constantValues": true,
+  "go.inlayHints.functionTypeParameters": true,
+  "go.inlayHints.parameterNames": true,
+  "go.inlayHints.rangeVariableTypes": true,
+
+  "gopls": {
+    "gofumpt": true,
+    "staticcheck": true,
+    "usePlaceholders": true,
+
+    "analyses": {
+      "unusedparams": true,
+      "shadow": true,
+      "nilness": true,
+      "unusedwrite": true,
+      "fieldalignment": true
+    }
+  },
+
+  // ─────────────────────────────────────────────
+  // Vue
+  // ─────────────────────────────────────────────
+
+  "[vue]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+
+  "vue.server.hybridMode": true,
+
+  // ─────────────────────────────────────────────
+  // JavaScript / TypeScript
+  // ─────────────────────────────────────────────
+
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  "typescript.updateImportsOnFileMove.enabled": "never",
+
+  // ─────────────────────────────────────────────
+  // HTML / CSS
+  // ─────────────────────────────────────────────
+
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  // ─────────────────────────────────────────────
+  // Prettier
+  // ─────────────────────────────────────────────
+
+  "prettier.printWidth": 120,
+  "prettier.proseWrap": "always",
+
+  // ─────────────────────────────────────────────
+  // Emmet
+  // ─────────────────────────────────────────────
+
+  "emmet.includeLanguages": {
+    "vue-html": "html",
+    "vue": "html"
+  },
+
+  // ─────────────────────────────────────────────
+  // Tailwind CSS
+  // ─────────────────────────────────────────────
+
+  "tailwindCSS.includeLanguages": {
+    "vue": "html"
+  },
+
+  // ─────────────────────────────────────────────
+  // Markdown
+  // ─────────────────────────────────────────────
+
+  "markdown.preview.breaks": true,
+
+  // ─────────────────────────────────────────────
+  // Git
+  // ─────────────────────────────────────────────
+
+  "git.enableSmartCommit": true,
+
+  // ─────────────────────────────────────────────
+  // Extensions
+  // ─────────────────────────────────────────────
+
+  "extensions.ignoreRecommendations": true,
+  "makefile.configureOnOpen": true,
+
+  // ─────────────────────────────────────────────
+  // Jelly Cursor
+  // Maximum responsiveness with minimal visual lag
+  // ─────────────────────────────────────────────
+
+  "jellyCursor.fastSpeed": 1.0,
+  "jellyCursor.midSpeed": 1.0,
+  "jellyCursor.slowSpeed": 1.0,
+
+  "jellyCursor.axisBias": 0.0,
+  "jellyCursor.twistBoost": 0.0,
+  "jellyCursor.minAlpha": 1.0,
+
+  "jellyCursor.animationMode": "full",
+  "jellyCursor.maxJumpAnimationDistance": 0,
+  "jellyCursor.effectPreset": "custom",
+  "jellyCursor.shapeStyle": "native",
+
+  "jellyCursor.glowEnabled": false,
+
+  "jellyCursor.trailEnabled": false,
+  "jellyCursor.trailLength": 0,
+
+  "jellyCursor.springEnabled": false,
+
+  "jellyCursor.rainbowEnabled": false,
+  "jellyCursor.gradientEnabled": false,
+
+  "jellyCursor.rippleEnabled": false,
+  "jellyCursor.landingPulseEnabled": false,
+  "jellyCursor.sparkEnabled": false,
+
+  "jellyCursor.reminders": false,
+  "jellyCursor.statusBar": false,
+
+  "jellyCursor.workbenchHtmlPath": ""
+}

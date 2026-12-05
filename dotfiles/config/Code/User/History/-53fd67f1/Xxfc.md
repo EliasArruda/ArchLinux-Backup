@@ -1,0 +1,67 @@
+# O que é o @Bind ?
+---
+`Two-Way Data Binding ( Vinculação de duas vias )`, Quando se utiliza o `@bind`.
+o `blazor` faz 2 coisas
+
+- Atualiza o input quando a variavel muda
+- Atualiza a variavel no c# quando o usuario digita
+```razor
+<input @bind="Name" />
+<p>@Name</p>
+
+@code {
+    private string Name { get; set; }
+}
+```
+---
+
+## Diagrama Demonstrativo
+![](../../../Excalidraw/BindBlazor.svg)
+
+---
+
+## Componente (`EditForm`)
+Para formularios nao se utiliza `<form>` do `HTML`, Mas sim o componente `<EditForm>`. Ele oferece integração nativa com validação e gerenciamento de estado
+```cs
+<EditForm Model="@usuario" OnValidSubmit="HandleValidSubmit" OnInvalidSubmit="HandleInvalidSubmit">
+    // Inputs aqui
+    <button>Submit</button>
+</EditForm>
+
+@code {
+    private Usuario usuario {get;set;}
+    
+    public void HandleValidSubmit()
+    {
+        // Dados validos aqui
+    }
+    
+    public void HandleInvalidSubmit()
+    {
+        // Dados Invalidos aqui
+    }
+}
+```
+---
+## Diagrama explicativo
+![](../../../Excalidraw/EditFormBlazor.svg)
+
+---
+## Componentes de Input
+Dentro do `<EditForm>` substituimos os `<input>` comuns por nativos do **Blazor**. A vantagem e que esse componentes conversam com o sistema de validação
+
+| Componente        | Tipo De Dado  | Uso Principal               |
+| ----------------- | ------------- | --------------------------- |
+| `<InputText>`     | `string`      | Nomes, Emails, Endereços    |
+| `<InpuNumber>`    | `int,float`   | Idades,Precos,quantidades   |
+| `<InputCheckbox>` | `bool`        | Termos de aceite,flags      |
+| `<InputDate>`     | `DateTime`    | Tudo que envolve calendario |
+| `<InputSelect>`   | `Enum,String` | Lista de seleção            |
+| `<InputTextArea>` | `string`      | Comentario, descrição       |
+
+Diferente do `@bind` simples, em componentes **Blazor** utilizamos
+`@bind-Value=""`, pois estamos vinculando a uma propriedade
+
+---
+## Validação de dados
+A validação e feita através de **Data Annotations**. Isso significa que voce define a `regra de negocios` na sua classe.

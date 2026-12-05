@@ -1,0 +1,3 @@
+POSTGRES_USER=aury_postgres_db
+POSTGRES_AURY_PASSWORD=aury_postgres_pass_db
+POSTGRES_AURY_DB=aury_db

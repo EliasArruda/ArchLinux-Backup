@@ -1,0 +1,19 @@
+@page "/father"
+
+<article>
+    <h2>@Transaction.Description</h2>
+    <p>R$: @Transaction.Amount.ToString("N2")</p>
+    <p>
+        @(
+            Transaction.Type == TransactionType.Income
+            ? "Receitas"
+            : "Despesas"
+         )
+    </p>
+</article>
+
+@code
+{
+    [Parameter, EditorRequired]
+    public required Transaction Transaction { get; set; }
+}

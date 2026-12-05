@@ -1,0 +1,6 @@
+2026/09/26-13:46:58.633 5 Reusing MANIFEST /home/sukespinho/.config/chromium/Default/Local Storage/leveldb/MANIFEST-000001
+2026/09/26-13:46:58.633 5 Recovering log #18
+2026/09/26-13:46:58.633 5 Reusing old log /home/sukespinho/.config/chromium/Default/Local Storage/leveldb/000018.log 
+2026/09/26-13:48:08.178 7 Level-0 table #22: started
+2026/09/26-13:48:08.182 7 Level-0 table #22: 159546 bytes OK
+2026/09/26-13:48:08.227 7 Delete type=0 #18

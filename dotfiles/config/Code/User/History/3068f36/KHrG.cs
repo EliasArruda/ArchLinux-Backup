@@ -1,0 +1,23 @@
+using Microsoft.AspNetCore.Builder;
+using Microsoft.AspNetCore.Hosting;
+using Microsoft.AspNetCore.Mvc.Testing;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.VisualStudio.TestPlatform.TestHost;
+using Server.src.Shared.Infraestructure.Data;
+
+namespace Testes;
+
+public class CustomWebApplicationFactory<TProgram> : WebApplicationFactory<Program> where TProgram : class
+{
+    protected override void ConfigureWebHost(IWebHostBuilder builder)
+    {
+        builder.ConfigureServices(services =>
+        {
+            var description = services.SingleOrDefault(
+                d => d.ServiceType == typeof(DbContextOptions<AppDbContext>)
+            );
+
+            if (description != null) services.Remove(description)
+        });
+    }
+}

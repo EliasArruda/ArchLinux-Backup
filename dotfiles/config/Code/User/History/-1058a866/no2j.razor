@@ -1,0 +1,13 @@
+﻿@page "/"
+@using Microsoft.AspNetCore.Authorization
+@using Microsoft.AspNetCore.Components.Authorization
+@attribute [Authorize]
+
+<AuthorizeView>
+    <Authorized>
+        <p>Seja bem vindo</p>
+    </Authorized>
+    <NotAuthorized>
+        <p>Voce nao e bem vindo aqui</p>
+    </NotAuthorized>
+</AuthorizeView>

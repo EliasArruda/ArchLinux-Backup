@@ -1,0 +1,25 @@
+{
+  "windows": [
+    {
+      "size": {
+        "width": 1600.0,
+        "height": 864.0
+      },
+      "pos": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "maximised": false,
+      "tabs": {
+        "active_tab": 0,
+        "workspaces": [
+          {
+            "kind": "Local",
+            "path": "/home/sukespinho/Documents/pythonstudy",
+            "last_open": 1774985772
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+@using System.Linq.Expressions
+@typeparam TValue
+@implements IDisposable
+
+@if (UseDataAnnotations)
+{
+    @foreach (var message in EditContext.GetValidationMessages(_fieldIdentifier))
+    {
+        <div class="@Class" @attributes="AdditionalAttributes">
+            @message
+        </div>
+    }
+}
+else if (!string.IsNullOrWhiteSpace(Message))
+{
+    <div class="@Class" @attributes="AdditionalAttributes">
+        @Message
+    </div>
+}
+
+@code {
+    [CascadingParameter]
+    private EditContext EditContext { get; set; } = default!;
+
+    [Parameter]
+    public Expression<Func<TValue>>? For { get; set; }
+
+    [Parameter]
+    public string Class { get; set; } = string.Empty;
+
+    // mensagem manual (ex: Identity)
+    [Parameter]
+    public string? Message { get; set; }
+
+    // permite x-show, x-transition, etc
+    [Parameter(CaptureUnmatchedValues = true)]
+    public Dictionary<string, object>? AdditionalAttributes { get; set; }
+
+    private FieldIdentifier _fieldIdentifier;
+    private EditContext? _previousEditContext;
+
+    private bool UseDataAnnotations => For is not null;
+
+    protected override void OnParametersSet()
+    {
+        // troca de EditContext (segurança)
+        if (EditContext != _previousEditContext)
+        {
+            if (_previousEditContext is not null)
+            {
+                _previousEditContext.OnValidationStateChanged -= HandleValidationStateChanged;
+            }
+
+            EditContext.OnValidationStateChanged += HandleValidationStateChanged;
+            _previousEditContext = EditContext;
+        }
+
+        // valida uso correto
+        if (!UseDataAnnotations && string.IsNullOrWhiteSpace(Message))
+        {
+            throw new InvalidOperationException(
+                $"Informe {nameof(For)} ou {nameof(Message)}.");
+        }
+
+        // só cria se tiver For
+        if (For is not null)
+        {
+            _fieldIdentifier = FieldIdentifier.Create(For);
+        }
+    }
+
+    private void HandleValidationStateChanged(object? sender, ValidationStateChangedEventArgs args)
+        => StateHasChanged();
+
+    public void Dispose()
+    {
+        if (_previousEditContext is not null)
+        {
+            _previousEditContext.OnValidationStateChanged -= HandleValidationStateChanged;
+        }
+    }
+}

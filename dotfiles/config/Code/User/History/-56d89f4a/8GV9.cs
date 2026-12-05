@@ -1,0 +1,57 @@
+using System.Text;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.IdentityModel.Tokens;
+using TesteAprende.Data;
+
+WebApplicationBuilder builder = WebApplication.CreateSlimBuilder(args);
+
+// Ef em Memoria
+builder.Services.AddDbContext<AppDbContext>(options =>
+    options.UseInMemoryDatabase("AuthDb")
+);
+
+// ═══════════════════════════════════════════════════════════════
+// 4. AUTENTICAÇÃO JWT (para Web APIs)
+// APENAS PARA FUNCIONAR OS CONCEITOS
+// ═══════════════════════════════════════════════════════════════
+var jwtSettings = builder.Configuration.GetSection("jwtSettings");
+var secretKey = jwtSettings[""] ?? throw new InvalidOperationException("JwtSettings:SecretKey not configured");
+
+builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
+.AddJwtBearer(options =>
+{
+    options.TokenValidationParameters = new TokenValidationParameters
+    {
+        // Verifica se o token foi emitido pela SUA applicação
+        ValidateIssuer = true,
+        ValidIssuer = jwtSettings["Issuer"],
+
+        // ValidateAudience: verifica se o token é destinado a sua aplicação
+        ValidateAudience = true,
+        ValidAudience = jwtSettings["Audience"], // Meus clientes
+
+        // ValidateLifetime: rejeita tokens expirados
+        ValidateLifetime = true,
+
+        // Diferença de horarios entre servidores
+        ClockSkew = TimeSpan.Zero,
+
+        // ValidateIssuerSigningKey
+        ValidateIssuerSigningKey = true,
+        IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(secretKey))
+    };
+});
+
+
+// ═══════════════════════════════════════════════════════════════
+// 5. AUTORIZAÇÃO — Políticas customizadas
+// ═══════════════════════════════════════════════════════════════
+builder.Services.AddAuthorization(options =>
+{
+    // Politicas baseadas em ROLE
+
+});
+
+WebApplication app = builder.Build();
+app.Run();

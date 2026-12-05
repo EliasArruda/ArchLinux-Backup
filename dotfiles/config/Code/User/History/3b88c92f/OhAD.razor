@@ -1,0 +1,12 @@
+<button @onclick="AvisarPai">Enviar aviso ao pai</button>
+
+@code
+{
+    [Parameter]
+    public EventCallback OnClick { get; set; }
+
+    private Task AvisarPai()
+    {
+        return OnClick.InvokeAsync();
+    }
+}

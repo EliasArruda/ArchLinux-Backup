@@ -1,0 +1,11 @@
+[opener]
+browser = [
+    { run = "xdg-open %s", orphan = true, desc = "Open in browser" }
+]
+
+[open]
+prepend_rules = [
+    { url = "*.html", use = "browser" },
+    { url = "*.htm", use = "browser" },
+    { url = "*.pdf", use = "browser" },
+]

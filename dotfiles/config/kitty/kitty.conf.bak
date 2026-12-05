@@ -1,0 +1,18 @@
+
+font_family JetBrainsMono Nerd Font
+font_size 16.5
+
+# Janela
+hide_window_decorations yes
+window_padding_width 0
+placement_strategy center
+
+# Recarregar config automaticamente (o Kitty já faz isso por padrão)
+# mas se quiser permitir remote control:
+allow_remote_control yes
+
+# Keybindings
+map ctrl+backspace send_text all \x17
+
+# Opcional: se quiser quebrar linhas na seleção como o Alacritty
+# strip_trailing_spaces never

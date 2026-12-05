@@ -1,0 +1,10 @@
+NAME        FSTYPE FSVER LABEL UUID                                 FSAVAIL FSUSE% MOUNTPOINTS
+sda                                                                                
+├─sda1      vfat   FAT32       1481-7C71                             926.2M     9% /boot
+└─sda2      ext4   1.0         6253d630-a3d5-49f7-a167-41d50e50dc18   91.6G    53% /
+zram0       swap   1     zram0 436ca8fb-07d3-4b10-be7d-3a81cc33066b                [SWAP]
+nvme0n1                                                                            
+├─nvme0n1p1 vfat   FAT32       C0BC-5071                                           
+├─nvme0n1p2 vfat   FAT32       EE15-083A                                           
+├─nvme0n1p3                                                                        
+└─nvme0n1p4 ntfs               30D4195CD419261E                                    

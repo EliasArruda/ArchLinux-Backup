@@ -1,0 +1,13 @@
+@page "/Jobs"
+@using CareerOS.Infrastructure.Jobs
+@inject JobCollector JobCollector
+
+<button onclick="@Test">Scrappy</button>
+
+@code {
+  private async Task Test()
+  {
+    var html = await JobCollector.CollectAsync("https://br.indeed.com/?utm_source=chatgpt.com");
+    Console.WriteLine(html);
+  }
+}

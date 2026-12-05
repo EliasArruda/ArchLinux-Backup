@@ -1,0 +1,34 @@
+@using Microsoft.AspNetCore.Components.Forms
+@using Flowly.Shared.Components.Input
+@using Flowly.Shared.Components.Stack
+<Stack Direction="Stack.StackDirection.Column">
+    <Input
+        type="@Type"
+        Label="@Label"
+        @bind-Value="Value"
+        @attributes="AdditionalAttributes" />
+
+    <ValidationMessage For="@(() => Value)" />
+</Stack>
+
+@code
+{
+    [Parameter]
+    public string? Label { get; set; }
+
+    [Parameter]
+    public string? Type { get; set; }
+
+    [Parameter]
+    public string? InitialValue { get; set; }
+
+    [Parameter(CaptureUnmatchedValues = true)]
+    public IReadOnlyDictionary<string, object>? AdditionalAttributes { get; set; }
+
+    private string? Value { get; set; }
+
+    protected override void OnParametersSet()
+    {
+        Value ??= InitialValue;
+    }
+}

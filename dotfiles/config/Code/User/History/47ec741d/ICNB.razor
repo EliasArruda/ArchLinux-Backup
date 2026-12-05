@@ -1,0 +1,20 @@
+@page "/Jobs"
+@rendermode InteractiveServer
+@inject JobCollector JobCollector
+
+
+<button @onclick="Extract" class="hover:cursor-pointer">Scrappy</button>
+
+@code {
+  private string Message { get; set; } = string.Empty;
+
+  private async Task Extract()
+  {
+    try
+    {
+      var response = await JobCollector.CollectAsync("https://br.indeed.com/");
+      Message = $"Recebido: {response.Length} caracteres";
+    }
+    catch () { }
+  }
+}

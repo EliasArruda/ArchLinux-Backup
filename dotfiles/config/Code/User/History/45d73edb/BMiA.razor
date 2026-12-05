@@ -1,0 +1,11 @@
+@page "/form"
+@rendermode InteractiveServer
+
+<EditForm Model="form"></EditForm>
+
+@code
+{
+
+    private readonly TransactionForm form = new();
+    public string Text { get; set; } = string.Empty;
+}

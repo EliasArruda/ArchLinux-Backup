@@ -1,0 +1,31 @@
+@page "/auth/register"
+@using AuryNotes.Web.Features.Auth.Components.Form
+@using AuryNotes.Web.Features.Auth.Components.Form.Shared
+@using AuryNotes.Web.Features.Auth.Services
+@using AuryNotes.Web.Features.Auth.DTOs
+@inject AuthService Auth
+
+<FormComponent Model="UserRequest" SubmitEvent="RegisterAsync">
+  <Input Type="text" Label="Username" BindValue="@UserRequest.Username" />
+  <Input Type="email" Label="Email" BindValue="@UserRequest.Email" />
+  <Input Type="password" Label="Password" BindValue="@UserRequest.Password" />
+</FormComponent>
+
+@code {
+  private UserRequestDto UserRequest { get; } = new();
+  private bool IsLoading;
+
+  private async Task RegisterAsync()
+  {
+    IsLoading = true;
+
+    try
+    {
+
+    }
+    finally
+    {
+      IsLoading = false;
+    }
+  }
+}

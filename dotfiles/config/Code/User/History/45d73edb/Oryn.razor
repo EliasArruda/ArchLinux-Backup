@@ -1,0 +1,14 @@
+@page "/form"
+
+<EditForm></EditForm>
+
+@code
+{
+    private TransactionForm form = new();
+    private string Message { get; set; } = string.Empty;
+
+    private void Save()
+    {
+        Message = $"Salvo {form.Description} com sucesso";
+    }
+}

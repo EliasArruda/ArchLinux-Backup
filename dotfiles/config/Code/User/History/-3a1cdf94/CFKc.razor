@@ -1,0 +1,20 @@
+@page "/auth/register"
+@using AuryNotes.Web.Features.Auth.Components.Form
+@using AuryNotes.Web.Features.Auth.Components.Form.Shared
+@using AuryNotes.Web.Features.Auth.Components.Form.Shared.Fields
+@using AuryNotes.Web.Features.Auth.Services
+@using AuryNotes.Web.Features.Auth.DTOs
+@inject AuthService Auth
+
+<FormComponent Title="" Subtitle="">
+  <RegisterFields />
+</FormComponent>
+
+@code {
+  private UserRequestDto userRequest { get; } = new();
+
+  private async Task RegisterAsync()
+  {
+    await Auth.CreateUserAsync(userRequest);
+  }
+}

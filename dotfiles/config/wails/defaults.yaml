@@ -1,0 +1,16 @@
+author:
+    name: EliasArruda
+    company: ""
+project:
+    productIdentifierPrefix: com.example
+    defaultTemplate: vue
+    copyrightTemplate: © {year}, {company}
+    descriptionTemplate: A {name} application
+    defaultVersion: 0.1.0
+    useInterfaces: true
+signing:
+    windows:
+        certificatePath: /home/sukespinho/.wails/signing/wails-codesign-selfsigned.pfx
+    linux:
+        gpgKeyPath: /home/sukespinho/.wails/signing/457887FCDFB77F6F.asc
+        gpgKeyID: 457887FCDFB77F6F

@@ -1,0 +1,6 @@
+2026/10/08-14:06:47.083 e85 Creating DB /home/sukespinho/.config/Codex/Default/Partitions/codex-browser-app/IndexedDB/https_www.recrut.ai_0.indexeddb.leveldb since it was missing.
+2026/10/08-14:06:47.086 e85 Reusing MANIFEST /home/sukespinho/.config/Codex/Default/Partitions/codex-browser-app/IndexedDB/https_www.recrut.ai_0.indexeddb.leveldb/MANIFEST-000001
+2026/10/08-14:06:49.091 e87 Level-0 table #5: started
+2026/10/08-14:06:49.092 e87 Level-0 table #5: 886 bytes OK
+2026/10/08-14:06:49.093 e87 Delete type=0 #3
+2026/10/08-14:06:49.093 e87 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

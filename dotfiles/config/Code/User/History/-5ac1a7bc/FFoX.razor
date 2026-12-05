@@ -1,0 +1,20 @@
+@page "/room"
+@inject RoomManager RoomManager
+@inject NavigationManager Navigation
+
+@code {
+  [Parameter]
+  public string RoomId { get; set; } = string.Empty;
+
+  private bool _roomExists;
+
+  protected override void OnParametersSet()
+  {
+    _roomExists = RoomManager.Exists(RoomId);
+
+    if (!_roomExists)
+    {
+
+    }
+  }
+}

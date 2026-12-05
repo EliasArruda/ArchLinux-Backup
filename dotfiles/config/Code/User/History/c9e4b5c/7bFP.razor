@@ -1,0 +1,13 @@
+@using Blazicons
+<div class="flex flex-col">
+  <article class="flex flex-row items-center justify-between">
+  </article>
+</div>
+
+@code {
+  [Parameter]
+  public string Label { get; set; } = string.Empty;
+
+  [Parameter]
+  public SvgIcon? Icon { get; set; } = default;
+}

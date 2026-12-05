@@ -1,0 +1,17 @@
+@page "/Jobs"
+@rendermode InteractiveServer
+@inject IndeedProvider IndeedProvider
+
+@code {
+  private string Message { get; set; } = string.Empty;
+
+  private async Task Extract()
+  {
+    try
+    {
+      var result = await IndeedProvider.ListResult();
+      Message = $"{result}";
+    }
+    catch { }
+  }
+}

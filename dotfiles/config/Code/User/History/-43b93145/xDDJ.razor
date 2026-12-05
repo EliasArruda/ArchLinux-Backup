@@ -1,0 +1,10 @@
+@page "/Authentication"
+@using Microsoft.AspNetCore.Authorization
+@using Microsoft.AspNetCore.Components.Authorization
+@attribute [Authorize]
+
+<AuthorizeView Roles="usuario">
+    <Authorized>
+
+    </Authorized>
+</AuthorizeView>

@@ -1,0 +1,36 @@
+<div class="@Css">
+  <span>@Text</span>
+</div>
+
+@code {
+  [Parameter]
+  public BadgeColor Variant { get; set; } = BadgeColor.Primary;
+
+  [Parameter]
+  public string Text { get; set; } = string.Empty;
+
+
+  private string? ColorClass => Variant switch
+  {
+    BadgeColor.Primary => "bg-primary/25 text-primary",
+    BadgeColor.Error => "",
+    BadgeColor.Success => "",
+    BadgeColor.Warning => "",
+    _ => string.Empty
+  };
+
+
+  public enum BadgeColor
+  {
+    Primary,
+    Error,
+    Success,
+    Warning
+  }
+
+  private const string BaseClass =
+    "flex items-center justify-center w-2/3 text-sm rounded-lg font-semibold";
+
+
+  private string Css => $"{BaseClass} {ColorClass}";
+}

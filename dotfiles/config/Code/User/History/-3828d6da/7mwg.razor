@@ -1,0 +1,49 @@
+@using Flowly.Shared.Components.Container
+@using Flowly.Shared.Components.Stack
+
+<Container Class="
+    min-w-80 max-w-sm
+    min-h-20
+    absolute bottom-5 right-5
+    overflow-hidden
+    border border-border
+    bg-background
+    rounded-xl
+    shadow-lg
+    ">
+    <Stack Direction="Stack.StackDirection.Row" Class="w-full min-h-20 items-stretch">
+        <div class="
+            flex w-20 shrink-0
+            items-center justify-center
+            bg-emerald-500/10
+            text-emerald-500
+            ">
+            <Blazicon Svg="Lucide.CircleCheck" class="text-3xl" />
+        </div>
+
+        <div class="
+            flex flex-1 flex-col
+            justify-center
+            px-5 py-3
+            ">
+            <span class="font-semibold text-sm text-foreground">
+                Sucesso!
+            </span>
+
+            <span class="mt-1 text-sm text-muted-foreground">
+                Sua operação foi concluída com sucesso.
+            </span>
+        </div>
+
+        <button class="
+            flex w-12 shrink-0
+            items-center justify-center
+            text-muted-foreground
+            transition-colors
+            hover:bg-muted
+            hover:text-foreground
+            ">
+            <Blazicon Svg="Lucide.X" class="text-lg" />
+        </button>
+    </Stack>
+</Container>

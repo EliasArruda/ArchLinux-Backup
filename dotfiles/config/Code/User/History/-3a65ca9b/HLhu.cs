@@ -1,0 +1,35 @@
+using Flowly.Infrastructure.Custom;
+using Flowly.Infrastructure.Models.Identity;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
+
+namespace Flowly.Infrastructure.Extensions;
+
+public static class EntityExtension
+{
+    public static IServiceCollection AddEntityExtension(this IServiceCollection services, IConfiguration configuration)
+    {
+        var connectionString = configuration.GetConnectionString("Default")
+            ?? throw new InvalidOperationException(
+                "ConnectionString 'Default' NotFound"
+            );
+
+        services.AddDbContext<AppDbContext>(
+            options => options.UseNpgsql(connectionString));
+
+        services
+            .AddIdentity<ApplicationUser, IdentityRole<Guid>>(options =>
+            {
+                options.Password.RequireDigit = true;
+                options.Password.RequiredLength = 8;
+                options.Password.RequiredUniqueChars = 1;
+            })
+            .AddEntityFrameworkStores<AppDbContext>()
+            .AddErrorDescriber<CustomIdentityError>()
+            .AddDefaultTokenProviders();
+
+        return services;
+    }
+}

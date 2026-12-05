@@ -1,0 +1,6 @@
+2026/10/08-14:58:58.861 7510d Creating DB /home/sukespinho/.config/Codex/Default/Partitions/codex-browser-app/IndexedDB/https_www.topview.ai_0.indexeddb.leveldb since it was missing.
+2026/10/08-14:58:58.927 7510d Reusing MANIFEST /home/sukespinho/.config/Codex/Default/Partitions/codex-browser-app/IndexedDB/https_www.topview.ai_0.indexeddb.leveldb/MANIFEST-000001
+2026/10/08-14:58:59.265 7510b Level-0 table #5: started
+2026/10/08-14:58:59.291 7510b Level-0 table #5: 1464 bytes OK
+2026/10/08-14:58:59.323 7510b Delete type=0 #3
+2026/10/08-14:58:59.324 7510b Manual compaction at level-0 from '\x00\x02\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x03\x00\x00\x00' @ 0 : 0; will stop at (end)

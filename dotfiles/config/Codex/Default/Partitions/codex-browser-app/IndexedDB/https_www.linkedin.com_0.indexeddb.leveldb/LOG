@@ -1,0 +1,15 @@
+2026/10/15-13:12:16.994 1d79 Reusing MANIFEST /home/sukespinho/.config/Codex/Default/Partitions/codex-browser-app/IndexedDB/https_www.linkedin.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/10/15-13:12:16.994 1d79 Recovering log #4
+2026/10/15-13:12:16.996 1d79 Reusing old log /home/sukespinho/.config/Codex/Default/Partitions/codex-browser-app/IndexedDB/https_www.linkedin.com_0.indexeddb.leveldb/000004.log 
+2026/10/15-13:14:03.591 1d79 Level-0 table #8: started
+2026/10/15-13:14:03.592 1d79 Level-0 table #8: 16630 bytes OK
+2026/10/15-13:14:03.593 1d79 Delete type=0 #4
+2026/10/15-13:14:03.593 1d79 Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2026/10/15-13:14:03.593 1d79 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x03\x00\x00\xc8\x07\x00b\x00e\x00a\x00c\x00o\x00n\x00s' @ 380 : 1
+2026/10/15-13:14:03.593 1d79 Compacting 1@1 + 1@2 files
+2026/10/15-13:14:03.595 1d79 Generated table #9@1: 47 keys, 927 bytes
+2026/10/15-13:14:03.595 1d79 Compacted 1@1 + 1@2 files => 927 bytes
+2026/10/15-13:14:03.596 1d79 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/10/15-13:14:03.596 1d79 Delete type=2 #5
+2026/10/15-13:14:03.596 1d79 Delete type=2 #8
+2026/10/15-13:14:03.596 1d79 Manual compaction at level-1 from '\x00\x03\x00\x00\xc8\x07\x00b\x00e\x00a\x00c\x00o\x00n\x00s' @ 380 : 1 .. (end); will stop at (end)

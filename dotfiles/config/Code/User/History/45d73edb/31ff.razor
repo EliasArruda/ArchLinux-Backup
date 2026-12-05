@@ -1,0 +1,16 @@
+@page "/form"
+
+<EditForm Model="form" OnInvalidSubmit="Save" FormName="create-transaction">
+    <InputText @bind-Value="form.Description" />
+</EditForm>
+
+@code
+{
+    private TransactionForm form = new();
+    private string Message { get; set; } = string.Empty;
+
+    private void Save()
+    {
+        Message = $"Salvo {form.Description} com sucesso";
+    }
+}

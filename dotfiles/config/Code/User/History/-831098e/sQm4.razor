@@ -1,0 +1,11 @@
+@using Microsoft.AspNetCore.Components.Rendering
+@code
+{
+    [Parameter]
+    public string As { get; set; } = "span";
+
+    [Parameter]
+    public RenderFragment? ChildContent { get; set; }
+
+    protected override void BuildRenderTree(RenderTreeBuilder builder)
+}

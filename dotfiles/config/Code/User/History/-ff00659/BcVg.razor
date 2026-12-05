@@ -1,0 +1,30 @@
+﻿@page "/"
+@using System.ComponentModel.DataAnnotations
+
+<EditForm Model="@usuario" OnValidSubmit="HandleValidInput" OnInvalidSubmit="HandleInvalidInput" Enhance>
+    <InputText @bind-Value="@usuario.Name" />
+    <InputText @bind-Value="@usuario.Email" />
+    <InputText @bind-Value="@usuario.Password" />
+</EditForm>
+
+@code {
+    public class Usuario
+    {
+        [Required]
+        [StringLength(2, ErrorMessage = "Deve ter no maximo 2 caracteres")]
+        public string Name { get; set; } = string.Empty;
+        
+        [Required]
+        [EmailAddress(ErrorMessage = "Esse conteudo deve ser um email")]
+        public string Email { get; set; } = string.Empty;
+        
+        [Required]
+        [StringLength(maximumLength: 10, ErrorMessage = "Deve ter no maximo 10 e no minimo 8", MinimumLength = 8)]
+        public string Password { get; set; } = string.Empty;
+    }
+    
+    public Usuario usuario { get; set; } = new();
+    
+    public void HandleValidInput() { }
+    public void HandleInvalidInput() { }
+}

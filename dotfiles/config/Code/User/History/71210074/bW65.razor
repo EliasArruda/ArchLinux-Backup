@@ -1,0 +1,81 @@
+@page "/login"
+@inject IAuthService AuthService
+@layout AuthLayout
+@rendermode InteractiveServer
+@using Flowly.Features.Auth.Components.Form
+@using Flowly.Features.Auth.Components.Template
+@using Flowly.Features.Auth.DTOs
+@using Flowly.Shared.Components.Alert
+@using Flowly.Shared.Components.Button
+@using Flowly.Shared.Components.Text
+<AuthTemplate Type="AuthTemplate.TypeForm.Login">
+    @if (DisplayAlert)
+    {
+        <Alert Title="@TitleAlert" OnClose="CloseAlert" Text="@MessageAuth" Type="AlertType" />
+    }
+
+    <FormComponent Dto="RequestDto" FormName="LoginForm" ValidSubmit="LoginUserAsync">
+        <InputTemplate Type="email" Label="Email" @bind-Value="@RequestDto.Email" Placeholder="name@gmail.com" />
+        <InputTemplate Type="password" Label="Password" @bind-Value="@RequestDto.Password" Placeholder="Ex: Abc1234$" />
+        <Button type="submit" TextWeight="Button.ButtonTextWeight.Bold" Variant="Button.ButtonVariant.Primary"
+                Size="Button.ButtonSize.Large" Icon="Lucide.ArrowRight" IconPosition="Button.ButtonIconPosition.Right"
+                Gap="Button.ButtonGap.Small" Class="font-serif tracking-wide rounded-sm hover:cursor-pointer">
+            <Text>
+                Sign in to Flowly
+            </Text>
+        </Button>
+    </FormComponent>
+</AuthTemplate>
+
+@code
+{
+    private LoginRequestDto RequestDto { get; set; } = new();
+
+    private bool DisplayAlert { get; set; }
+    private string? MessageAuth { get; set; }
+    private Alert.AlertType AlertType { get; set; }
+
+    private string TitleAlert { get; set; } = string.Empty;
+
+    private async Task LoginUserAsync()
+    {
+        var result = await AuthService.LoginUserAsync(RequestDto);
+        switch (result)
+        {
+            case { IsLockedOut: true }:
+                DisplayAlert = true;
+                TitleAlert = "Account Locked!";
+                MessageAuth = "Too many failed login attempts. Please try again later.";
+                AlertType = Alert.AlertType.Error;
+                return;
+
+            case { IsNotAllowed: true }:
+                DisplayAlert = true;
+                TitleAlert = "Login Not Allowed!";
+                MessageAuth = "Your account is not allowed to sign in.";
+                AlertType = Alert.AlertType.Warning;
+                return;
+
+            case { Succeeded: false }:
+                DisplayAlert = true;
+                TitleAlert = "Invalid Credentials!";
+                MessageAuth = "Invalid email or password. Please try again.";
+                AlertType = Alert.AlertType.Error;
+                return;
+
+            case { Succeeded: true }:
+                DisplayAlert = true;
+                TitleAlert = "Authorized!";
+                MessageAuth = "Login successful.";
+                AlertType = Alert.AlertType.Success;
+
+                RequestDto = new();
+                return;
+        }
+    }
+
+    private async Task CloseAlert()
+    {
+        DisplayAlert = false;
+    }
+}

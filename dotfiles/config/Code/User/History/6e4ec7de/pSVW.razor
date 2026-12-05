@@ -1,0 +1,26 @@
+@using Flowly.Shared.Components.Input
+@using Flowly.Shared.Components.Stack
+@rendermode InteractiveServer
+<Stack Direction="Stack.StackDirection.Column" @attributes="AdditionalAttributes">
+    <Input
+        Label="Label"
+        @bind-Value="Bind"
+        @placeholder="Placeholder" />
+
+    <ValidationMessage For="() => Bind" />
+</Stack>
+
+@code
+{
+    [Parameter]
+    public string? Label { get; set; }
+
+    [Parameter]
+    public string? Bind { get; set; }
+
+    [Parameter]
+    public string? Placeholder { get; set; }
+
+    [Parameter(CaptureUnmatchedValues = true)]
+    public IReadOnlyDictionary<string, object>? AdditionalAttributes { get; set; }
+}

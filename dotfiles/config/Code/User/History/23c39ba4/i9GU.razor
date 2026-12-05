@@ -1,0 +1,26 @@
+@page "/stream"
+@attribute [StreamRendering]
+
+@if (Produtos is null)
+{
+    <p>Carregando...</p>
+}
+
+@code
+{
+    [PersistentState]
+    public List<string>? Produtos { get; set; }
+
+
+    protected override async Task OnInitializedAsync()
+    {
+        Produtos ??= await BuscarProduto();
+    }
+
+    private async Task<List<string>> BuscarProduto()
+    {
+        await Task.Delay(2000);
+
+        return ["Mouse", "Teclado", "Monitor"];
+    }
+}

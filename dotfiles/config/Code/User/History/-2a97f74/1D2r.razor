@@ -1,0 +1,26 @@
+<div x-data="{message: ''}">
+    <InputText @bind-Value="FormModel.Password" x-model="message" class="input w-full"
+               placeholder="Create a strong password" />
+    <ErrorMessage DataAnnotations="true" For="@(() => FormModel.Password)" Class="error-message badge badge-ghost"
+                  :class="inputValue.length >= 1 ? 'hidden':'block'" />
+
+    <Stack ClassName="mt-4" Direction="Enums.DirectionType.ROW" Gap="2">
+        <div class="badge transition duration-300 ease-in" :class="message.length >= 8 ? 'badge-success':'badge-ghost'">
+            8+ Characters</div>
+            <div class="badge transition duration-300 ease-in"
+                 :class="/[A-Z]/.test(message) ? 'badge-success':'badge-ghost'">Uppercase</div>
+            <div class="badge transition duration-300 ease-in"
+                 :class="/[0-9]/.test(message) ? 'badge-success':'badge-ghost'">Number</div>
+            <div class="badge transition duration-300 ease-in"
+                 :class="/[^a-zA-Z0-9\s]/.test(message) ? 'badge-success':'badge-ghost'">Special Character</div>
+        </Stack>
+    </div>
+
+
+
+@code {
+    [Parameter]
+    public EventCallback<string> ValueChanged { get; set; }
+
+    protected override bool ShouldRender() => false;
+}

@@ -1,0 +1,5 @@
+PROJECT = Flowly.Infrastructure
+STARTUP = Flowly
+
+migration:
+	dotnet ef migrations add $(name)

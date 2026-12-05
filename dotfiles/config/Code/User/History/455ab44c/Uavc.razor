@@ -1,0 +1,28 @@
+<div class="@Css">
+  @ChildContent
+</div>
+
+@code {
+  private const string BaseClass = "";
+
+  [Parameter]
+  public RenderFragment? ChildContent { get; set; }
+
+  [Parameter]
+  public BadgeColor Color { get; set; } = BadgeColor.Primary;
+
+
+  private string ColorClass => Color switch
+  {
+    BadgeColor.Primary => ""
+  };
+
+
+  public enum BadgeColor
+  {
+    Primary,
+    Error,
+    Success,
+    Warning
+  }
+}

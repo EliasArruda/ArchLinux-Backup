@@ -1,0 +1,86 @@
+## OnInitializedAsync
+
+Executa quando a instancia do componente é inicializado
+
+- **Motivos para uso**:
+
+```txt
+Carregar configurações
+Carregar dados iniciais
+Preparar o estado da página
+```
+
+- **Exemplo**:
+
+```razor
+@page "/initial"
+@rendermode InteractiveServer
+
+@if (IsLoading)
+{
+    <p>Carregando...</p>
+}
+else
+{
+    <p>@Message</p>
+}
+
+@code
+{
+    private bool IsLoading = true;
+    private string Message { get; set; } = string.Empty;
+
+    protected override async Task OnInitializedAsync()
+    {
+        // simulando uma consulta
+        await Task.Delay(1000);
+
+        Message = "Carregado com sucesso a consulta";
+        IsLoading = false;
+    }
+}
+```
+
+---
+
+## OnParametersSetAsync & [Parameter]
+
+Permite reagir aos parâmetros recebidos pelo _componente_, inclusive valores vindos da _URL_, como `/product/20`. Permitindo em `Blazor` o **Route Parameter**
+
+```txt
+[Parameter]
+  -> recebe o valor
+
+OnParametersSetAsync()
+  -> executa quando esse valor é *recebido/atualizado*
+
+URL EXEMPLO:
+http://localhost:5198/produtos/20
+```
+
+- **Exemplo Codigo**:
+
+```razor
+@page "/produtos/{Id:int}"
+
+<span>ProductID: @Message</span>
+
+@code
+{
+    [Parameter]
+    public int Id { get; set; }
+
+    private string Message { get; set; } = string.Empty;
+
+    protected override async Task OnParametersSetAsync()
+    {
+        Message = Id.ToString();
+    }
+}
+```
+
+---
+
+## OnAfterRenderAsync
+
+Executa depois que o componente foi renderizado interativamente e o elemento ja existe no `DOM`

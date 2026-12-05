@@ -1,0 +1,25 @@
+/* Graphite — restrained violet accent */
+* { font-family: "JetBrainsMono Nerd Font Propo"; font-size: 16px; outline: none; text-shadow: none; }
+window { background-color: rgba(10, 10, 15, 0.95); color: #d7d9df; border: 1px solid #85808f; border-radius: 12px; }
+#outer-box { margin: 12px; }
+#input { margin: 0 0 10px 0; padding: 12px; background-color: rgba(20, 20, 25, 0.9); color: #d7d9df; border: 1px solid #37383f; border-radius: 8px; box-shadow: none; }
+#input:focus { border-color: #85808f; }
+#input image { color: #85808f; }
+#inner-box, #scroll { background: transparent; }
+#entry { padding: 8px 10px; margin: 2px 0; border-radius: 6px; }
+#entry:selected { background-color: rgba(52, 51, 60, 0.9); }
+#text { margin: 3px 8px; color: #d7d9df; }
+#entry:selected #text { color: #d7d9df; }
+#img { margin-right: 8px; }
+
+/* Motion: selection and keyboard-focus transitions. */
+#entry, #input, #text, #input image {
+ transition-property: background-color, color, border-color, box-shadow;
+ transition-duration: 100ms;
+ transition-timing-function: ease-out;
+}
+#entry { background-color: transparent; box-shadow: inset 0 0 0 1px transparent; }
+#entry:hover { background-color: #25262c; }
+#entry:selected { background-color: #34333c; box-shadow: inset 0 0 0 1px #65616f; }
+#entry:selected #text { color: #eeeef2; }
+#input:focus { border-color: #b0abbc; }

@@ -1,0 +1,59 @@
+using Microsoft.AspNetCore.Components;
+
+namespace AuryNotes.Web.Components.Shared.Card;
+
+public partial class Card
+{
+    [Parameter]
+    public RenderFragment? ChildContent { get; set; }
+
+    [Parameter]
+    public FlexDirection Direction { get; set; } = FlexDirection.Row;
+
+    [Parameter]
+    public CardPadding Padding { get; set; } = CardPadding.Small;
+
+    [Parameter]
+    public CardSpacing Spacing { get; set; } = CardSpacing.Low;
+
+    [Parameter]
+    public CardAlign Align { get; set; } = CardAlign.Start;
+
+    private string Css => CnHelper.Cn(
+        "flex",
+
+        Direction switch
+        {
+            FlexDirection.Col => "flex-col",
+            FlexDirection.Row => "flex-row",
+            _ => null
+        }
+    );
+
+    public enum FlexDirection
+    {
+        Col,
+        Row
+    }
+
+    public enum CardPadding
+    {
+        Small,
+        Medium,
+        Large
+    }
+
+    public enum CardSpacing
+    {
+        Low,
+        Medium,
+        High
+    }
+
+    public enum CardAlign
+    {
+        Start,
+        Center,
+        End
+    }
+}

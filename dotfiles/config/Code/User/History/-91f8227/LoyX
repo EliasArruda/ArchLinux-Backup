@@ -1,0 +1,4 @@
+POSTGRES_USER=aury_postgres_user
+POSTGRES_AURY_PASSWORD=aury_postgres_pass_db
+POSTGRES_AURY_DB=aury_db
+POSTGRES_AURY_PORT=5432:5432
